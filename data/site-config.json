@@ -1,0 +1,64 @@
+{
+  "brandName": "Nấu Ăn Cùng Mèo",
+  "tagline": "Cơm nhà ấm bụng · Dinh dưỡng lành mạnh cho mọi thể trạng",
+  "facebookPageUrl": "https://www.facebook.com/nauancungmeo",
+  "messengerUrl": "https://m.me/nauancungmeo",
+  "siteUrl": "https://nau-an-cung-meo.vercel.app",
+  "companionAppName": "Daily Mate",
+  "mascotQuotes": [
+    "Hôm nay nhà mình ăn gì cho vừa ngon vừa nhẹ bụng nha? 🍲",
+    "Ai bị Gout nhớ né nội tạng, ăn nhiều rau xanh và uống đủ nước nhé meo~ 🐾",
+    "Tiểu đường không phải là kiêng ăn ngon — chỉ cần chọn tinh bột chậm và nhiều chất xơ thôi!",
+    "Giảm bớt một thìa nước mắm, tăng thêm gừng tỏi chanh là huyết áp êm ru liền! 🍋",
+    "Đau dạ dày thì ăn ấm, nhai kỹ, ưu tiên món hấp luộc mềm dịu bụng nha~",
+    "Bấm vào từng nhóm bệnh bên dưới để Mèo lọc sẵn món phù hợp cho cả nhà nè! ✨"
+  ],
+  "stats": [
+    { "value": "12+", "label": "Công thức cơm nhà chọn lọc" },
+    { "value": "6", "label": "Nhóm bệnh lý & dinh dưỡng" },
+    { "value": "3 miền", "label": "Khẩu vị Bắc · Trung · Nam" },
+    { "value": "100%", "label": "Nguyên liệu dễ mua ở chợ Việt" }
+  ],
+  "familyPersonas": [
+    {
+      "id": "grandma",
+      "name": "Ông Bà lớn tuổi",
+      "role": "Ưu tiên mềm · Ít muối · Tốt tim mạch",
+      "animation": "assets/animations/family-grandma.json",
+      "tip": "Món canh thanh ngọt, cá hấp gừng, hạn chế chiên ngập dầu và giảm mặn giúp huyết áp ổn định, dễ tiêu hóa.",
+      "recommendedFilter": "hypertension"
+    },
+    {
+      "id": "father",
+      "name": "Bố đi làm bận rộn",
+      "role": "Kiểm soát Gout · Mỡ máu · Giữ năng lượng",
+      "animation": "assets/animations/family-father.json",
+      "tip": "Cân bằng đạm trắng (ức gà, đậu phụ, cá đồng), tăng rau củ giàu chất xơ hòa tan, giảm thịt đỏ & rượu bia.",
+      "recommendedFilter": "gout"
+    },
+    {
+      "id": "mother",
+      "name": "Mẹ chăm bếp gia đình",
+      "role": "Ổn định đường huyết · Da khỏe · Dáng gọn",
+      "animation": "assets/animations/family-mother.json",
+      "tip": "Áp dụng nguyên tắc đĩa ăn 1/2 rau xanh + 1/4 đạm lành + 1/4 tinh bột nguyên cám, nấu nhanh gọn 20–30 phút.",
+      "recommendedFilter": "diabetes"
+    },
+    {
+      "id": "kitten",
+      "name": "Bé nhỏ & Người bụng yếu",
+      "role": "Êm dạ dày · Không dị ứng · Đủ vi chất",
+      "animation": "assets/animations/family-kitten.json",
+      "tip": "Súp bí đỏ, cháo cá lóc, trứng hấp mềm ấm; luôn rà soát kỹ nhóm nguyên liệu dễ dị ứng như hải sản, đậu phộng.",
+      "recommendedFilter": "stomach"
+    }
+  ],
+  "allergyGroups": [
+    { "key": "seafood", "emoji": "🦐", "name": "Hải sản có vỏ", "examples": "Tôm, cua, ghẹ, sò, ốc, mực", "note": "Thay bằng cá đồng, thịt gà hoặc đậu phụ nếu có cơ địa dị ứng." },
+    { "key": "dairy", "emoji": "🥛", "name": "Sữa & Trứng", "examples": "Sữa bò, phô mai, bơ, trứng gà/vịt", "note": "Có thể dùng sữa hạt (đậu nành, yến mạch) khi nấu súp hoặc cháo." },
+    { "key": "nut", "emoji": "🥜", "name": "Đậu phộng & Hạt", "examples": "Lạc rang, điều, óc chó, mè", "note": "Chú ý nước chấm gỏi cuốn, nộm hoặc sa tế thường có lạc xay." },
+    { "key": "gluten", "emoji": "🍞", "name": "Gluten (Lúa mì)", "examples": "Bánh mì, mì sợi lúa mì, nước tương thường", "note": "Ưu tiên gạo, bún gạo, miến dong và nước tương không gluten." },
+    { "key": "soy", "emoji": "🫛", "name": "Đậu nành", "examples": "Đậu phụ, sữa đậu nành, tương bần", "note": "Bổ sung đạm thực vật thay thế từ đậu xanh, đậu lăng, nấm." },
+    { "key": "spice", "emoji": "🌶️", "name": "Gia vị cay nóng", "examples": "Ớt, tiêu đậm, sa tế, mù tạt", "note": "Cần hạn chế với người đau dạ dày, trào ngược và trẻ nhỏ." }
+  ]
+}

@@ -1,0 +1,408 @@
+[
+  {
+    "id": "canh-bi-dao-nam-rom",
+    "title": "Canh Bí Đao Nấm Rơm Thanh Mát",
+    "region": "southern",
+    "regionLabel": "Miền Nam",
+    "type": "soup",
+    "typeLabel": "Món canh",
+    "cookTime": 20,
+    "costLabel": "~35k",
+    "calories": 145,
+    "protein": "9g",
+    "fiber": "5.2g",
+    "healthTags": ["gout", "hypertension", "diabetes", "allergy_healthy"],
+    "badges": ["Thấp Purin", "Ít muối", "Thanh nhiệt"],
+    "summary": "Nước canh ngọt thanh tự nhiên từ bí đao và nấm rơm, không cần xương hầm — cực nhẹ nhàng cho người Gout và huyết áp cao.",
+    "ingredientsMain": [
+      "400g bí đao gọt vỏ, cắt miếng vừa ăn",
+      "150g nấm rơm tươi rửa sạch, cắt đôi",
+      "100g đậu phụ non (hoặc thịt nạc băm nếu không ăn chay)"
+    ],
+    "ingredientsSide": [
+      "2 nhánh hành lá, ngò rí",
+      "1 lát gừng đập dập",
+      "1/2 thìa cà phê muối ít natri, 1 ít tiêu"
+    ],
+    "steps": [
+      "Đun sôi 800ml nước cùng lát gừng đập dập để tạo mùi thơm ấm bụng.",
+      "Cho nấm rơm vào nấu 4 phút cho ra vị ngọt thanh tự nhiên.",
+      "Thả bí đao vào nấu thêm 5–6 phút đến khi bí vừa chuyển trong.",
+      "Thêm đậu phụ non nhẹ tay, nêm nhạt vừa miệng rồi tắt bếp rắc hành ngò."
+    ],
+    "catNote": "Bí đao chứa tới 95% nước, gần như không chứa Purin và cực giàu Kali giúp đào thải axit uric nhẹ nhàng. Mèo khuyên nêm nhạt để giữ trọn vị ngọt tự nhiên nha!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "ca-loc-hap-bau-gung",
+    "title": "Cá Lóc Hấp Bầu & Gừng Sợi",
+    "region": "southern",
+    "regionLabel": "Miền Nam",
+    "type": "main",
+    "typeLabel": "Món mặn",
+    "cookTime": 30,
+    "costLabel": "~75k",
+    "calories": 280,
+    "protein": "31g",
+    "fiber": "3.8g",
+    "healthTags": ["stomach", "diabetes", "cholesterol", "hypertension"],
+    "badges": ["Êm dạ dày", "Giàu đạm nạc", "Không dầu mỡ"],
+    "summary": "Thịt cá lóc mềm ngọt thấm vị bầu non và hương gừng ấm, không dùng dầu chiên — chân ái cho người đau dạ dày và mỡ máu.",
+    "ingredientsMain": [
+      "1 con cá lóc đồng (~500g) làm sạch, khứa nhẹ thân",
+      "1 trái bầu non (350g) rửa sạch, cắt khúc",
+      "1 củ gừng nhỏ thái sợi, 2 nhánh hành lá"
+    ],
+    "ingredientsSide": [
+      "1 thìa canh nước mắm nhạt",
+      "1/2 thìa cà phê hạt nêm nấm",
+      "Rau thơm ăn kèm"
+    ],
+    "steps": [
+      "Ướp cá lóc nhẹ với gừng sợi, đầu hành và 1 thìa nước mắm nhạt trong 10 phút.",
+      "Xếp bầu non xuống đáy đĩa sâu lòng, đặt cá lên trên.",
+      "Hấp cách thủy lửa vừa khoảng 18–20 phút cho cá chín mềm và tiết nước ngọt vào bầu.",
+      "Rắc hành lá, hấp thêm 1 phút rồi dùng nóng ngay."
+    ],
+    "catNote": "Gừng ấm giúp dịu co thắt dạ dày, còn cá lóc là nguồn đạm trắng siêu dễ tiêu hóa. Ăn nóng kèm cơm mềm là bụng êm ru luôn!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "uc-ga-ap-chao-bong-cai",
+    "title": "Ức Gà Áp Chảo Sốt Chanh Mật & Bông Cải",
+    "region": "national",
+    "regionLabel": "3 miền",
+    "type": "main",
+    "typeLabel": "Món mặn",
+    "cookTime": 25,
+    "costLabel": "~55k",
+    "calories": 320,
+    "protein": "38g",
+    "fiber": "4.6g",
+    "healthTags": ["diabetes", "cholesterol", "gout", "allergy_healthy"],
+    "badges": ["GI thấp", "Giàu đạm", "Ít béo bão hòa"],
+    "summary": "Ức gà mọng nước không hề khô, kết hợp bông cải xanh hấp giòn giúp no lâu, ổn định đường huyết và giảm mỡ máu.",
+    "ingredientsMain": [
+      "250g ức gà bỏ da, cắt lát dày 1.5cm",
+      "200g bông cải xanh, 1 củ cà rốt nhỏ",
+      "2 tép tỏi băm, 1/2 quả chanh tươi"
+    ],
+    "ingredientsSide": [
+      "1 thìa cà phê dầu ô-liu",
+      "1 thìa cà phê nước tương giảm muối",
+      "1/2 thìa cà phê mật ong nguyên chất (tùy chọn), tiêu đen"
+    ],
+    "steps": [
+      "Ướp ức gà với tỏi băm, tiêu và nước tương nhạt 10 phút.",
+      "Luộc hoặc hấp bông cải xanh và cà rốt 4 phút để giữ độ giòn và vitamin.",
+      "Làm nóng chảo chống dính với 1 thìa cà phê dầu ô-liu, áp chảo ức gà mỗi mặt 3–4 phút lửa vừa.",
+      "Vắt chút nước cốt chanh lên gà khi tắt bếp, bày cùng rau củ và dùng với gạo lứt."
+    ],
+    "catNote": "Bí quyết để ức gà không khô là áp chảo lửa vừa rồi đậy nắp 2 phút cuối. Bông cải xanh ăn trước giúp đường huyết sau bữa ổn định cực tốt!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "canh-cai-bo-xoi-dau-phu",
+    "title": "Canh Cải Bó Xôi Đậu Phụ Non",
+    "region": "northern",
+    "regionLabel": "Miền Bắc",
+    "type": "soup",
+    "typeLabel": "Món canh",
+    "cookTime": 15,
+    "costLabel": "~30k",
+    "calories": 130,
+    "protein": "11g",
+    "fiber": "4.0g",
+    "healthTags": ["hypertension", "diabetes", "cholesterol", "allergy_healthy"],
+    "badges": ["Giàu Kali", "Thanh đạm", "15 phút xong"],
+    "summary": "Món canh nhanh gọn chuẩn vị cơm Bắc, giàu Kali và Magie tự nhiên giúp thư giãn mạch máu, rất hợp người tăng huyết áp.",
+    "ingredientsMain": [
+      "250g cải bó xôi (rau chân vịt) rửa sạch, cắt khúc",
+      "1 bìa đậu phụ non cắt vuông vừa ăn",
+      "1 củ hành tím nướng sơ hoặc đập dập"
+    ],
+    "ingredientsSide": [
+      "1 thìa cà phê dầu mè thơm",
+      "1/2 thìa cà phê muối nhạt",
+      "Vài lát nấm hương tươi (tăng vị ngọt)"
+    ],
+    "steps": [
+      "Đun sôi 750ml nước cùng hành tím và nấm hương tươi khoảng 5 phút.",
+      "Thả đậu phụ non vào nấu sôi lăn tăn nhẹ nhàng.",
+      "Cho cải bó xôi vào đảo nhanh 1.5 phút cho rau vừa chín tới xanh mướt.",
+      "Nêm nhạt, thêm vài giọt dầu mè rồi tắt bếp ngay."
+    ],
+    "catNote": "Cải bó xôi nấu nhanh tay sẽ giữ trọn vitamin và không bị nồng. Người huyết áp cao ăn đều các món canh giàu Kali như thế này rất tốt cho tim!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "chao-bi-do-thit-bam",
+    "title": "Cháo Bí Đỏ Thịt Nạc Băm Ấm Bụng",
+    "region": "northern",
+    "regionLabel": "Miền Bắc",
+    "type": "light",
+    "typeLabel": "Cháo / Nhẹ",
+    "cookTime": 35,
+    "costLabel": "~40k",
+    "calories": 265,
+    "protein": "18g",
+    "fiber": "3.5g",
+    "healthTags": ["stomach", "gout", "allergy_healthy"],
+    "badges": ["Mềm dễ tiêu", "Ấm niêm mạc", "Hợp cả bé nhỏ"],
+    "summary": "Hạt cháo sánh mịn quyện vị ngọt béo tự nhiên của bí đỏ, bảo vệ niêm mạc dạ dày và phục hồi sức khỏe cực nhanh.",
+    "ingredientsMain": [
+      "100g gạo tẻ thơm",
+      "200g bí đỏ gọt vỏ, cắt hạt lựu",
+      "120g thịt thăn heo nạc băm nhuyễn"
+    ],
+    "ingredientsSide": [
+      "2 lát gừng tươi",
+      "Hành lá, rau mùi thái nhỏ",
+      "1/2 thìa cà phê muối nhạt, 1 thìa cà phê dầu ô-liu"
+    ],
+    "steps": [
+      "Vo gạo sạch, nấu cùng 1 lít nước và bí đỏ trên lửa nhỏ 25 phút cho nhừ mịn.",
+      "Xào sơ thịt nạc băm với chút hành băm và nước lọc (không cần dầu mỡ nhiều).",
+      "Cho thịt vào nồi cháo, khuấy đều thêm 5 phút, nêm nhạt vừa ăn.",
+      "Múc ra bát, thêm vài giọt dầu ô-liu và hành lá, thưởng thức khi cháo ấm ~50°C."
+    ],
+    "catNote": "Bí đỏ chứa nhiều Pectin giúp bao bọc nhẹ nhàng niêm mạc dạ dày. Nhớ đừng ăn cháo quá nóng bỏng lưỡi nha sen ơi!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "ca-hoi-ap-chao-mang-tay",
+    "title": "Cá Hồi Áp Chảo Măng Tây & Cà Chua Bi",
+    "region": "national",
+    "regionLabel": "3 miền",
+    "type": "main",
+    "typeLabel": "Món mặn",
+    "cookTime": 20,
+    "costLabel": "~110k",
+    "calories": 360,
+    "protein": "32g",
+    "fiber": "3.9g",
+    "healthTags": ["cholesterol", "hypertension", "diabetes"],
+    "badges": ["Giàu Omega-3", "Tốt tim mạch", "Ít tinh bột"],
+    "summary": "Omega-3 từ cá hồi giúp giảm Triglyceride và bảo vệ mạch máu, kết hợp măng tây giòn ngọt giàu Folate.",
+    "ingredientsMain": [
+      "180g phi lê cá hồi tươi thấm khô",
+      "150g măng tây non bỏ gốc già",
+      "100g cà chua bi cắt đôi"
+    ],
+    "ingredientsSide": [
+      "1 thìa cà phê dầu ô-liu",
+      "2 tép tỏi đập dập, 1 nhánh hương thảo hoặc thì là",
+      "1 lát chanh vàng, chút tiêu đen"
+    ],
+    "steps": [
+      "Thấm thật khô miếng cá hồi, rắc xíu muối nhạt và tiêu đen 2 mặt.",
+      "Áp chảo mặt da cá trước 3 phút cho vàng giòn, lật mặt còn lại áp 2 phút.",
+      "Tận dụng chảo đó đảo nhanh măng tây và cà chua bi trong 2 phút với tỏi.",
+      "Bày ra đĩa, vắt nhẹ chanh tươi để dậy mùi thơm mà không cần thêm nước sốt mặn."
+    ],
+    "catNote": "Mỗi tuần ăn 2 bữa cá giàu Omega-3 là món quà tuyệt vời nhất cho tim mạch và mỡ máu. Không cần nhiều dầu vì bản thân cá hồi đã có mỡ tốt rồi!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "canh-chua-ca-basa-thanh",
+    "title": "Canh Chua Cá Basa Thanh Nhẹ (Ít Đường)",
+    "region": "southern",
+    "regionLabel": "Miền Nam",
+    "type": "soup",
+    "typeLabel": "Món canh",
+    "cookTime": 25,
+    "costLabel": "~65k",
+    "calories": 240,
+    "protein": "24g",
+    "fiber": "4.5g",
+    "healthTags": ["diabetes", "hypertension", "allergy_healthy"],
+    "badges": ["Ít đường", "Giàu rau xanh", "Chuẩn vị Nam"],
+    "summary": "Phiên bản canh chua miền Nam giảm 70% đường và muối, giữ trọn vị chua dịu từ me tươi, đậu bắp và bạc hà.",
+    "ingredientsMain": [
+      "300g cá basa cắt khoanh (bỏ bớt phần mỡ bụng)",
+      "150g đậu bắp, 100g giá đỗ, 2 quả cà chua, 1 nhánh bạc hà",
+      "20g me chín dầm lọc lấy nước cốt"
+    ],
+    "ingredientsSide": [
+      "Ngò gai, rau om thái nhỏ",
+      "1 thìa canh nước mắm nhạt",
+      "Không dùng hoặc chỉ dùng 1/2 thìa cà phê đường ăn kiêng"
+    ],
+    "steps": [
+      "Đun sôi 1 lít nước với nước cốt me và cà chua bổ múi cau.",
+      "Cho cá basa vào nấu lửa vừa 8 phút đến khi cá chín tới, vớt bọt cho nước trong.",
+      "Thả đậu bắp và bạc hà vào nấu thêm 3 phút, cuối cùng cho giá đỗ.",
+      "Nêm nước mắm nhạt vừa ăn, tắt bếp rắc rau om ngò gai thơm lừng."
+    ],
+    "catNote": "Đậu bắp trong canh chua chứa chất nhầy tự nhiên cực tốt cho việc làm chậm hấp thu đường. Ai đau dạ dày thì giảm lượng me lại một chút nhé!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "dau-phu-hap-nam-dong-co",
+    "title": "Đậu Phụ Hấp Nấm Đông Cô & Cải Thìa",
+    "region": "central",
+    "regionLabel": "Miền Trung",
+    "type": "light",
+    "typeLabel": "Chay / Nhẹ",
+    "cookTime": 20,
+    "costLabel": "~35k",
+    "calories": 195,
+    "protein": "15g",
+    "fiber": "4.8g",
+    "healthTags": ["cholesterol", "hypertension", "diabetes", "gout"],
+    "badges": ["Đạm thực vật", "Không cholesterol", "Mềm thanh"],
+    "summary": "Đậu phụ mềm mịn thấm sốt nấm đông cô thơm dịu, ăn cùng cải thìa luộc xanh giòn — cực lành cho tim mạch và đường huyết.",
+    "ingredientsMain": [
+      "2 bìa đậu phụ trắng mềm",
+      "100g nấm đông cô tươi cắt lát",
+      "200g cải thìa tách bẹ rửa sạch"
+    ],
+    "ingredientsSide": [
+      "1 thìa canh nước tương giảm muối",
+      "1 thìa cà phê dầu mè, 1 lát gừng băm",
+      "1/2 thìa cà phê bột năng pha loãng"
+    ],
+    "steps": [
+      "Cắt đậu phụ thành miếng vuông dày, hấp cách thủy 8 phút cho nóng mềm.",
+      "Luộc cải thìa trong nước sôi có vài giọt dầu ăn khoảng 2 phút rồi xếp quanh đĩa.",
+      "Xào nhanh nấm đông cô với gừng, thêm nước tương nhạt, 50ml nước lọc và chút bột năng tạo độ sánh nhẹ.",
+      "Rưới sốt nấm nóng lên đậu phụ, thêm chút hành lá và dùng ngay."
+    ],
+    "catNote": "Nấm đông cô giàu Beta-glucan hỗ trợ giảm cholesterol xấu tự nhiên. Món chay nhẹ bụng này hợp cả những ngày muốn 'reset' hệ tiêu hóa!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "sup-ga-bap-cai-mem",
+    "title": "Súp Gà Xé Bắp Cải & Cà Rốt Êm Bụng",
+    "region": "northern",
+    "regionLabel": "Miền Bắc",
+    "type": "soup",
+    "typeLabel": "Món canh",
+    "cookTime": 30,
+    "costLabel": "~50k",
+    "calories": 215,
+    "protein": "23g",
+    "fiber": "3.6g",
+    "healthTags": ["stomach", "gout", "allergy_healthy"],
+    "badges": ["Giàu Vitamin U", "Dễ tiêu hóa", "Ấm bụng"],
+    "summary": "Bắp cải nấu mềm giàu Vitamin U nổi tiếng giúp làm lành niêm mạc dạ dày, kết hợp ức gà xé nhỏ dễ tiêu cho cả nhà.",
+    "ingredientsMain": [
+      "200g ức gà luộc chín, xé sợi nhỏ",
+      "200g bắp cải trắng thái sợi mảnh",
+      "1 củ cà rốt nhỏ cắt hạt lựu"
+    ],
+    "ingredientsSide": [
+      "1 thìa canh bột năng hoặc yến mạch xay tạo độ sánh",
+      "1 lát gừng, rau mùi",
+      "1/2 thìa cà phê muối nhạt"
+    ],
+    "steps": [
+      "Luộc ức gà lấy nước ngọt (nhớ chần sơ bỏ nước đầu để sạch và ít purin), vớt gà ra xé sợi.",
+      "Cho cà rốt và bắp cải vào nồi nước dùng gà nấu mềm khoảng 10 phút.",
+      "Thả thịt gà xé vào, hòa tan bột năng/yến mạch chế từ từ để súp sánh nhẹ.",
+      "Nêm nhạt, rắc rau mùi và dùng ấm vào bữa sáng hoặc bữa tối nhẹ."
+    ],
+    "catNote": "Bắp cải là 'người bạn thân' số 1 của chiếc dạ dày nhạy cảm. Nấu thành súp ấm ăn vào sáng sớm hay chiều mưa là hết sảy!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "ca-ngu-kho-thom-it-muoi",
+    "title": "Cá Thu Kho Thơm (Dứa) Kiểu Miền Trung Ít Muối",
+    "region": "central",
+    "regionLabel": "Miền Trung",
+    "type": "main",
+    "typeLabel": "Món mặn",
+    "cookTime": 35,
+    "costLabel": "~85k",
+    "calories": 310,
+    "protein": "29g",
+    "fiber": "2.4g",
+    "healthTags": ["cholesterol", "hypertension", "allergy_healthy"],
+    "badges": ["Giàu Omega-3", "Giảm 40% muối", "Đậm vị tự nhiên"],
+    "summary": "Vị chua ngọt tự nhiên từ thơm (dứa) và cà chua giúp nồi cá kho miền Trung vẫn thơm ngon bắt cơm mà không cần kho quá mặn.",
+    "ingredientsMain": [
+      "300g cá thu cắt khoanh",
+      "1/4 quả thơm (dứa) cắt lát mỏng",
+      "2 quả cà chua chín, 1 củ nghệ tươi đập dập"
+    ],
+    "ingredientsSide": [
+      "1.5 thìa canh nước mắm nhạt",
+      "Hành tím, tỏi, đầu hành lá",
+      "200ml nước dừa tươi hoặc nước lọc"
+    ],
+    "steps": [
+      "Áp chảo sơ cá thu trên chảo chống dính cho săn mặt (không cần chiên ngập dầu).",
+      "Xếp thơm, cà chua và nghệ tươi dưới đáy nồi, đặt cá lên trên.",
+      "Pha nước mắm nhạt với 200ml nước lọc, rưới đều và kho lửa nhỏ 20 phút cho thấm.",
+      "Thêm hành lá khi nước kho sánh nhẹ, ăn kèm rau luộc và cơm gạo lứt."
+    ],
+    "catNote": "Nghệ tươi không chỉ khử tanh cá cực đỉnh mà còn hỗ trợ chống viêm rất tốt. Người miền Trung thích đậm đà vẫn ăn ngon mà không lo quá muối!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "goi-cuon-tom-thit-rau-xanh",
+    "title": "Gỏi Cuốn Ức Gà Rau Xanh & Sốt Mè Rang Nhạt",
+    "region": "southern",
+    "regionLabel": "Miền Nam",
+    "type": "light",
+    "typeLabel": "Chay / Nhẹ",
+    "cookTime": 20,
+    "costLabel": "~45k",
+    "calories": 230,
+    "protein": "22g",
+    "fiber": "5.5g",
+    "healthTags": ["diabetes", "gout", "cholesterol", "allergy_healthy"],
+    "badges": ["Không hải sản", "Siêu nhiều rau", "Không chiên"],
+    "summary": "Thay tôm bằng ức gà luộc mềm và đậu phụ để an toàn cho người dị ứng hải sản & Gout, cuốn ngập rau xanh tươi mát.",
+    "ingredientsMain": [
+      "180g ức gà luộc xé hoặc thái lát mỏng",
+      "Bánh tráng gạo lứt, xà lách, dưa leo, cà rốt, rau thơm",
+      "50g bún gạo lứt (giảm 1/2 so với gỏi cuốn thường)"
+    ],
+    "ingredientsSide": [
+      "Sốt chấm: 1 thìa sữa chua không đường + 1/2 thìa mè rang xay + chanh + chút nước tương nhạt"
+    ],
+    "steps": [
+      "Luộc ức gà với gừng cho thơm, để nguội thái lát mỏng.",
+      "Rửa sạch rau sống, cắt sợi dưa leo và cà rốt.",
+      "Nhúng nhẹ bánh tráng gạo lứt, xếp thật nhiều rau xanh trước rồi đến ức gà và ít bún, cuốn chặt tay.",
+      "Trộn sốt mè rang sữa chua chua dịu để chấm thay cho mắm nêm mặn."
+    ],
+    "catNote": "Đổi sang bánh tráng gạo lứt và tăng gấp đôi rau xanh biến gỏi cuốn thành bữa trưa 'vàng' cho người tiểu đường lẫn người sợ dị ứng hải sản!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  },
+  {
+    "id": "muop-dang-nhoi-thit-nam",
+    "title": "Canh Mướp Đắng Nhồi Thịt Nạc & Nấm Mèo",
+    "region": "central",
+    "regionLabel": "Miền Trung",
+    "type": "soup",
+    "typeLabel": "Món canh",
+    "cookTime": 30,
+    "costLabel": "~55k",
+    "calories": 225,
+    "protein": "21g",
+    "fiber": "4.9g",
+    "healthTags": ["diabetes", "cholesterol", "hypertension"],
+    "badges": ["Hỗ trợ đường huyết", "Thanh mát", "Ít dầu mỡ"],
+    "summary": "Mướp đắng (khổ qua) kết hợp mộc nhĩ giúp hỗ trợ kiểm soát đường huyết và mỡ máu hiệu quả trong mâm cơm truyền thống.",
+    "ingredientsMain": [
+      "2 trái mướp đắng tươi, cắt khúc bỏ ruột sạch",
+      "150g thịt nạc vai xay (hoặc ức gà xay)",
+      "20g mộc nhĩ (nấm mèo) ngâm nở băm nhỏ"
+    ],
+    "ingredientsSide": [
+      "1/2 củ hành tím băm, đầu hành lá",
+      "1/2 thìa cà phê muối nhạt, chút tiêu",
+      "Hành ngò trang trí"
+    ],
+    "steps": [
+      "Trộn đều thịt xay với mộc nhĩ, hành tím và chút tiêu nhạt.",
+      "Nhồi nhân vừa tay vào từng khúc mướp đắng.",
+      "Đun sôi 900ml nước, thả mướp đắng vào hầm lửa nhỏ 20 phút cho mềm dịu bớt vị đắng.",
+      "Nêm nhạt vừa ăn, rắc hành ngò và dùng nóng."
+    ],
+    "catNote": "Mướp đắng chứa Charantin tự nhiên rất được hội kiểm soát đường huyết yêu thích. Cạo sạch màng trắng bên trong ruột sẽ giúp canh dịu đắng và dễ ăn hơn hẳn!",
+    "fbPostUrl": "https://www.facebook.com/nauancungmeo"
+  }
+]

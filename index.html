@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nấu Ăn Cùng Mèo — Món Ngon Cơm Nhà &amp; Dinh Dưỡng Theo Bệnh Lý</title>
+  <meta
+    name="description"
+    content="Fanpage Nấu Ăn Cùng Mèo chia sẻ công thức cơm nhà Việt Nam ấm bụng, dễ nấu cùng kiến thức dinh dưỡng lành mạnh cho người Tiểu đường, Huyết áp cao, Gout, Đau dạ dày, Mỡ máu và Dị ứng."
+  />
+  <meta name="theme-color" content="#F5EDDC" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <!-- Open Graph / Facebook Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="Nấu Ăn Cùng Mèo" />
+  <meta property="og:title" content="Nấu Ăn Cùng Mèo — Cơm Nhà Ấm Bụng &amp; Dinh Dưỡng Theo Bệnh Lý" />
+  <meta
+    property="og:description"
+    content="Khám phá kho món ăn gia đình 3 miền kèm cẩm nang dinh dưỡng dễ hiểu cho Tiểu đường, Huyết áp cao, Gout, Đau dạ dày và Mỡ máu."
+  />
+  <meta property="og:image" content="assets/images/hero-bowl.png" />
+  <meta property="og:image:alt" content="Nấu Ăn Cùng Mèo — Bữa cơm nhà lành mạnh" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nấu Ăn Cùng Mèo — Món Ngon Cơm Nhà &amp; Dinh Dưỡng" />
+  <meta
+    name="twitter:description"
+    content="Công thức cơm nhà Việt Nam &amp; góc dinh dưỡng thân thiện cho từng thể trạng."
+  />
+  <meta name="twitter:image" content="assets/images/hero-bowl.png" />
+
+  <!-- Google Fonts: Lora (Storybook Display) + Be Vietnam Pro (Vietnamese Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Storybook Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ Nấu Ăn Cùng Mèo">
+        <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" class="brand-logo" width="42" height="42" />
+        <div class="brand-text">
+          <span class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</span>
+          <span class="brand-sub">Bếp nhỏ &amp; Dinh dưỡng</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a href="#dinh-duong" class="nav-link">Dinh dưỡng &amp; Bệnh lý</a>
+        <a href="#mon-an" class="nav-link">Kho món ăn</a>
+        <a href="#gia-dinh" class="nav-link">Thực đơn gia đình</a>
+        <a href="#di-ung" class="nav-link">Cẩm nang dị ứng</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://www.facebook.com/nauancungmeo"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-wood btn-sm"
+          data-fb-link
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.55c0-.93.26-1.56 1.59-1.56h1.7V3.13c-.29-.04-1.3-.13-2.47-.13-2.45 0-4.12 1.49-4.12 4.24v2.36H7.44v3.2h2.76V21h3.3z"/>
+          </svg>
+          <span>Ghé Fanpage</span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Mở menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#dinh-duong" class="drawer-link">Dinh dưỡng &amp; Bệnh lý</a>
+      <a href="#mon-an" class="drawer-link">Kho món ăn chia sẻ</a>
+      <a href="#gia-dinh" class="drawer-link">Thực đơn cả gia đình</a>
+      <a href="#di-ung" class="drawer-link">Cẩm nang dị ứng</a>
+      <a
+        href="https://www.facebook.com/nauancungmeo"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-wood drawer-cta"
+        data-fb-link
+      >
+        Theo dõi Fanpage Facebook
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO (Trời màu nước + Mascot Mèo Cam) -->
+    <section class="hero-section">
+      <div class="hero-sky-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="dot-warm" aria-hidden="true"></span>
+            <span>Fanpage chia sẻ cơm nhà &amp; dinh dưỡng lành mạnh</span>
+          </div>
+
+          <h1 class="hero-title">
+            Nấu bữa cơm nhà <span class="title-accent">ấm bụng</span>,<br />
+            hiểu đúng <span class="title-accent">dinh dưỡng</span> từng ngày
+          </h1>
+
+          <p class="hero-lead">
+            Góc bếp nhỏ của <strong>Nấu Ăn Cùng Mèo</strong> — nơi tụi mình chia sẻ những món ăn Việt
+            dễ nấu, nguyên liệu gần gũi cùng sổ tay ăn uống khoa học cho người
+            <strong>Tiểu đường, Huyết áp cao, Gout, Đau dạ dày &amp; Mỡ máu</strong>.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#mon-an" class="btn btn-wood btn-lg">
+              <span>Khám phá kho món ăn</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              href="https://www.facebook.com/nauancungmeo"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-cloud btn-lg"
+              data-fb-link
+            >
+              <span>Theo dõi Fanpage FB</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero-stats" id="heroStats" aria-label="Điểm nổi bật"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-notebook-card parchment-card">
+            <!-- Hand-drawn wiggly SVG frame -->
+            <svg class="wiggly-svg" viewBox="0 0 420 420" preserveAspectRatio="none" aria-hidden="true">
+              <path
+                d="M 18,12 Q 110,4 210,10 Q 315,16 402,11 Q 414,110 409,210 Q 415,310 403,406 Q 310,414 210,409 Q 105,415 16,406 Q 6,305 11,210 Q 5,112 18,12 Z"
+                fill="none"
+                stroke="#C8A96E"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+            </svg>
+
+            <div class="hero-art-wrap">
+              <img
+                src="assets/images/hero-bowl.png"
+                alt="Minh họa tô cơm nhà rau củ ấm áp phong cách Ghibli"
+                class="hero-bowl-img"
+                width="360"
+                height="360"
+              />
+              <div class="floating-tag tag-top-left">
+                <img src="assets/images/icon-diet.webp" alt="" width="24" height="24" />
+                <span>Cân bằng dinh dưỡng</span>
+              </div>
+              <div class="floating-tag tag-top-right">
+                <img src="assets/images/icon-timer.webp" alt="" width="24" height="24" />
+                <span>15–35 phút vào bếp</span>
+              </div>
+            </div>
+
+            <!-- Interactive Mascot Row (đồng bộ MascotRow từ design.md) -->
+            <div class="mascot-row" id="heroMascotBox" role="button" tabindex="0" aria-label="Nhấn để nghe Mèo Cam mách nhỏ mẹo dinh dưỡng">
+              <div
+                class="mascot-lottie"
+                data-lottie="assets/animations/cat-orange.json"
+                aria-hidden="true"
+              ></div>
+              <div class="mascot-bubble">
+                <span class="mascot-speaker">Mèo Cam mách nhỏ:</span>
+                <p class="mascot-quote" id="mascotQuoteText">
+                  Hôm nay nhà mình ăn gì cho vừa ngon vừa nhẹ bụng nha? 🍲
+                </p>
+                <span class="mascot-hint">Chạm vào Mèo để đổi câu 🐾</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave Divider -->
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 84" preserveAspectRatio="none">
+          <path d="M0,48 C240,92 480,4 720,44 C960,84 1200,14 1440,52 L1440,84 L0,84 Z" fill="#F5EDDC" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- SECTION 2: GÓC DINH DƯỠNG & BỆNH LÝ -->
+    <section class="section" id="dinh-duong">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-badge">
+            <div class="mini-lottie" data-lottie="assets/animations/icon-diet.json" aria-hidden="true"></div>
+            <span>Sổ tay dinh dưỡng theo thể trạng</span>
+          </div>
+          <h2 class="section-title">Ăn ngon đúng cách cho 6 nhóm sức khỏe phổ biến</h2>
+          <p class="section-desc">
+            Chọn tình trạng sức khỏe bạn hoặc người thân đang quan tâm để xem nhanh nguyên tắc
+            <strong>Nên ăn gì · Hạn chế gì</strong> và lọc ngay các món phù hợp.
+          </p>
+        </div>
+
+        <!-- 6 Health Cards Grid -->
+        <div class="health-grid" id="healthCardsGrid" role="tablist" aria-label="Chọn nhóm bệnh lý"></div>
+
+        <!-- Active Health Guide Notebook Panel -->
+        <div class="health-detail-panel parchment-card notebook-bg" id="healthDetailPanel" role="tabpanel" aria-live="polite">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: KHO MÓN ĂN CHIA SẺ -->
+    <section class="section section-alt" id="mon-an">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-badge">
+            <div class="mini-lottie" data-lottie="assets/animations/icon-suggest.json" aria-hidden="true"></div>
+            <span>Công thức chia sẻ trên Fanpage</span>
+          </div>
+          <h2 class="section-title">Kho món ăn nhà làm — Lọc theo bệnh lý &amp; vùng miền</h2>
+          <p class="section-desc">
+            Mỗi món ăn đều được Mèo cân chỉnh giảm muối, giảm đường, giữ trọn vị ngon tự nhiên
+            và ghi rõ chỉ số dinh dưỡng tham khảo.
+          </p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-panel parchment-card">
+          <div class="filter-top-row">
+            <label class="search-box" aria-label="Tìm kiếm món ăn hoặc nguyên liệu">
+              <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z"/>
+              </svg>
+              <input
+                type="search"
+                id="dishSearchInput"
+                placeholder="Tìm món ăn hoặc nguyên liệu (vd: bí đao, cá lóc, tiểu đường...)"
+                autocomplete="off"
+              />
+            </label>
+
+            <div class="filter-mascot-status">
+              <div class="filter-cat-lottie" data-lottie="assets/animations/cat-works.json" aria-hidden="true"></div>
+              <span id="dishResultCount">Đang tải thực đơn...</span>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Theo bệnh lý:</span>
+            <div class="chip-row" id="healthFilterChips"></div>
+          </div>
+
+          <div class="filter-split-row">
+            <div class="filter-group">
+              <span class="filter-label">Vùng miền:</span>
+              <div class="chip-row" id="regionFilterChips">
+                <button type="button" class="chip active" data-region="all">Tất cả</button>
+                <button type="button" class="chip" data-region="northern">Miền Bắc</button>
+                <button type="button" class="chip" data-region="central">Miền Trung</button>
+                <button type="button" class="chip" data-region="southern">Miền Nam</button>
+                <button type="button" class="chip" data-region="national">3 miền</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Loại món:</span>
+              <div class="chip-row" id="typeFilterChips">
+                <button type="button" class="chip active" data-type="all">Tất cả</button>
+                <button type="button" class="chip" data-type="soup">Món canh</button>
+                <button type="button" class="chip" data-type="main">Món mặn</button>
+                <button type="button" class="chip" data-type="light">Chay / Nhẹ</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dishes Grid -->
+        <div class="dishes-grid" id="dishesGrid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state parchment-card" id="emptyState" hidden>
+          <div class="empty-lottie" data-lottie="assets/animations/cat-lazy.json" aria-hidden="true"></div>
+          <h3>Mèo tìm chưa thấy món khớp bộ lọc này rồi…</h3>
+          <p>Thử đổi từ khóa hoặc bấm nút dưới để xem lại toàn bộ thực đơn nhà Mèo nhé!</p>
+          <button type="button" class="btn btn-sky" id="resetFiltersBtn">Xem tất cả món ăn</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: THỰC ĐƠN CHO CẢ GIA ĐÌNH MÈO -->
+    <section class="section" id="gia-dinh">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-badge">
+            <img src="assets/images/icon-personal.webp" alt="" width="24" height="24" />
+            <span>Mỗi thành viên một nhu cầu dinh dưỡng</span>
+          </div>
+          <h2 class="section-title">Bữa cơm chung, chăm đúng thể trạng từng người</h2>
+          <p class="section-desc">
+            Nhà có người lớn tuổi cần ăn nhạt, bố cần kiểm soát mỡ máu hay bé nhỏ bụng yếu?
+            Chọn nhân vật để xem gợi ý thực đơn phù hợp ngay.
+          </p>
+        </div>
+
+        <div class="family-grid" id="familyGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CẨM NANG DỊ ỨNG & NHÓM THỰC PHẨM -->
+    <section class="section section-alt" id="di-ung">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-badge">
+            <div class="mini-lottie" data-lottie="assets/animations/icon-allergy.json" aria-hidden="true"></div>
+            <span>Lưu ý an toàn khi nấu cơm nhà</span>
+          </div>
+          <h2 class="section-title">Cẩm nang 6 nhóm nguyên liệu dễ gây dị ứng &amp; nhạy cảm</h2>
+          <p class="section-desc">
+            Ghi nhớ nhanh các nhóm thực phẩm hay gặp cùng nguyên liệu thay thế lành tính
+            để bữa cơm vừa ngon vừa an tâm.
+          </p>
+        </div>
+
+        <div class="allergy-grid" id="allergyGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FANPAGE FACEBOOK CTA BANNER -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-banner parchment-card">
+          <div class="cta-lottie-wrap">
+            <div class="cta-lottie" data-lottie="assets/animations/cat-dance.json" aria-hidden="true"></div>
+          </div>
+          <div class="cta-content">
+            <span class="wood-chip">Cộng đồng yêu bếp &amp; sống khỏe</span>
+            <h2 class="cta-title">Cùng vào bếp mỗi ngày trên Fanpage Nấu Ăn Cùng Mèo!</h2>
+            <p class="cta-desc">
+              Cập nhật công thức món mới hàng tuần, hỏi đáp mẹo nấu ăn cho người có bệnh nền,
+              và nhận thực đơn gợi ý theo thời tiết &amp; khẩu vị cùng app đồng hành <strong>Daily Mate</strong>.
+            </p>
+            <div class="cta-buttons">
+              <a
+                href="https://www.facebook.com/nauancungmeo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-wood btn-lg"
+                data-fb-link
+              >
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.55c0-.93.26-1.56 1.59-1.56h1.7V3.13c-.29-.04-1.3-.13-2.47-.13-2.45 0-4.12 1.49-4.12 4.24v2.36H7.44v3.2h2.76V21h3.3z"/>
+                </svg>
+                <span>Theo dõi Fanpage Facebook</span>
+              </a>
+              <a
+                href="https://m.me/nauancungmeo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cloud btn-lg"
+                data-messenger-link
+              >
+                <span>Nhắn tin góp ý món ăn 💬</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-head">
+          <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" width="44" height="44" class="brand-logo" />
+          <div>
+            <strong class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</strong>
+            <p class="footer-tagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p>
+          </div>
+        </div>
+        <p class="disclaimer-box">
+          <strong>Lưu ý y khoa:</strong> Các công thức và thông tin dinh dưỡng trên trang chỉ mang tính
+          chất tham khảo cho bữa ăn hàng ngày, <em>không thay thế</em> chẩn đoán, tư vấn hoặc phác đồ điều
+          trị của bác sĩ hay chuyên gia dinh dưỡng.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Khám phá nhanh</h4>
+        <a href="#dinh-duong">Dinh dưỡng &amp; 6 nhóm bệnh lý</a>
+        <a href="#mon-an">Kho món ăn chia sẻ</a>
+        <a href="#gia-dinh">Thực đơn cả gia đình</a>
+        <a href="#di-ung">Cẩm nang dị ứng thực phẩm</a>
+      </div>
+
+      <div class="footer-mascot">
+        <div class="footer-cat-lottie" data-lottie="assets/animations/cat-lazy.json" aria-hidden="true"></div>
+        <p class="footer-signoff">“Ăn ngon, ngủ kỹ, thương chiếc bụng của mình nhé~” 🐾</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Đồng hành cùng Daily Mate</span>
+        <a href="#top" class="back-to-top">Lên đầu trang ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RECIPE DETAIL MODAL -->
+  <div class="modal-backdrop" id="recipeModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalDishTitle">
+    <div class="modal-card parchment-card notebook-bg">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Đóng công thức">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Lottie-web player -->
+  <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+  <script src="js/lottie-manager.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

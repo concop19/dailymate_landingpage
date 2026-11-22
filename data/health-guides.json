@@ -1,0 +1,128 @@
+[
+  {
+    "id": "diabetes",
+    "name": "Tiểu đường (Đường huyết)",
+    "shortName": "Tiểu đường",
+    "icon": "assets/images/icon-metrics.webp",
+    "badgeColor": "#24563F",
+    "badgeBg": "#E3F4EA",
+    "summary": "Ổn định đường huyết sau ăn bằng tinh bột hấp thu chậm, giàu chất xơ hòa tan và đạm nạc.",
+    "eatMore": [
+      "Rau xanh lá đậm (cải bó xôi, bông cải, mướp đắng, bí đao) ăn trước bữa cơm",
+      "Tinh bột chỉ số GI thấp: gạo lứt, yến mạch, khoai lang luộc vừa chín",
+      "Đạm lành mạnh: cá hấp, ức gà, đậu phụ, nấm, trứng luộc"
+    ],
+    "limit": [
+      "Cơm trắng ăn quá nhiều trong một bữa, bún phở nhiều tinh bột tinh chế",
+      "Nước sốt ngọt, món kho rim nhiều đường, nước ngọt và trà sữa",
+      "Trái cây quá ngọt lúc đói (sầu riêng, xoài chín kỹ, vải, nhãn)"
+    ],
+    "cookingTips": "Áp dụng thứ tự ăn: Rau xanh trước → Đạm & canh → Tinh bột sau cùng để làm chậm tốc độ tăng đường huyết sau bữa ăn.",
+    "disclaimer": "Người đang dùng thuốc hạ đường huyết hoặc Insulin cần theo dõi chỉ số đường huyết và tham khảo bác sĩ điều trị trước khi thay đổi khẩu phần."
+  },
+  {
+    "id": "hypertension",
+    "name": "Huyết áp cao",
+    "shortName": "Huyết áp cao",
+    "icon": "assets/images/icon-diet.webp",
+    "badgeColor": "#1F4A66",
+    "badgeBg": "#DCEBF5",
+    "summary": "Giảm Natri (muối), tăng Kali và Magie tự nhiên từ rau củ quả theo tinh thần chế độ ăn DASH.",
+    "eatMore": [
+      "Rau củ giàu Kali: cải ngọt, rau ngót, bí đỏ, cà chua, chuối, bơ",
+      "Cá giàu Omega-3 (cá hồi, cá thu, cá basa hấp) 2–3 bữa/tuần",
+      "Gia vị thơm tự nhiên: gừng, tỏi, sả, chanh, thì là, rau thơm"
+    ],
+    "limit": [
+      "Muối, nước mắm mặn, hạt nêm, dưa cà muối, cá khô, mắm tôm",
+      "Thịt nguội, xúc xích, mì ăn liền và nước dùng hầm xương quá mặn",
+      "Đồ chiên rán nhiều dầu mỡ bão hòa, rượu bia và cà phê đặc"
+    ],
+    "cookingTips": "Nêm nhạt hơn bình thường 30%, tạo độ ngon bằng vị ngọt tự nhiên từ rau củ, nấm hương và vị chua thanh của chanh/me thay vì thêm muối.",
+    "disclaimer": "Chế độ ăn giảm muối hỗ trợ kiểm soát huyết áp rất tốt nhưng không thay thế thuốc huyết áp được bác sĩ kê đơn."
+  },
+  {
+    "id": "gout",
+    "name": "Gout (Axit Uric cao)",
+    "shortName": "Bệnh Gout",
+    "icon": "assets/images/icon-taste.webp",
+    "badgeColor": "#8A4B0B",
+    "badgeBg": "#FDEBC8",
+    "summary": "Ưu tiên thực phẩm ít nhân Purin, kiềm hóa nước tiểu bằng rau xanh, vitamin C và uống đủ 2–2.5L nước/ngày.",
+    "eatMore": [
+      "Rau củ giàu nước & chất xơ: bí đao, su su, dưa leo, cải bẹ xanh, cà rốt",
+      "Nguồn đạm thấp Purin: trứng gà, đậu phụ (lượng vừa phải), sữa ít béo, ức gà bỏ da",
+      "Trái cây giàu Vitamin C (ổi, cam, bưởi) và uống nhiều nước lọc ấm"
+    ],
+    "limit": [
+      "Nội tạng động vật (gan, lòng, cật), nước dùng xương hầm đặc",
+      "Hải sản giàu Purin (tôm hùm, cua, sò điệp, cá trích, cá cơm khô)",
+      "Thịt đỏ (bò, dê, trâu) ăn nhiều, bia rượu và đồ uống chứa siro Fructose"
+    ],
+    "cookingTips": "Khi luộc thịt/cá, nên chần sơ bỏ nước luộc đầu để giảm đáng kể lượng nhân Purin hòa tan trong nước.",
+    "disclaimer": "Trong đợt Gout cấp sưng đau khớp, cần tuân thủ thuốc giảm đau/hạ axit uric của bác sĩ chuyên khoa cơ xương khớp."
+  },
+  {
+    "id": "stomach",
+    "name": "Đau dạ dày & Trào ngược",
+    "shortName": "Đau dạ dày",
+    "icon": "assets/images/icon-reminder.webp",
+    "badgeColor": "#7A4E2E",
+    "badgeBg": "#F6EEDD",
+    "summary": "Làm dịu niêm mạc dạ dày bằng món ăn mềm, ấm, ít chua cay, ít dầu mỡ và chia nhỏ bữa ăn đúng giờ.",
+    "eatMore": [
+      "Thực phẩm thấm hút axit & êm bụng: cháo gạo, bí đỏ, khoai tây, bánh mì mềm, yến mạch",
+      "Rau củ nấu chín mềm: bắp cải (giàu Vitamin U), cà rốt, mướp, bầu",
+      "Đạm dễ tiêu: cá lóc hấp, thịt nạc băm, trứng hấp, nghệ mật ong (lượng nhỏ)"
+    ],
+    "limit": [
+      "Đồ quá chua (chanh, giấm, dưa muối, xoài xanh) và quá cay (ớt, tiêu, sa tế)",
+      "Thức ăn chiên rán nhiều dầu, đồ sống lạnh, nước có gas, cà phê lúc đói",
+      "Ăn quá no vào buổi tối hoặc nằm ngay sau khi ăn dưới 2–3 giờ"
+    ],
+    "cookingTips": "Ưu tiên phương pháp hấp, luộc, hầm nhừ, nấu canh/cháo; ăn khi món còn ấm (40–50°C), tránh quá nóng hoặc lạnh buốt.",
+    "disclaimer": "Nếu có triệu chứng đau thượng vị kéo dài, buồn nôn hoặc ợ chua thường xuyên, hãy đi khám tiêu hóa để kiểm tra vi khuẩn HP."
+  },
+  {
+    "id": "cholesterol",
+    "name": "Mỡ máu & Tim mạch",
+    "shortName": "Mỡ máu",
+    "icon": "assets/images/icon-budget.webp",
+    "badgeColor": "#176BBD",
+    "badgeBg": "#E3F0FC",
+    "summary": "Giảm chất béo bão hòa, tăng chất xơ hòa tan và chất béo tốt (Omega-3, dầu thực vật) giúp sạch mạch máu.",
+    "eatMore": [
+      "Cá béo giàu Omega-3 (cá hồi, cá thu, cá trích) hấp hoặc áp chảo ít dầu",
+      "Thực phẩm giàu chất xơ hòa tan: yến mạch, đậu lăng, nấm hương, mộc nhĩ, đậu bắp",
+      "Rau củ màu sắc đa dạng, tỏi, trà xanh ấm không đường"
+    ],
+    "limit": [
+      "Mỡ động vật, da gà vịt, thịt ba chỉ nhiều mỡ, nội tạng, óc heo",
+      "Đồ ăn nhanh, đồ chiên đi chiên lại, bánh quy chứa chất béo chuyển hóa (Trans fat)",
+      "Nước cốt dừa đặc và đồ ngọt nhiều đường tinh luyện"
+    ],
+    "cookingTips": "Thay chiên ngập dầu bằng nồi chiên không dầu, hấp, luộc hoặc xào nhanh với 1 thìa cà phê dầu ô-liu/dầu mè.",
+    "disclaimer": "Kết hợp dinh dưỡng lành mạnh với vận động 30 phút/ngày và xét nghiệm mỡ máu định kỳ theo lịch hẹn bác sĩ."
+  },
+  {
+    "id": "allergy_healthy",
+    "name": "Dị ứng & Ăn lành mạnh",
+    "shortName": "Ăn lành mạnh",
+    "icon": "assets/images/icon-allergy.webp",
+    "badgeColor": "#2F8F62",
+    "badgeBg": "#E8F5E9",
+    "summary": "Chủ động tránh nguyên liệu gây dị ứng và xây dựng mâm cơm cân bằng 4 nhóm chất, dễ nấu mỗi ngày.",
+    "eatMore": [
+      "Nguyên liệu tươi theo mùa, rõ nguồn gốc, ít chế biến sẵn",
+      "Đa dạng đạm luân phiên (cá – gia cầm – đậu hạt) tránh lệ thuộc 1 nhóm dễ dị ứng",
+      "Đủ rau củ nhiều màu sắc để bổ sung vitamin và khoáng chất tự nhiên"
+    ],
+    "limit": [
+      "Thực phẩm đóng hộp có danh sách phụ gia, hương liệu nhân tạo dài",
+      "Các nhóm dị nguyên đã biết của gia đình (tôm cua, đậu phộng, sữa, gluten...)",
+      "Thói quen bỏ bữa sáng hoặc ăn tối quá muộn sau 21h"
+    ],
+    "cookingTips": "Luôn đọc kỹ thành phần gia vị/nước chấm (nhiều loại sa tế, nước sốt có chứa tôm khô hoặc đậu phộng ẩn).",
+    "disclaimer": "Với người có tiền sử sốc phản vệ thực phẩm, tuyệt đối tránh cả nguy cơ nhiễm chéo dụng cụ nấu nướng."
+  }
+]
