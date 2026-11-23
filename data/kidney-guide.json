@@ -1,0 +1,279 @@
+{
+  "pageTitle": "Chế Độ Dinh Dưỡng Bệnh Thận",
+  "subtitle": "Cẩm nang cơm nhà nhạt muối, cân đối đạm & kiểm soát Kali – Phốt-pho theo tinh thần dinh dưỡng lâm sàng",
+  "mascotQuotes": [
+    "Ăn nhạt hơn một chút, thận nhẹ gánh đi rất nhiều đó sen ơi~ 🐾",
+    "Rau củ giàu Kali nhớ gọt vỏ, ngâm nước ấm rồi luộc bỏ nước đầu để giảm tới 30–50% Kali nha!",
+    "Miến dong, bột sắn dây và bí đao là 'bộ ba thân thiện' cực dễ nấu cho bữa cơm người bệnh thận!",
+    "Giai đoạn chưa lọc máu cần giảm đạm, còn đã chạy thận nhân tạo lại cần tăng đạm chuẩn — luôn hỏi bác sĩ trước nha!",
+    "Đừng quên tránh nước ngọt có gas và đồ hộp vì phốt-pho vô cơ hấp thu gần như 100% luôn đó! 🥤"
+  ],
+  "heroBadges": [
+    { "icon": "assets/images/icon-metrics.webp", "text": "Thực đơn 1600 kcal · 50–55kg" },
+    { "icon": "assets/images/icon-diet.webp", "text": "Ăn nhạt < 2g muối/ngày" }
+  ],
+  "overviewQa": [
+    {
+      "question": "Bệnh thận mạn (suy thận) là gì?",
+      "answer": "Bệnh thận mạn là tình trạng chức năng lọc máu và đào thải chất cặn bã (Urê, Creatinin, nước dư, muối khoáng) của thận bị suy giảm dần theo thời gian. Ở giai đoạn đầu bệnh thường diễn tiến âm thầm, ít triệu chứng rõ rệt."
+    },
+    {
+      "question": "Những nguyên nhân thường gặp nào gây bệnh thận?",
+      "answer": "Phổ biến nhất là biến chứng từ đái tháo đường, tăng huyết áp kiểm soát chưa tốt, viêm cầu thận mạn, sỏi thận gây tắc nghẽn kéo dài, bệnh Gout lâu năm, hoặc thói quen ăn quá mặn và tự ý dùng thuốc giảm đau kéo dài."
+    },
+    {
+      "question": "Vì sao chế độ dinh dưỡng lại quyết định tiến triển bệnh?",
+      "answer": "Mỗi bữa ăn giàu muối, quá nhiều đạm hoặc thừa Kali – Phốt-pho đều buộc thận phải làm việc quá tải. Ăn đúng định lượng giúp giảm tích tụ độc tố Urê trong máu, hạn chế phù, bảo vệ chức năng thận còn lại và trì hoãn thời điểm phải lọc máu."
+    },
+    {
+      "question": "Những ai có nguy cơ cao cần chú ý sớm?",
+      "answer": "Người mắc đái tháo đường, tăng huyết áp, người bệnh Gout mạn tính, người trên 60 tuổi, người có tiền sử gia đình mắc bệnh thận hoặc từng bị sỏi thận – nhiễm trùng tiết niệu tái phát nhiều lần."
+    }
+  ],
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Giảm muối tối đa (< 2g–4g/ngày)",
+      "desc": "Nêm nhạt tự nhiên bằng gừng, tỏi, hành, thì là. Tránh nước mắm mặn, dưa cà muối, cá khô, mì ăn liền và hạt nêm nhiều Natri."
+    },
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Cân chỉnh đạm theo giai đoạn",
+      "desc": "Giai đoạn chưa lọc máu cần giảm đạm (0.6–0.8g/kg/ngày), ưu tiên đạm giá trị sinh học cao như trứng, cá, thịt nạc, sữa chuyên biệt cho thận."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Kiểm soát Kali & Phốt-pho",
+      "desc": "Hạn chế chuối, bơ, nước cam đặc, nội tạng, đậu khô và nước ngọt có gas. Luôn sơ chế ngâm – luộc 2 nước với rau củ khi Kali máu cao."
+    },
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Uống nước đúng theo lượng nước tiểu",
+      "desc": "Khác với bệnh Gout, người bệnh thận có phù hoặc tiểu ít cần tuân thủ tổng lượng dịch (nước uống + canh + cháo) theo đúng chỉ định bác sĩ."
+    },
+    {
+      "icon": "assets/images/icon-reminder.webp",
+      "title": "Tuyệt đối không tự ý uống thuốc",
+      "desc": "Tránh tự mua thuốc giảm đau kháng viêm (NSAIDs), thuốc nam hoặc thực phẩm chức năng không rõ nguồn gốc dễ gây suy thận cấp."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Vận động nhẹ & theo dõi chỉ số",
+      "desc": "Đi bộ nhẹ nhàng 20–30 phút/ngày, giữ huyết áp và đường huyết ổn định, tái khám xét nghiệm eGFR, Creatinin, Kali và Phốt-pho định kỳ."
+    }
+  ],
+  "potassiumPrepSteps": [
+    {
+      "step": "Bước 1",
+      "title": "Gọt vỏ & thái miếng mỏng",
+      "desc": "Rửa sạch, gọt vỏ (với khoai, cà rốt, bí) và cắt lát mỏng hoặc miếng nhỏ để tăng diện tích tiếp xúc với nước."
+    },
+    {
+      "step": "Bước 2",
+      "title": "Ngâm nước ấm 1–2 giờ",
+      "desc": "Ngâm rau củ trong lượng nước ấm nhiều gấp 5–10 lần thể tích rau, thay nước 1 lần giữa chừng rồi vớt ráo."
+    },
+    {
+      "step": "Bước 3",
+      "title": "Luộc nhiều nước & bỏ nước luộc",
+      "desc": "Đun sôi với nhiều nước, chần/luộc chín rồi chắt bỏ hoàn toàn nước luộc đầu (giúp giảm 30–50% lượng Kali hòa tan)."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "Nhóm cần hạn chế (Natri · Kali · Phốt-pho cao)",
+      "note": "Số liệu tham khảo tính trên 100g thực phẩm ăn được (theo Bảng thành phần thực phẩm Việt Nam). Cần hạn chế tùy theo kết quả xét nghiệm máu.",
+      "items": [
+        { "name": "Nước mắm mặn / Mắm tôm", "metric": "Natri ~7.000–9.000 mg", "tag": "Rất giàu Natri", "tip": "Gây giữ nước, tăng huyết áp và phù nhanh." },
+        { "name": "Dưa cải muối / Cà pháo muối", "metric": "Natri ~1.200–1.800 mg", "tag": "Giàu Natri", "tip": "Nên thay bằng rau luộc chín tươi không muối." },
+        { "name": "Mì ăn liền (1 gói)", "metric": "Natri ~1.500–2.000 mg", "tag": "Natri & Phốt-pho", "tip": "Vượt gần hết định mức muối cả ngày chỉ trong 1 gói." },
+        { "name": "Chuối tiêu chín", "metric": "Kali ~358 mg", "tag": "Giàu Kali", "tip": "Dễ gây tăng Kali máu ở người suy thận giai đoạn 3B–5." },
+        { "name": "Quả bơ", "metric": "Kali ~485 mg", "tag": "Rất giàu Kali", "tip": "Nên hạn chế khi chỉ số Kali máu đang ở ngưỡng cao." },
+        { "name": "Rau dền / Rau ngót đặc", "metric": "Kali ~450–600 mg", "tag": "Giàu Kali", "tip": "Nếu ăn phải luộc bỏ nước đầu, không húp nước canh đặc." },
+        { "name": "Nội tạng (gan, tim, bầu dục)", "metric": "Phốt-pho ~300–400 mg", "tag": "Giàu Phốt-pho & Đạm", "tip": "Tăng gánh nặng lọc Urê và Phốt-pho cho thận." },
+        { "name": "Nước ngọt có gas / Thịt nguội", "metric": "Phốt-pho vô cơ cao", "tag": "Hấp thu ~90–100%", "tip": "Phốt-pho phụ gia hấp thu rất mạnh, gây ngứa và loãng xương." }
+      ]
+    },
+    "prefer": {
+      "label": "Nhóm thân thiện (Ít Kali · Dễ kiểm soát đạm)",
+      "note": "Ưu tiên thực phẩm tươi, ít đạm thực vật xấu, ít Kali – Phốt-pho và cung cấp đủ năng lượng để tránh suy dinh dưỡng.",
+      "items": [
+        { "name": "Miến dong nguyên chất", "metric": "Đạm ~0.6 g · Kali thấp", "tag": "Tinh bột vàng cho thận", "tip": "Cung cấp năng lượng tốt mà gần như không tăng tải đạm." },
+        { "name": "Bột sắn dây / Khoai sọ ít", "metric": "Đạm ~0.7 g · Ít Phốt-pho", "tag": "Năng lượng sạch", "tip": "Dùng làm bữa phụ giúp đủ 1600 kcal mà vẫn nhẹ thận." },
+        { "name": "Bí đao / Bầu non / Su su", "metric": "Kali ~100–150 mg", "tag": "Rau củ ít Kali", "tip": "Thanh mát, dễ nấu canh nhạt hoặc hấp mềm." },
+        { "name": "Bắp cải trắng", "metric": "Kali ~170 mg · Giàu xơ", "tag": "An toàn & dễ tiêu", "tip": "Luộc hoặc xào nhạt 1 thìa dầu đều rất hợp bữa cơm nhà." },
+        { "name": "Táo tây / Lê tươi", "metric": "Kali ~107–116 mg", "tag": "Trái cây ít Kali", "tip": "Lựa chọn tráng miệng an toàn thay cho chuối, cam đặc." },
+        { "name": "Lòng trắng trứng gà", "metric": "Đạm chuẩn · Phốt-pho thấp", "tag": "Đạm sinh học cao", "tip": "Ít Phốt-pho hơn hẳn lòng đỏ, rất dễ hấp thu." },
+        { "name": "Cá đồng (cá lóc, cá quả)", "metric": "Đạm nạc dễ tiêu", "tag": "Ưu tiên hấp/luộc", "tip": "Ăn đúng định lượng 40–50g/bữa tùy giai đoạn bệnh." },
+        { "name": "Dầu ô-liu / Dầu đậu nành", "metric": "Chất béo tốt · 0 Natri", "tag": "Bù năng lượng", "tip": "Giúp đủ năng lượng mà không làm tăng Urê máu." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "Thực đơn tham khảo 1 ngày (Chuẩn định lượng)",
+    "meta": "Năng lượng: ~1600 kcal · Đạm: ~36–40g · Muối: < 2g · Áp dụng tham khảo cho người suy thận mạn chưa lọc máu nặng 50–55kg",
+    "rows": [
+      {
+        "meal": "Bữa sáng: Miến dong thịt nạc băm & giá đỗ",
+        "items": [
+          { "food": "Miến dong khô: 60g", "unit": "1 bát vừa" },
+          { "food": "Thịt thăn heo nạc: 25g", "unit": "1 thìa canh thịt băm" },
+          { "food": "Giá đỗ + hành lá: 50g · Dầu ăn: 5ml", "unit": "1 nắm nhỏ · 1 thìa cà phê" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ sáng: Chè bột sắn dây thanh nhẹ",
+        "items": [
+          { "food": "Bột sắn dây: 25g · Đường: 10g (bỏ nếu kèm tiểu đường)", "unit": "1 bát con nhỏ (200ml)" }
+        ]
+      },
+      {
+        "meal": "Bữa trưa: Cơm trắng, cá lóc hấp gừng, bắp cải luộc, canh bí đao",
+        "items": [
+          { "food": "Gạo tẻ (cơm trắng): 75g gạo", "unit": "1 miệng bát cơm" },
+          { "food": "Cá lóc hấp gừng: 45g thịt cá", "unit": "1 khúc nhỏ (2 miếng)" },
+          { "food": "Bắp cải luộc (bỏ nước luộc): 120g · Dầu ô-liu: 5ml", "unit": "1 đĩa nhỏ · 1 thìa cà phê" },
+          { "food": "Canh bí đao nấu nhạt: Bí đao 80g · Nước canh 80ml", "unit": "1/2 bát con canh" },
+          { "food": "Táo tươi gọt vỏ: 100g", "unit": "1/2 quả táo vừa" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ chiều: Bánh bột lọc / Khoai lang luộc vừa phần",
+        "items": [
+          { "food": "Bánh bột năng nhân ít hoặc sữa chuyên biệt giảm đạm", "unit": "1 phần nhỏ (~180 kcal)" }
+        ]
+      },
+      {
+        "meal": "Bữa tối: Miến xào su su cà rốt, trứng hấp lòng trắng, lê tươi",
+        "items": [
+          { "food": "Miến dong: 55g (hoặc 70g gạo tẻ)", "unit": "1 bát vừa" },
+          { "food": "Lòng trắng trứng gà hấp nấm hương: 2 lòng trắng", "unit": "1 chén nhỏ mềm ấm" },
+          { "food": "Su su + cà rốt chần sơ xào nhạt: 120g · Dầu ăn: 10ml", "unit": "1 đĩa nhỏ · 2 thìa cà phê" },
+          { "food": "Lê tươi gọt vỏ: 100g", "unit": "1/2 quả lê nhỏ" }
+        ]
+      }
+    ],
+    "stageNote": "Lưu ý quan trọng về giai đoạn bệnh: Thực đơn trên giảm đạm (~0.6–0.7g/kg) phù hợp tham khảo cho người suy thận mạn giai đoạn 3–4 CHƯA lọc máu. Nếu bạn ĐANG chạy thận nhân tạo hoặc lọc màng bụng, cơ thể mất đạm qua dịch lọc nên cần TĂNG đạm (1.0–1.2g/kg/ngày) theo chỉ định riêng của bác sĩ thận học."
+  },
+  "kidneyDishes": [
+    {
+      "id": "mien-dong-thit-bam-nhat",
+      "title": "Miến Dong Thịt Nạc Băm Nấu Nhạt",
+      "regionLabel": "Miền Bắc",
+      "typeLabel": "Bữa sáng / Nhẹ",
+      "cookTime": 15,
+      "costLabel": "~25k",
+      "calories": 340,
+      "protein": "9g",
+      "sodium": "Rất thấp",
+      "badges": ["Đạm thấp", "Ít Kali", "No lâu"],
+      "summary": "Miến dong giàu năng lượng nhưng cực ít đạm, kết hợp 25g thịt nạc băm tạo vị ngọt tự nhiên mà không cần nước xương hầm mặn.",
+      "ingredientsMain": [
+        "60g miến dong nguyên chất ngâm mềm",
+        "25g thịt thăn heo nạc băm nhỏ",
+        "50g giá đỗ rửa sạch"
+      ],
+      "ingredientsSide": [
+        "1 củ hành tím đập dập, hành lá",
+        "1 thìa cà phê dầu ăn thực vật",
+        "Chỉ dùng 1/4 thìa cà phê muối (hoặc không nêm muối nếu đang phù)"
+      ],
+      "steps": [
+        "Ngâm miến dong trong nước ấm 5 phút rồi cắt khúc vừa ăn.",
+        "Xào nhanh hành tím với 1 thìa cà phê dầu và thịt nạc băm cho thơm.",
+        "Chế 300ml nước lọc đun sôi nhẹ 3 phút, thả miến và giá đỗ vào nấu chín tới.",
+        "Tắt bếp, rắc hành lá và thưởng thức nóng."
+      ],
+      "catNote": "Thay 1 bữa cơm bằng miến dong mỗi ngày là bí kíp kinh điển của các bác sĩ tiết chế giúp người suy thận đủ 1600 kcal mà không bị dư đạm thực vật!"
+    },
+    {
+      "id": "long-trang-trung-hap-gung",
+      "title": "Lòng Trắng Trứng Hấp Gừng & Hành Lá",
+      "regionLabel": "3 miền",
+      "typeLabel": "Món mặn",
+      "cookTime": 15,
+      "costLabel": "~20k",
+      "calories": 115,
+      "protein": "11g",
+      "sodium": "Thấp",
+      "badges": ["Phốt-pho thấp", "Đạm chuẩn", "Mềm dễ tiêu"],
+      "summary": "Lòng trắng trứng chứa nguồn đạm tinh khiết hàng đầu với hàm lượng Phốt-pho cực thấp, hấp mềm thơm mùi gừng ấm.",
+      "ingredientsMain": [
+        "3 lòng trắng trứng gà tươi (tách bỏ lòng đỏ để giảm Phốt-pho)",
+        "40ml nước lọc ấm",
+        "2 lát gừng băm thật nhuyễn"
+      ],
+      "ingredientsSide": [
+        "1/2 thìa cà phê dầu mè thơm",
+        "1 nhánh hành lá thái nhỏ",
+        "1 nhúm muối cực nhỏ (hoặc bỏ muối)"
+      ],
+      "steps": [
+        "Đánh nhẹ lòng trắng trứng với nước ấm (không tạo nhiều bọt) rồi rây mịn vào chén.",
+        "Thêm gừng băm nhuyễn và vài giọt dầu mè.",
+        "Hấp cách thủy lửa nhỏ 10–12 phút (đậy đĩa lên miệng chén để mặt trứng mịn mượt).",
+        "Rắc hành lá lên trên, ăn nóng cùng cơm trắng."
+      ],
+      "catNote": "Lòng đỏ trứng giàu Phốt-pho và Cholesterol hơn hẳn lòng trắng. Tách dùng lòng trắng hấp mềm vừa ngon miệng vừa bảo vệ xương khớp cho người bệnh thận!"
+    },
+    {
+      "id": "canh-bi-dao-bau-non-nhat",
+      "title": "Canh Bí Đao Bầu Non Nấu Gừng Nhạt",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Món canh",
+      "cookTime": 20,
+      "costLabel": "~25k",
+      "calories": 90,
+      "protein": "2g",
+      "sodium": "Rất thấp",
+      "badges": ["Ít Kali", "Thanh nhiệt", "0 nước xương"],
+      "summary": "Hai loại quả ít Kali bậc nhất kết hợp gừng sợi tạo vị ngọt mát dịu nhẹ, không dùng hạt nêm hay nước mắm mặn.",
+      "ingredientsMain": [
+        "150g bí đao gọt vỏ, bỏ ruột, cắt lát",
+        "150g bầu non gọt vỏ, cắt miếng vừa ăn",
+        "3 lát gừng tươi thái sợi"
+      ],
+      "ingredientsSide": [
+        "1 thìa cà phê dầu thực vật",
+        "Ngò rí, đầu hành lá",
+        "Hạn chế lượng nước canh theo định mức nước uống trong ngày"
+      ],
+      "steps": [
+        "Đun sôi khoảng 350–400ml nước cùng gừng sợi và đầu hành.",
+        "Cho bí đao vào nấu trước 4 phút, sau đó thả bầu non vào nấu thêm 3 phút.",
+        "Thêm 1 thìa cà phê dầu thực vật cho canh óng mượt và đủ năng lượng.",
+        "Tắt bếp, rắc ngò rí và dùng ấm."
+      ],
+      "catNote": "Nếu bác sĩ yêu cầu hạn chế tổng lượng dịch trong ngày, bạn nhớ tính cả lượng nước canh vào định mức nước uống nhé!"
+    },
+    {
+      "id": "su-su-bap-cai-xao-toi-nhat",
+      "title": "Su Su & Bắp Cải Chần Sơ Xào Tỏi Nhạt",
+      "regionLabel": "Miền Trung",
+      "typeLabel": "Rau củ",
+      "cookTime": 18,
+      "costLabel": "~20k",
+      "calories": 135,
+      "protein": "3g",
+      "sodium": "Rất thấp",
+      "badges": ["Đã giảm Kali", "Giàu chất xơ", "Dậy mùi tỏi"],
+      "summary": "Áp dụng kỹ thuật chần bỏ nước đầu giúp giảm Kali tối đa, sau đó xào nhanh với tỏi phi thơm để món ăn nhạt vẫn cực kỳ đưa cơm.",
+      "ingredientsMain": [
+        "150g su su gọt vỏ, thái sợi vừa",
+        "150g bắp cải trắng thái miếng",
+        "3 tép tỏi ta đập dập"
+      ],
+      "ingredientsSide": [
+        "2 thìa cà phê dầu đậu nành hoặc dầu ô-liu",
+        "Chút tiêu xay nhẹ tạo mùi thơm thay muối"
+      ],
+      "steps": [
+        "Ngâm su su và bắp cải trong nước sạch 30–60 phút rồi vớt ráo.",
+        "Đun sôi nồi nước lớn, chần rau củ 3 phút rồi vớt ra để ráo, bỏ hoàn toàn nước luộc.",
+        "Phi thơm tỏi đập dập với 2 thìa cà phê dầu thực vật trên lửa vừa.",
+        "Đảo nhanh rau củ trong 2 phút cho thấm hương tỏi, tắt bếp rắc xíu tiêu."
+      ],
+      "catNote": "Mẹo để ăn nhạt không bị ngán là tận dụng mùi thơm tự nhiên của tỏi phi, gừng và hành — vị giác sẽ quen dần chỉ sau 2 tuần!"
+    }
+  ]
+}

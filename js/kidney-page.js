@@ -1,0 +1,372 @@
+/**
+ * kidney-page.js — Trang chuyên đề Chế Độ Dinh Dưỡng Bệnh Thận
+ * Đọc dữ liệu từ data/site-config.json và data/kidney-guide.json
+ */
+(function () {
+  const state = {
+    config: null,
+    guide: null,
+    activeFoodTab: 'limit',
+    quoteIndex: 0,
+  };
+
+  const els = {
+    mascotBox: document.getElementById('kidneyMascotBox'),
+    mascotQuote: document.getElementById('kidneyMascotQuote'),
+    qaGrid: document.getElementById('kidneyQaGrid'),
+    prepList: document.getElementById('potassiumPrepList'),
+    actionGrid: document.getElementById('kidneyActionGrid'),
+    foodTableNote: document.getElementById('foodTableNote'),
+    foodMetricGrid: document.getElementById('foodMetricGrid'),
+    sampleMenuTitle: document.getElementById('sampleMenuTitle'),
+    sampleMenuMeta: document.getElementById('sampleMenuMeta'),
+    sampleMenuBody: document.getElementById('sampleMenuBody'),
+    stageCallout: document.getElementById('stageCallout'),
+    kidneyDishesGrid: document.getElementById('kidneyDishesGrid'),
+    recipeModal: document.getElementById('recipeModal'),
+    modalBody: document.getElementById('modalBody'),
+    closeModalBtn: document.getElementById('closeModalBtn'),
+    menuToggle: document.getElementById('menuToggle'),
+    mobileDrawer: document.getElementById('mobileDrawer'),
+    currentYear: document.getElementById('currentYear'),
+  };
+
+  function escapeHtml(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  async function loadJson(path) {
+    const res = await fetch(path);
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
+    return res.json();
+  }
+
+  function applyConfig(config) {
+    if (!config) return;
+    document.querySelectorAll('[data-brand-name]').forEach((el) => {
+      el.textContent = config.brandName;
+    });
+    if (config.facebookPageUrl) {
+      document.querySelectorAll('[data-fb-link]').forEach((el) => {
+        el.setAttribute('href', config.facebookPageUrl);
+      });
+    }
+  }
+
+  function renderQa(items) {
+    if (!els.qaGrid) return;
+    els.qaGrid.innerHTML = items
+      .map(
+        (qa, idx) => `
+        <article class="qa-card parchment-card">
+          <span class="qa-num">0${idx + 1}</span>
+          <h3 class="qa-question">${escapeHtml(qa.question)}</h3>
+          <p class="qa-answer">${escapeHtml(qa.answer)}</p>
+        </article>`
+      )
+      .join('');
+  }
+
+  function renderPrepSteps(steps) {
+    if (!els.prepList) return;
+    els.prepList.innerHTML = steps
+      .map(
+        (s) => `
+        <div class="prep-step-item">
+          <span class="prep-step-badge">${escapeHtml(s.step)}</span>
+          <div>
+            <strong>${escapeHtml(s.title)}</strong>
+            <p>${escapeHtml(s.desc)}</p>
+          </div>
+        </div>`
+      )
+      .join('');
+  }
+
+  function renderActions(actions) {
+    if (!els.actionGrid) return;
+    els.actionGrid.innerHTML = actions
+      .map(
+        (a) => `
+        <article class="action-card parchment-card">
+          <img src="${escapeHtml(a.icon)}" alt="" class="action-icon" width="54" height="54" />
+          <div>
+            <h3 class="action-title">${escapeHtml(a.title)}</h3>
+            <p class="action-desc">${escapeHtml(a.desc)}</p>
+          </div>
+        </article>`
+      )
+      .join('');
+  }
+
+  function renderFoodTable() {
+    if (!state.guide || !els.foodMetricGrid) return;
+    const group = state.guide.foodTables[state.activeFoodTab];
+    if (!group) return;
+
+    if (els.foodTableNote) {
+      els.foodTableNote.textContent = group.note;
+    }
+
+    const isLimit = state.activeFoodTab === 'limit';
+    els.foodMetricGrid.innerHTML = group.items
+      .map(
+        (item) => `
+        <article class="food-metric-card parchment-card ${isLimit ? 'metric-limit' : 'metric-prefer'}">
+          <div class="food-metric-head">
+            <h3 class="food-metric-name">${escapeHtml(item.name)}</h3>
+            <span class="food-metric-tag ${isLimit ? 'tag-danger' : 'tag-fresh'}">${escapeHtml(item.tag)}</span>
+          </div>
+          <div class="food-metric-value">${escapeHtml(item.metric)}</div>
+          <p class="food-metric-tip">${escapeHtml(item.tip)}</p>
+        </article>`
+      )
+      .join('');
+  }
+
+  function renderSampleMenu(menu) {
+    if (!menu || !els.sampleMenuBody) return;
+    if (els.sampleMenuTitle) els.sampleMenuTitle.textContent = menu.title;
+    if (els.sampleMenuMeta) els.sampleMenuMeta.textContent = menu.meta;
+
+    const rowsHtml = menu.rows
+      .map((section) => {
+        const headerRow = `
+          <tr class="meal-group-row">
+            <td colspan="2">${escapeHtml(section.meal)}</td>
+          </tr>`;
+        const itemRows = section.items
+          .map(
+            (it) => `
+            <tr>
+              <td>${escapeHtml(it.food)}</td>
+              <td>${escapeHtml(it.unit)}</td>
+            </tr>`
+          )
+          .join('');
+        return headerRow + itemRows;
+      })
+      .join('');
+
+    els.sampleMenuBody.innerHTML = rowsHtml;
+
+    if (els.stageCallout) {
+      els.stageCallout.innerHTML = `<strong>⚕️ Lưu ý phân biệt giai đoạn bệnh:</strong> ${escapeHtml(menu.stageNote)}`;
+    }
+  }
+
+  function renderDishes(dishes) {
+    if (!els.kidneyDishesGrid) return;
+    els.kidneyDishesGrid.innerHTML = dishes
+      .map(
+        (dish) => `
+        <article class="dish-card parchment-card" tabindex="0" role="button" data-kidney-dish="${escapeHtml(dish.id)}" aria-label="Xem công thức ${escapeHtml(dish.title)}">
+          <div class="dish-meta-top">
+            <span class="wood-chip">📍 ${escapeHtml(dish.regionLabel)}</span>
+            <span class="dish-type-pill">${escapeHtml(dish.typeLabel)}</span>
+          </div>
+
+          <h3 class="dish-title">${escapeHtml(dish.title)}</h3>
+          <p class="dish-summary">${escapeHtml(dish.summary)}</p>
+
+          <div class="dish-health-badges">
+            ${dish.badges.map((b) => `<span class="health-pill">✦ ${escapeHtml(b)}</span>`).join('')}
+          </div>
+
+          <div class="dish-nutrition-row">
+            <div>
+              <span class="nutri-val">${escapeHtml(dish.calories)} kcal</span>
+              <span class="nutri-lbl">Năng lượng</span>
+            </div>
+            <div>
+              <span class="nutri-val">${escapeHtml(dish.protein)}</span>
+              <span class="nutri-lbl">Đạm</span>
+            </div>
+            <div>
+              <span class="nutri-val">${escapeHtml(dish.sodium)}</span>
+              <span class="nutri-lbl">Natri</span>
+            </div>
+          </div>
+
+          <div class="dish-footer">
+            <span>⏱ ${escapeHtml(dish.cookTime)} phút · ${escapeHtml(dish.costLabel)}</span>
+            <span class="dish-open-link">Xem công thức →</span>
+          </div>
+        </article>`
+      )
+      .join('');
+
+    els.kidneyDishesGrid.querySelectorAll('[data-kidney-dish]').forEach((card) => {
+      const open = () => openRecipeModal(card.getAttribute('data-kidney-dish'));
+      card.addEventListener('click', open);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          open();
+        }
+      });
+    });
+  }
+
+  function openRecipeModal(dishId) {
+    const dish = state.guide?.kidneyDishes?.find((d) => d.id === dishId);
+    if (!dish || !els.recipeModal || !els.modalBody) return;
+
+    const fbUrl = state.config?.facebookPageUrl || 'https://www.facebook.com/nauancungmeo';
+
+    els.modalBody.innerHTML = `
+      <span class="wood-chip">📍 ${escapeHtml(dish.regionLabel)} · ${escapeHtml(dish.typeLabel)}</span>
+      <h3 class="modal-title" id="modalDishTitle">${escapeHtml(dish.title)}</h3>
+
+      <div class="modal-meta-strip">
+        <span class="health-pill">⏱ ${escapeHtml(dish.cookTime)} phút</span>
+        <span class="health-pill">💰 ${escapeHtml(dish.costLabel)}</span>
+        <span class="health-pill">🔥 ${escapeHtml(dish.calories)} kcal</span>
+        <span class="health-pill">💪 Đạm ${escapeHtml(dish.protein)}</span>
+        <span class="health-pill">🧂 Natri: ${escapeHtml(dish.sodium)}</span>
+      </div>
+
+      <div class="modal-section">
+        <h4>🧺 Nguyên liệu chính</h4>
+        <ul class="modal-list">
+          ${dish.ingredientsMain.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}
+        </ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>🧂 Gia vị &amp; Phụ liệu (Nêm nhạt)</h4>
+        <ul class="modal-list">
+          ${dish.ingredientsSide.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}
+        </ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>🍳 Các bước chế biến</h4>
+        <ol class="modal-list">
+          ${dish.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
+        </ol>
+      </div>
+
+      <div class="modal-cat-note">
+        <strong>🐾 Ghi chú từ Bếp Mèo:</strong> ${escapeHtml(dish.catNote)}
+      </div>
+
+      <div class="modal-actions">
+        <a href="${escapeHtml(fbUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm">
+          Thảo luận món ăn trên Fanpage ↗
+        </a>
+        <button type="button" class="btn btn-cloud btn-sm" id="modalCloseBottomBtn">Đóng sổ tay</button>
+      </div>
+    `;
+
+    els.recipeModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+
+    const closeBottom = document.getElementById('modalCloseBottomBtn');
+    if (closeBottom) closeBottom.addEventListener('click', closeRecipeModal);
+  }
+
+  function closeRecipeModal() {
+    if (!els.recipeModal) return;
+    els.recipeModal.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  function bindEvents() {
+    if (els.mascotBox) {
+      const cycle = () => {
+        const quotes = state.guide?.mascotQuotes || [];
+        if (!quotes.length) return;
+        state.quoteIndex = (state.quoteIndex + 1) % quotes.length;
+        els.mascotQuote.textContent = quotes[state.quoteIndex];
+      };
+      els.mascotBox.addEventListener('click', cycle);
+      els.mascotBox.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          cycle();
+        }
+      });
+    }
+
+    document.querySelectorAll('[data-food-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.activeFoodTab = btn.getAttribute('data-food-tab');
+        document.querySelectorAll('[data-food-tab]').forEach((other) => {
+          const active = other === btn;
+          other.classList.toggle('active', active);
+          other.classList.toggle('btn-sky', active);
+          other.classList.toggle('btn-cloud', !active);
+          other.setAttribute('aria-selected', String(active));
+        });
+        renderFoodTable();
+      });
+    });
+
+    if (els.closeModalBtn) els.closeModalBtn.addEventListener('click', closeRecipeModal);
+    if (els.recipeModal) {
+      els.recipeModal.addEventListener('click', (e) => {
+        if (e.target === els.recipeModal) closeRecipeModal();
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && els.recipeModal && !els.recipeModal.hidden) {
+        closeRecipeModal();
+      }
+    });
+
+    if (els.menuToggle && els.mobileDrawer) {
+      els.menuToggle.addEventListener('click', () => {
+        const isHidden = els.mobileDrawer.hidden;
+        els.mobileDrawer.hidden = !isHidden;
+        els.menuToggle.setAttribute('aria-expanded', String(isHidden));
+      });
+      els.mobileDrawer.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          els.mobileDrawer.hidden = true;
+          els.menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    if (els.currentYear) {
+      els.currentYear.textContent = String(new Date().getFullYear());
+    }
+  }
+
+  async function init() {
+    bindEvents();
+    try {
+      const [config, guide] = await Promise.all([
+        loadJson('data/site-config.json'),
+        loadJson('data/kidney-guide.json'),
+      ]);
+      state.config = config;
+      state.guide = guide;
+
+      applyConfig(config);
+      if (guide.mascotQuotes?.length && els.mascotQuote) {
+        els.mascotQuote.textContent = guide.mascotQuotes[0];
+      }
+      renderQa(guide.overviewQa || []);
+      renderPrepSteps(guide.potassiumPrepSteps || []);
+      renderActions(guide.actionSteps || []);
+      renderFoodTable();
+      renderSampleMenu(guide.sampleMenu1600);
+      renderDishes(guide.kidneyDishes || []);
+
+      if (window.LottieManager) {
+        window.LottieManager.initLottieElements(document);
+      }
+    } catch (err) {
+      console.error('[KidneyPage] Failed to initialize:', err);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', init);
+})();

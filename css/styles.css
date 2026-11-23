@@ -1539,3 +1539,359 @@ input:focus-visible,
     width: 100%;
   }
 }
+
+/* ==========================================================================
+   Kidney Specialty Page (benh-than.html) — Đồng bộ Ghibli Storybook
+   ========================================================================== */
+.kidney-quick-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero-meal-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: none;
+}
+
+.qa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.qa-card {
+  padding: 24px;
+}
+
+.qa-num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--primary);
+  background: var(--season-bg);
+  border: 1px solid rgba(200, 169, 110, 0.7);
+  border-radius: var(--radius-pill);
+  padding: 2px 11px;
+  margin-bottom: 10px;
+}
+
+.qa-question {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.qa-answer {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-mid);
+}
+
+.habits-showcase {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 24px;
+  padding: 22px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.habits-img {
+  width: 100%;
+  border-radius: 16px;
+  border: 1.5px solid var(--paper-stroke);
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+}
+
+.habits-prep-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  margin: 10px 0 14px;
+  color: var(--text);
+}
+
+.prep-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.prep-step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(255, 253, 247, 0.88);
+  border: 1px solid rgba(200, 169, 110, 0.55);
+  border-radius: 14px;
+  padding: 11px 14px;
+}
+
+.prep-step-badge {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--sky-bg);
+  color: var(--sky-text);
+  border: 1px solid var(--sky-border);
+}
+
+.prep-step-item strong {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.prep-step-item p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-soft);
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.action-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+}
+
+.action-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  border: 1.5px solid var(--paper-stroke);
+  background: #FFFDF7;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.action-title {
+  font-family: var(--font-display);
+  font-size: 1.03rem;
+  margin: 0 0 6px;
+  color: var(--text);
+}
+
+.action-desc {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+}
+
+.food-tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.food-table-note {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 24px;
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+
+.food-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.food-metric-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.food-metric-card.metric-limit {
+  border-color: rgba(231, 76, 60, 0.4);
+}
+
+.food-metric-card.metric-prefer {
+  border-color: rgba(56, 176, 122, 0.45);
+}
+
+.food-metric-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.food-metric-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  margin: 0;
+  color: var(--text);
+}
+
+.food-metric-tag {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+}
+
+.tag-danger {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+}
+
+.tag-fresh {
+  background: var(--fresh-bg);
+  color: var(--fresh-text);
+}
+
+.food-metric-value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.food-metric-tip {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--text-soft);
+}
+
+/* Notebook Sample Menu Table (chuẩn TR-VDD-0013) */
+.menu-sheet-card {
+  padding: 26px;
+  margin-bottom: 42px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.notebook-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 253, 247, 0.88);
+  border: 1.5px solid var(--paper-stroke);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.notebook-table th {
+  text-align: left;
+  padding: 14px 16px;
+  background: #EAD8B8;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  border-bottom: 1.5px solid var(--paper-stroke);
+}
+
+.notebook-table td {
+  padding: 11px 16px;
+  border-bottom: 1px dashed rgba(200, 169, 110, 0.55);
+  font-size: 0.9rem;
+  color: var(--text-mid);
+}
+
+.notebook-table tr.meal-group-row td {
+  background: var(--season-bg);
+  color: var(--season-text);
+  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  border-bottom: 1px solid rgba(200, 169, 110, 0.7);
+}
+
+.stage-callout {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--danger-bg);
+  border: 1.5px solid rgba(231, 76, 60, 0.35);
+  color: var(--danger-text);
+  font-size: 0.88rem;
+}
+
+.sub-section-head {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.sub-section-title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  margin: 0 0 6px;
+  color: var(--text);
+}
+
+.sub-section-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-soft);
+}
+
+.kidney-dishes-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.nav-link-accent {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.kidney-spotlight-bar {
+  margin-top: 22px;
+  padding: 18px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.kidney-spotlight-text {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-mid);
+}
+
+@media (max-width: 980px) {
+  .habits-showcase,
+  .qa-grid,
+  .action-grid,
+  .food-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .habits-showcase {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .qa-grid,
+  .action-grid,
+  .food-metric-grid,
+  .kidney-dishes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-sheet-card {
+    padding: 18px 14px;
+  }
+}
