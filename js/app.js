@@ -292,7 +292,7 @@
     const healthNames = dish.healthTags
       .map((id) => state.healthGuides.find((g) => g.id === id)?.shortName)
       .filter(Boolean);
-    const fbUrl = dish.fbPostUrl || state.config?.facebookPageUrl || 'https://www.facebook.com/manhletapcode/dailymate';
+    const fbUrl = dish.fbPostUrl || state.config?.facebookPageUrl || 'https://www.facebook.com/profile.php?id=61597077290276';
 
     els.modalBody.innerHTML = `
       <span class="wood-chip">📍 ${escapeHtml(dish.regionLabel)} · ${escapeHtml(dish.typeLabel)}</span>
