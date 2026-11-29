@@ -24,40 +24,42 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body data-page-key="app">
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="index.html" class="brand" aria-label="Quay về trang chủ Nấu Ăn Cùng Mèo">
         <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" class="brand-logo" width="42" height="42" />
         <div class="brand-text">
-          <span class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</span>
-          <span class="brand-sub">App Đồng Hành Daily Mate</span>
+          <span class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</span>
+          <span class="brand-sub" data-i18n="nav.brandSubApp">App Đồng Hành Daily Mate</span>
         </div>
       </a>
 
       <nav class="main-nav" aria-label="Điều hướng chính">
-        <a href="index.html" class="nav-link">Trang chủ</a>
-        <a href="index.html#chuyen-de" class="nav-link">Chuyên đề bệnh lý</a>
-        <a href="bua-an.html" class="nav-link">Các bữa ăn</a>
-        <a href="tinh-bmi-calo.html" class="nav-link">Tính BMI &amp; Calo</a>
-        <a href="app.html" class="nav-link nav-link-accent">App Daily Mate</a>
-        <a href="privacy.html" class="nav-link">Bảo mật</a>
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Trang chủ</a>
+        <a href="index.html#chuyen-de" class="nav-link" data-i18n="nav.guides">Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" class="nav-link" data-i18n="nav.meals">Các bữa ăn</a>
+        <a href="tinh-bmi-calo.html" class="nav-link" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" class="nav-link nav-link-accent" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Bảo mật</a>
       </nav>
 
       <div class="header-actions">
-        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span>Ghé Fanpage</span></a>
+        <button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button>
+        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span data-i18n="nav.visitFb">Ghé Fanpage</span></a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
       </div>
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="index.html" class="drawer-link">Trang chủ</a>
-      <a href="index.html#chuyen-de" class="drawer-link">Thư viện 7 Chuyên đề bệnh lý</a>
-      <a href="bua-an.html" class="drawer-link">Thực đơn Các Bữa Ăn</a>
-      <a href="tinh-bmi-calo.html" class="drawer-link">Tính BMI &amp; Calo cùng Mèo</a>
-      <a href="app.html" class="drawer-link">Tải App Daily Mate</a>
-      <a href="privacy.html" class="drawer-link">Chính sách bảo mật</a>
-      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link>Theo dõi Fanpage Facebook</a>
+      <div class="drawer-lang-row"><span data-i18n="nav.language">Ngôn ngữ</span><button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button></div>
+      <a href="index.html" class="drawer-link" data-i18n="nav.home">Trang chủ</a>
+      <a href="index.html#chuyen-de" class="drawer-link" data-i18n="nav.drawerGuides">Thư viện 7 Chuyên đề bệnh lý</a>
+      <a href="bua-an.html" class="drawer-link" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+      <a href="tinh-bmi-calo.html" class="drawer-link" data-i18n="nav.drawerBmi">Tính BMI &amp; Calo cùng Mèo</a>
+      <a href="app.html" class="drawer-link" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+      <a href="privacy.html" class="drawer-link" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
+      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link data-i18n="nav.followFb">Theo dõi Fanpage Facebook</a>
     </div>
   </header>
 
@@ -66,24 +68,24 @@
       <div class="hero-sky-bg" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow-pill"><span class="dot-warm" aria-hidden="true"></span><span>Ứng dụng di động đồng hành · Android &amp; iOS</span></div>
-          <h1 class="hero-title">Gặp gỡ <span class="title-accent">Daily Mate</span> — Trợ lý nấu cơm của nhà Mèo</h1>
-          <p class="hero-lead">
+          <div class="eyebrow-pill"><span class="dot-warm" aria-hidden="true"></span><span data-i18n="app.eyebrow">Ứng dụng di động đồng hành · Android &amp; iOS</span></div>
+          <h1 class="hero-title" data-i18n-html="app.heroTitleHtml">Gặp gỡ <span class="title-accent">Daily Mate</span> — Trợ lý nấu cơm của nhà Mèo</h1>
+          <p class="hero-lead" data-i18n-html="app.heroLeadHtml">
             Mỗi ngày không còn câu hỏi <em>"Hôm nay ăn gì?"</em>. <strong>Daily Mate</strong> đọc thời tiết nơi bạn ở,
             đối chiếu nguyên liệu đang có trong tủ lạnh, khẩu vị 3 miền, dị ứng và hồ sơ sức khỏe để gợi ý món chuẩn gu chỉ trong 1 chạm!
           </p>
           <div class="hero-cta-row">
             <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-lg" data-fb-link>
-              <span>📱 Nhận link tải Android (Beta)</span>
+              <span data-i18n="app.cta1">📱 Nhận link tải Android (Beta)</span>
             </a>
             <a href="privacy.html" class="btn btn-cloud btn-lg">
-              <span>Xem Chính sách bảo mật</span>
+              <span data-i18n="app.cta2">Xem Chính sách bảo mật</span>
             </a>
           </div>
           <div class="kidney-quick-pills">
-            <span class="wood-chip">🌤 Gợi ý theo thời tiết</span>
-            <span class="wood-chip">🧊 Nấu từ đồ có sẵn trong tủ lạnh</span>
-            <span class="wood-chip">👨‍👩‍👧‍👦 Hồ sơ cả gia đình</span>
+            <span class="wood-chip" data-i18n="app.pill1">🌤 Gợi ý theo thời tiết</span>
+            <span class="wood-chip" data-i18n="app.pill2">🧊 Nấu từ đồ có sẵn trong tủ lạnh</span>
+            <span class="wood-chip" data-i18n="app.pill3">👨‍👩‍👧‍👦 Hồ sơ cả gia đình</span>
           </div>
         </div>
 
@@ -95,13 +97,13 @@
             <div class="hero-art-wrap">
               <img src="assets/images/meals-hero-tray.jpg" alt="Giao diện tinh thần sổ tay Ghibli của ứng dụng Daily Mate" class="hero-bowl-img hero-meal-cover" width="480" height="360" />
               <div class="floating-tag tag-top-left"><img src="assets/images/logo-cat.png" alt="" width="24" height="24" style="border-radius:6px;" /><span>Daily Mate v1.0</span></div>
-              <div class="floating-tag tag-top-right"><img src="assets/images/icon-region.webp" alt="" width="24" height="24" /><span>Khẩu vị 3 miền</span></div>
+              <div class="floating-tag tag-top-right"><img src="assets/images/icon-region.webp" alt="" width="24" height="24" /><span data-i18n="app.tagRight">Khẩu vị 3 miền</span></div>
             </div>
             <div class="mascot-row" style="cursor:default;">
               <div class="mascot-lottie" data-lottie="assets/animations/cat-dance.json" aria-hidden="true"></div>
               <div class="mascot-bubble">
-                <span class="mascot-speaker">Mèo Cam mời bạn dùng thử:</span>
-                <p class="mascot-quote">Hôm nay trời nắng nóng hay se lạnh, cứ mở Daily Mate lên để Mèo chọn đúng món cho cả nhà nha! 🍲</p>
+                <span class="mascot-speaker" data-i18n="app.catTitle">Mèo Cam mời bạn dùng thử:</span>
+                <p class="mascot-quote" data-i18n="app.catQuote">Hôm nay trời nắng nóng hay se lạnh, cứ mở Daily Mate lên để Mèo chọn đúng món cho cả nhà nha! 🍲</p>
               </div>
             </div>
           </div>
@@ -113,45 +115,45 @@
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <div class="section-badge"><div class="mini-lottie" data-lottie="assets/animations/icon-suggest.json" aria-hidden="true"></div><span>6 tính năng nổi bật trong App</span></div>
-          <h2 class="section-title">Vì sao gia đình Việt yêu thích Daily Mate?</h2>
+          <div class="section-badge"><div class="mini-lottie" data-lottie="assets/animations/icon-suggest.json" aria-hidden="true"></div><span data-i18n="app.secFeatBadge">6 tính năng nổi bật trong App</span></div>
+          <h2 class="section-title" data-i18n="app.secFeatTitle">Vì sao gia đình Việt yêu thích Daily Mate?</h2>
           <p class="section-desc">Thiết kế phong cách sổ tay vẽ tay Studio Ghibli ấm áp, dễ dùng từ bạn trẻ đến ông bà lớn tuổi.</p>
         </div>
 
         <div class="app-feature-grid">
           <article class="app-feature-card parchment-card">
             <img src="assets/images/icon-region.webp" alt="" class="action-icon" width="54" height="54" />
-            <h3 class="action-title">Đọc thời tiết &amp; Khẩu vị 3 miền</h3>
+            <h3 class="action-title" data-i18n="app.f1Title">Đọc thời tiết &amp; Khẩu vị 3 miền</h3>
             <p class="action-desc">Trời nóng ưu tiên canh mát dễ ăn, trời mưa se lạnh gợi ý món kho gừng ấm bụng đúng khẩu vị Bắc – Trung – Nam.</p>
           </article>
 
           <article class="app-feature-card parchment-card">
             <img src="assets/images/icon-budget.webp" alt="" class="action-icon" width="54" height="54" />
-            <h3 class="action-title">Tủ lạnh nhà mình (400+ nguyên liệu)</h3>
+            <h3 class="action-title" data-i18n="app.f2Title">Tủ lạnh nhà mình (400+ nguyên liệu)</h3>
             <p class="action-desc">Chọn nhanh những thứ đang có sẵn trong tủ lạnh, app tự tìm món nấu được ngay và báo chính xác còn thiếu nguyên liệu nào.</p>
           </article>
 
           <article class="app-feature-card parchment-card">
             <img src="assets/images/icon-allergy.webp" alt="" class="action-icon" width="54" height="54" />
-            <h3 class="action-title">Lọc dị ứng &amp; Chế độ ăn tự động</h3>
+            <h3 class="action-title" data-i18n="app.f3Title">Lọc dị ứng &amp; Chế độ ăn tự động</h3>
             <p class="action-desc">Tự động loại bỏ hoàn toàn món chứa thành phần gây dị ứng (tôm cua, lạc, sữa, gluten...) và hỗ trợ chế độ ăn chay, ăn cá, lành mạnh.</p>
           </article>
 
           <article class="app-feature-card parchment-card">
             <img src="assets/images/icon-personal.webp" alt="" class="action-icon" width="54" height="54" />
-            <h3 class="action-title">Hồ sơ nhiều thành viên gia đình</h3>
+            <h3 class="action-title" data-i18n="app.f4Title">Hồ sơ nhiều thành viên gia đình</h3>
             <p class="action-desc">Tạo riêng hồ sơ với avatar mèo siêu đáng yêu cho Ông Bà, Bố Mẹ, Bé nhỏ — mỗi người một mục tiêu cân nặng và khẩu vị riêng.</p>
           </article>
 
           <article class="app-feature-card parchment-card">
             <img src="assets/images/icon-metrics.webp" alt="" class="action-icon" width="54" height="54" />
-            <h3 class="action-title">Theo dõi BMI &amp; Lịch sử bữa ăn</h3>
+            <h3 class="action-title" data-i18n="app.f5Title">Theo dõi BMI &amp; Lịch sử bữa ăn</h3>
             <p class="action-desc">Ghi nhận chỉ số cân nặng/chiều cao, lưu món đã ăn để tránh lặp món quá dày và giữ chuỗi ăn uống lành mạnh mỗi ngày.</p>
           </article>
 
           <article class="app-feature-card parchment-card">
             <img src="assets/images/icon-timer.webp" alt="" class="action-icon" width="54" height="54" />
-            <h3 class="action-title">Hướng dẫn từng bước &amp; Nhắc bữa</h3>
+            <h3 class="action-title" data-i18n="app.f6Title">Hướng dẫn từng bước &amp; Nhắc bữa</h3>
             <p class="action-desc">Xem công thức chia bước rõ ràng, hẹn giờ nhắc chuẩn bị bữa trưa/tối và hỗ trợ song ngữ Việt – Anh tiện lợi.</p>
           </article>
         </div>
@@ -161,7 +163,7 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-title">Cả gia đình Mèo đang chờ bạn trong Daily Mate!</h2>
+          <h2 class="section-title" data-i18n="app.secFamTitle">Cả gia đình Mèo đang chờ bạn trong Daily Mate!</h2>
           <p class="section-desc">Mỗi thành viên trong nhà đều có một nhân vật mèo đồng hành riêng.</p>
         </div>
         <div class="family-grid">
@@ -195,27 +197,28 @@
       <div class="footer-brand">
         <div class="footer-brand-head">
           <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" width="44" height="44" class="brand-logo" />
-          <div><strong class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</strong><p class="footer-tagline">Cơm nhà ấm bụng · Đồng hành cùng Daily Mate</p></div>
+          <div><strong class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</strong><p class="footer-tagline">Cơm nhà ấm bụng · Đồng hành cùng Daily Mate</p></div>
         </div>
         <p class="disclaimer-box"><strong>Thông tin ứng dụng:</strong> Package Android: <code>com.vietmanh.dailymate</code>. Xem chi tiết quyền riêng tư tại <a href="privacy.html" style="text-decoration:underline;font-weight:700;">Chính sách bảo mật (/privacy)</a>.</p>
       </div>
       <div class="footer-links">
-        <h4>Khám phá nhanh</h4>
-        <a href="index.html">Trang chủ</a>
-        <a href="index.html#chuyen-de">7 Chuyên đề bệnh lý</a>
-        <a href="bua-an.html">Thực đơn Các Bữa Ăn</a>
-        <a href="tinh-bmi-calo.html">Tính BMI &amp; Calo</a>
-        <a href="privacy.html">Chính sách bảo mật</a>
+        <h4 data-i18n="common.footerQuickTitle">Khám phá nhanh</h4>
+        <a href="index.html" data-i18n="nav.home">Trang chủ</a>
+        <a href="index.html#chuyen-de" data-i18n="common.footerAllGuides">7 Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+        <a href="tinh-bmi-calo.html" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="privacy.html" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
       </div>
       <div class="footer-mascot">
         <div class="footer-cat-lottie" data-lottie="assets/animations/cat-lazy.json" aria-hidden="true"></div>
         <p class="footer-signoff">“Hẹn gặp bạn trong căn bếp Daily Mate nha~” 🐾</p>
       </div>
     </div>
-    <div class="footer-bottom"><div class="container footer-bottom-inner"><span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Daily Mate</span><a href="#top" class="back-to-top">Lên đầu trang ↑</a></div></div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Daily Mate</span><a href="#top" class="back-to-top" data-i18n="common.backToTop">Lên đầu trang ↑</a></div></div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
   <script src="js/lottie-manager.js" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {

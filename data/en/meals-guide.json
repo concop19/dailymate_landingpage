@@ -1,0 +1,226 @@
+{
+  "pageTitle": "Daily Balanced Meal Trays",
+  "mascotQuotes": [
+    "No more stressing over 'what should we eat today?' — Cat already paired complete balanced trays for you! 🍱",
+    "Filter by Breakfast, Lunch, Dinner, or Health Goal to grab a ready-to-shop grocery checklist~ 🛒",
+    "A nourishing meal tray always shines with 4 elements: Greens · Lean Protein · Slow Carbs · Light Fruit!",
+    "Tap Grocery Checklist on any tray to tick off ingredients right on your phone at the market! 🐾"
+  ],
+  "mealTrays": [
+    {
+      "id": "sang-mien-dong-than",
+      "mealTime": "breakfast",
+      "mealTimeLabel": "🌅 Breakfast",
+      "title": "Kidney-Gentle Breakfast: Glass Noodle Soup & Warm Tea",
+      "healthTags": ["kidney", "gout"],
+      "healthLabels": ["Kidney", "Gout"],
+      "totalKcal": 365,
+      "prepTime": 15,
+      "cost": "~$1.2",
+      "courses": [
+        { "role": "Main", "name": "Glass noodles (60g) with lean minced pork (25g) & bean sprouts, low-salt" },
+        { "role": "Drink", "name": "1 cup warm plain water or mild herbal tea" }
+      ],
+      "whyGood": "Glass noodles deliver clean energy with minimal protein and potassium, giving kidneys a gentle morning start.",
+      "shoppingList": ["60g pure glass noodles (miến dong)", "25g lean pork tenderloin", "50g fresh bean sprouts", "Scallions & shallot", "1 tsp plant oil"]
+    },
+    {
+      "id": "sang-yen-mach-duong-huyet",
+      "mealTime": "breakfast",
+      "mealTimeLabel": "🌅 Breakfast",
+      "title": "Steady Glucose & Heart Breakfast: Savory Oat & Egg Bowl",
+      "healthTags": ["diabetes", "heart", "hypertension"],
+      "healthLabels": ["Blood Sugar", "Heart Health", "Blood Pressure"],
+      "totalKcal": 310,
+      "prepTime": 12,
+      "cost": "~$1.0",
+      "courses": [
+        { "role": "Main", "name": "Rolled oats (45g) simmered with 1 egg & leafy greens (100g)" },
+        { "role": "Drink", "name": "1 cup warm unsweetened green tea" }
+      ],
+      "whyGood": "Oat Beta-glucan soluble fiber keeps morning glucose smooth and helps sweep away bad LDL cholesterol.",
+      "shoppingList": ["45g rolled oats", "1 egg", "100g bok choy or spinach", "Fresh ginger & scallions", "Olive oil"]
+    },
+    {
+      "id": "sang-xoi-lac-gout",
+      "mealTime": "breakfast",
+      "mealTimeLabel": "🌅 Breakfast",
+      "title": "NIN Gout Standard Breakfast: Peanut Sticky Rice & Milk",
+      "healthTags": ["gout", "family"],
+      "healthLabels": ["Gout", "Whole Family"],
+      "totalKcal": 390,
+      "prepTime": 10,
+      "cost": "~$1.0",
+      "courses": [
+        { "role": "Main", "name": "Light peanut sticky rice (40g glutinous rice + 10g peanuts)" },
+        { "role": "Mid-morning", "name": "200ml low-fat unsweetened fresh milk" }
+      ],
+      "whyGood": "Straight from the NIN TR-VDD-0013 1600 kcal menu: virtually purine-free, while low-fat dairy helps lower uric acid.",
+      "shoppingList": ["40g glutinous rice", "10g peanuts", "200ml unsweetened low-fat milk"]
+    },
+    {
+      "id": "trua-mam-gout-chuan",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Lunch",
+      "title": "Northern Gout-Friendly Lunch: Ginger Chicken · Cabbage · Sweet-Leaf Soup",
+      "healthTags": ["gout", "family"],
+      "healthLabels": ["Gout", "Whole Family"],
+      "totalKcal": 560,
+      "prepTime": 30,
+      "cost": "~$2.6",
+      "courses": [
+        { "role": "Carb", "name": "1 neat bowl steamed rice (75g dry rice)" },
+        { "role": "Protein", "name": "Skinless chicken sautéed lightly with ginger (50g)" },
+        { "role": "Veggie", "name": "Garlic stir-fried white cabbage (150g)" },
+        { "role": "Soup & Fruit", "name": "Sweet-leaf soup (rau ngót) + 2 fresh pomelo segments" }
+      ],
+      "whyGood": "Controlled lean white-meat protein paired with Vitamin C powerhouses (sweet leaf 185mg & pomelo 95mg) to flush uric acid.",
+      "shoppingList": ["75g white rice", "50g skinless chicken", "150g white cabbage", "50g sweet leaf (rau ngót)", "2 pomelo segments", "Ginger, garlic, plant oil"]
+    },
+    {
+      "id": "trua-mam-dash-huyet-ap",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Lunch",
+      "title": "Vietnamese DASH Lunch: Lemongrass Steamed Fish & Spinach Soup",
+      "healthTags": ["hypertension", "heart", "diabetes"],
+      "healthLabels": ["Blood Pressure", "Heart Health", "Blood Sugar"],
+      "totalKcal": 540,
+      "prepTime": 25,
+      "cost": "~$3.0",
+      "courses": [
+        { "role": "Carb", "name": "2/3 bowl brown & white rice blend" },
+        { "role": "Main", "name": "Basa fish steamed with ginger, lemongrass & fresh lime (100g)" },
+        { "role": "Soup", "name": "Spinach & silken tofu soup with fresh shiitake" },
+        { "role": "Side", "name": "Fresh cherry tomatoes & cucumber (no salt dip)" }
+      ],
+      "whyGood": "Cuts over 40% sodium using fragrant lemongrass & lime while loading up on Potassium and Omega-3s.",
+      "shoppingList": ["100g basa fish", "150g spinach", "1 block silken tofu", "4 fresh shiitake", "Lemongrass, ginger, lime, cherry tomatoes"]
+    },
+    {
+      "id": "trua-mam-than-1600",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Lunch",
+      "title": "Kidney-Gentle Lunch: Steamed Snakehead Fish & Winter Melon",
+      "healthTags": ["kidney"],
+      "healthLabels": ["Kidney"],
+      "totalKcal": 520,
+      "prepTime": 28,
+      "cost": "~$2.4",
+      "courses": [
+        { "role": "Carb", "name": "1 neat bowl white rice (75g dry rice)" },
+        { "role": "Protein", "name": "Ginger-steamed snakehead fish, low-salt (45g)" },
+        { "role": "Veggie", "name": "Double-boiled white cabbage drizzled with 1 tsp olive oil" },
+        { "role": "Soup & Fruit", "name": "Light winter melon soup (80ml broth) + 1/2 peeled apple" }
+      ],
+      "whyGood": "Carefully balances controlled protein, ultra-low sodium, and low-potassium vegetables & fruit.",
+      "shoppingList": ["75g white rice", "45g snakehead fish", "120g white cabbage", "80g winter melon", "1/2 apple", "Fresh ginger, olive oil"]
+    },
+    {
+      "id": "trua-mam-tim-mach",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Lunch",
+      "title": "Heart-Healthy Lunch: Seared Salmon, Asparagus & Brown Rice",
+      "healthTags": ["heart", "diabetes", "hypertension"],
+      "healthLabels": ["Heart Health", "Blood Sugar", "Blood Pressure"],
+      "totalKcal": 570,
+      "prepTime": 20,
+      "cost": "~$4.5",
+      "courses": [
+        { "role": "Carb", "name": "2/3 bowl soft brown rice" },
+        { "role": "Main", "name": "Crispy-skin seared salmon (120g) with asparagus & cherry tomatoes" },
+        { "role": "Soup", "name": "Light shiitake & greens soup" }
+      ],
+      "whyGood": "EPA/DHA Omega-3s from salmon plus soluble fiber from brown rice and mushrooms help lower triglycerides.",
+      "shoppingList": ["120g salmon fillet", "120g asparagus", "80g cherry tomatoes", "65g brown rice", "Shiitake mushrooms, lemon"]
+    },
+    {
+      "id": "toi-mam-duong-huyet",
+      "mealTime": "dinner",
+      "mealTimeLabel": "🌙 Dinner",
+      "title": "Steady-Glucose Dinner: Seared Chicken · Okra · Bitter Melon Soup",
+      "healthTags": ["diabetes", "heart"],
+      "healthLabels": ["Blood Sugar", "Heart Health"],
+      "totalKcal": 490,
+      "prepTime": 25,
+      "cost": "~$2.6",
+      "courses": [
+        { "role": "Eat First", "name": "Boiled okra & broccoli florets (180g)" },
+        { "role": "Main", "name": "Lemon-pepper seared chicken breast (100g)" },
+        { "role": "Soup", "name": "Stuffed bitter melon soup with wood-ear mushroom" },
+        { "role": "Eat Last", "name": "1/2–2/3 bowl brown rice" }
+      ],
+      "whyGood": "Light evening carbs with okra and bitter melon help keep next-morning fasting glucose steady.",
+      "shoppingList": ["100g skinless chicken breast", "180g okra & broccoli", "1 bitter melon", "50g lean pork + wood-ear", "Brown rice"]
+    },
+    {
+      "id": "toi-mam-thanh-dam-chay",
+      "mealTime": "dinner",
+      "mealTimeLabel": "🌙 Dinner",
+      "title": "Light Plant-Based Dinner: Steamed Tofu, Shiitake & Bok Choy",
+      "healthTags": ["heart", "hypertension", "gout", "family"],
+      "healthLabels": ["Heart Health", "Blood Pressure", "Gout", "Whole Family"],
+      "totalKcal": 430,
+      "prepTime": 20,
+      "cost": "~$1.8",
+      "courses": [
+        { "role": "Carb", "name": "2/3 bowl mixed brown & white rice" },
+        { "role": "Main", "name": "Silky steamed tofu with light ginger-shiitake glaze" },
+        { "role": "Greens", "name": "Blanched bok choy finished with sesame oil" },
+        { "role": "Fruit", "name": "1 fresh orange eaten in segments" }
+      ],
+      "whyGood": "100% plant protein with zero cholesterol — gentle on digestion for restful sleep and happy arteries.",
+      "shoppingList": ["2 blocks soft tofu", "80g fresh shiitake", "180g bok choy", "1 fresh orange", "Ginger, light soy sauce, sesame oil"]
+    },
+    {
+      "id": "toi-mam-than-mien-xao",
+      "mealTime": "dinner",
+      "mealTimeLabel": "🌙 Dinner",
+      "title": "Kidney-Gentle Dinner: Chayote Glass Noodles & Steamed Egg Whites",
+      "healthTags": ["kidney"],
+      "healthLabels": ["Kidney"],
+      "totalKcal": 460,
+      "prepTime": 20,
+      "cost": "~$1.5",
+      "courses": [
+        { "role": "Main", "name": "Glass noodles (55g) stir-fried with double-boiled chayote & carrot" },
+        { "role": "Protein", "name": "2 ginger-steamed egg whites (low phosphorus)" },
+        { "role": "Fruit", "name": "1/2 peeled fresh pear" }
+      ],
+      "whyGood": "Egg whites provide ultra-clean protein with minimal phosphorus, while blanched chayote & carrots keep potassium low.",
+      "shoppingList": ["55g glass noodles", "2 eggs (whites only)", "120g chayote & carrot", "1/2 fresh pear", "Ginger, plant oil"]
+    },
+    {
+      "id": "phu-che-san-day-tao",
+      "mealTime": "snack",
+      "mealTimeLabel": "🍵 Snack",
+      "title": "Kidney-Gentle Snack: Warm Kudzu Starch Pudding",
+      "healthTags": ["kidney", "gout"],
+      "healthLabels": ["Kidney", "Gout"],
+      "totalKcal": 135,
+      "prepTime": 8,
+      "cost": "~$0.5",
+      "courses": [
+        { "role": "Snack", "name": "1 small warm bowl kudzu starch pudding (25g starch + hint of ginger)" }
+      ],
+      "whyGood": "Delivers clean calories to prevent malnutrition on low-protein diets with virtually zero sodium or potassium.",
+      "shoppingList": ["25g pure kudzu starch (bột sắn dây)", "1 thin ginger slice", "Pinch of sugar (omit if diabetic)"]
+    },
+    {
+      "id": "phu-sua-chua-hat",
+      "mealTime": "snack",
+      "mealTimeLabel": "🍵 Snack",
+      "title": "Heart & Glucose Snack: Unsweetened Yogurt, Walnuts & Guava",
+      "healthTags": ["diabetes", "heart", "hypertension", "family"],
+      "healthLabels": ["Blood Sugar", "Heart Health", "Blood Pressure", "Whole Family"],
+      "totalKcal": 165,
+      "prepTime": 3,
+      "cost": "~$0.8",
+      "courses": [
+        { "role": "Snack", "name": "100g unsweetened low-fat yogurt + 15g raw unsalted walnuts/almonds" },
+        { "role": "Fruit", "name": "1/2 fresh guava or 2 pomelo segments" }
+      ],
+      "whyGood": "Tames 4 PM hunger without spiking glucose while delivering Calcium and plant Omega-3s.",
+      "shoppingList": ["100g unsweetened yogurt", "15g unsalted walnuts or almonds", "1/2 fresh guava"]
+    }
+  ]
+}

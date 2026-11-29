@@ -1,0 +1,200 @@
+{
+  "slug": "cao-huyet-ap",
+  "pageTitle": "High Blood Pressure Nutrition Guide (DASH)",
+  "quickPills": [
+    "🧂 Under 1 tsp salt/day (< 5g)",
+    "🥬 Boost Potassium from greens & fish",
+    "🍋 Use lime, ginger & garlic instead of salt"
+  ],
+  "mascotQuotes": [
+    "Cut just half a spoon of fish sauce per meal and your blood vessels will thank you right away! 💛",
+    "Low-salt flavor secret: brighten dishes with fresh lime, ginger strips, lemongrass, and herbs~ 🍋",
+    "Spinach, pumpkin, tomatoes, bananas, and steamed fish pack natural Potassium to balance Sodium!",
+    "Watch out for 'hidden salt' in pickled veggies, dried fish, instant noodles, and restaurant broths!",
+    "Check blood pressure at the same time morning & evening and enjoy a 30-minute daily walk! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "Why is High Blood Pressure called the 'silent killer'?",
+      "answer": "Hypertension means blood pushes against artery walls at persistently high pressure (≥ 140/90 mmHg). Many people feel zero symptoms until complications affect the heart, brain (stroke), or kidneys."
+    },
+    {
+      "question": "Why does salty food push blood pressure up?",
+      "answer": "Sodium attracts and holds extra water inside your bloodstream. Higher blood volume forces your heart to pump harder and keeps constant pressure on vessel walls."
+    },
+    {
+      "question": "What is the DASH diet recommended by cardiologists?",
+      "answer": "DASH (Dietary Approaches to Stop Hypertension) lowers sodium while emphasizing leafy greens, fruits, whole grains, fish, lean poultry, and unsalted nuts — rich in Potassium, Calcium, and Magnesium that naturally relax arteries."
+    },
+    {
+      "question": "How much salt per day is safe?",
+      "answer": "WHO recommends under 5g of total salt/day (less than 1 level teaspoon / ~2,000mg Sodium) — including salt hidden in fish sauce, soy sauce, bouillon powder, and packaged foods."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/hypertension-hero-meal.jpg",
+    "imageAlt": "Low-sodium Vietnamese DASH meal with steamed fish and spinach soup",
+    "chip": "🍋 The Art of Tasty Low-Salt Cooking",
+    "title": "3 Gentle Steps to Cut Salt in 14 Days",
+    "steps": [
+      { "step": "Step 1", "title": "Wake up flavor with natural aromatics", "desc": "Use ginger, garlic, lemongrass, roasted shallots, black pepper, dill, basil, and fresh lime/tamarind so dishes taste vibrant without heavy salt." },
+      { "step": "Step 2", "title": "Take the dipping fish-sauce bowl off the table", "desc": "Habitual dipping doubles meal sodium. If dipping, dilute heavily with warm water, lime juice, and garlic." },
+      { "step": "Step 3", "title": "Step down salt by 20–30% each week", "desc": "Taste buds reset surprisingly fast — within 2 weeks you'll savor the natural sweetness of fresh fish and greens." }
+    ]
+  },
+  "actionSteps": [
+    { "icon": "assets/images/icon-taste.webp", "title": "Keep Total Salt < 5g/day", "desc": "Home cooking lets you control exact salt and fish sauce instead of salty restaurant broths." },
+    { "icon": "assets/images/icon-diet.webp", "title": "Eat 400–500g Potassium-Rich Produce", "desc": "Spinach, sweet leaf, pumpkin, tomatoes, bananas, and avocado help flush excess sodium." },
+    { "icon": "assets/images/icon-allergy.webp", "title": "Skip Pickles & Processed Meats", "desc": "Pickled mustard, dried fish, shrimp paste, sausages, and instant noodles hide massive sodium." },
+    { "icon": "assets/images/icon-metrics.webp", "title": "Enjoy Omega-3 Fish 2–3x Weekly", "desc": "Steamed mackerel, salmon, and basa keep arteries supple and calm inflammation." },
+    { "icon": "assets/images/icon-reminder.webp", "title": "Limit Alcohol & Strong Coffee", "desc": "Excess alcohol and heavy caffeine tighten blood vessels and cause sudden BP swings." },
+    { "icon": "assets/images/icon-timer.webp", "title": "Sleep Well & Move 30 Min Daily", "desc": "Brisk walking, yoga, and deep breathing pair seamlessly with taking BP meds on schedule." }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Hidden Sodium Traps (Limit / Avoid)",
+      "note": "Just one serving of these salty staples can exceed your entire 2,000mg daily Sodium budget.",
+      "items": [
+        { "name": "Shrimp Paste / Salty Fish Sauce", "metric": "Sodium ~7,000–9,000 mg/100g", "tag": "Ultra Salty", "tip": "Use tiny seasoning amounts only; avoid heavy dipping." },
+        { "name": "Instant Noodles (1 pack)", "metric": "Sodium ~1,500–2,000 mg/pack", "tag": "Full Day's Salt", "tip": "If unavoidable, use only 1/3 seasoning packet and pile in fresh greens." },
+        { "name": "Pickled Mustard / Salted Eggplant", "metric": "Sodium ~1,200–1,800 mg/100g", "tag": "Heavy Water Retention", "tip": "Swap for fresh boiled greens or light lime-herb salads." },
+        { "name": "Dried Fish / Dried Shrimp", "metric": "Sodium ~1,500–3,000 mg/100g", "tag": "Rapid BP Spike", "tip": "Choose fresh fish steamed with ginger and lemongrass." },
+        { "name": "Sausages / Deli Meats / Pork Roll", "metric": "Sodium ~900–1,400 mg/100g", "tag": "Salt + Saturated Fat", "tip": "Switch to poached chicken, lean pork, or eggs." },
+        { "name": "Restaurant Pho / Noodle Broths", "metric": "Sodium ~1,200–1,800 mg/bowl", "tag": "Hidden Bouillon", "tip": "When dining out, leave most of the salty broth behind." },
+        { "name": "Alcohol & Beer", "metric": "Raises Heart Rate & BP", "tag": "Blunts Meds", "tip": "Swap for plain water, chamomile, or warm herbal tea." },
+        { "name": "Deep-Fried Foods / Animal Lard", "metric": "Stiffens Arteries", "tag": "Heart & Vessel Risk", "tip": "Use air-frying, steaming, or boiling instead." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Potassium & Magnesium Stars (Prioritize)",
+      "note": "Note: If you have high blood pressure WITH advanced kidney disease, confirm your potassium allowance with your doctor.",
+      "items": [
+        { "name": "Fresh Spinach", "metric": "Potassium ~558mg · Magnesium ~79mg", "tag": "Vessel Relaxer", "tip": "Makes a delicious 10-minute soup with silken tofu." },
+        { "name": "Ripe Banana / Avocado", "metric": "Potassium ~358–485 mg/100g", "tag": "Balances Sodium", "tip": "1 banana makes an effortless potassium-rich snack." },
+        { "name": "Ripe Tomatoes / Pumpkin", "metric": "Lycopene + Potassium", "tag": "Artery Shield", "tip": "Great in light soups or unsalted fresh salads." },
+        { "name": "Mackerel / Salmon / Basa", "metric": "Rich in Omega-3", "tag": "Supple Arteries", "tip": "Steam with lemongrass, ginger, and lime for zero-guilt flavor." },
+        { "name": "Rolled Oats & Brown Rice", "metric": "Soluble Fiber", "tag": "DASH Staple", "tip": "Supports both healthy blood pressure and cholesterol." },
+        { "name": "Unsweetened Low-Fat Yogurt", "metric": "Natural Calcium", "tag": "BP Regulation", "tip": "1 cup daily supports smooth blood vessel tone." },
+        { "name": "Fresh Garlic & Ginger", "metric": "Natural Allicin", "tag": "Golden Aromatics", "tip": "Boosts taste while gently supporting circulation." },
+        { "name": "Tofu & Unsalted Raw Nuts", "metric": "Plant Protein + Magnesium", "tag": "Zero Cholesterol", "tip": "Always pick dry-roasted unsalted nuts." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "1-Day Vietnamese DASH Sample Menu (~1600 kcal)",
+    "meta": "Total salt < 4g/day · Rich in natural Potassium, Magnesium & Calcium from greens, fish, and low-fat yogurt",
+    "rows": [
+      { "meal": "Breakfast: Low-Salt Pumpkin Oat Porridge & Plain Yogurt", "items": [{ "food": "Rolled oats: 45g · Pumpkin: 100g · Lean minced pork: 30g", "unit": "1 warm bowl" }, { "food": "Unsweetened low-fat yogurt: 100g", "unit": "1 small cup" }] },
+      { "meal": "Mid-Morning Snack: Ripe Banana", "items": [{ "food": "Fresh banana: 100g", "unit": "1 medium banana" }] },
+      {
+        "meal": "Lunch: Mixed Brown Rice, Lemongrass-Lime Steamed Basa & Spinach Tofu Soup",
+        "items": [
+          { "food": "Brown & white rice blend: 70g dry", "unit": "1 neat bowl" },
+          { "food": "Steamed basa with ginger, lemongrass & lime: 100g", "unit": "1 medium steak" },
+          { "food": "Spinach & silken tofu soup: 150g greens + 80g tofu", "unit": "1 generous bowl" },
+          { "food": "Cherry tomatoes & cucumber: 100g", "unit": "1 small plate (no salt)" }
+        ]
+      },
+      { "meal": "Afternoon Snack: Unsalted Nuts & Warm Green Tea", "items": [{ "food": "Dry-roasted unsalted almonds or cashews: 15g", "unit": "1 small handful" }] },
+      {
+        "meal": "Dinner: Steamed Rice, Shiitake Steamed Tofu, Boiled Bok Choy & Orange",
+        "items": [
+          { "food": "Rice: 65g dry", "unit": "2/3 bowl" },
+          { "food": "Steamed tofu with light ginger-shiitake glaze: 120g tofu + 50g mushrooms", "unit": "1 medium plate" },
+          { "food": "Blanched bok choy: 180g", "unit": "1 full plate" },
+          { "food": "Fresh orange: 150g", "unit": "1 medium orange" }
+        ]
+      }
+    ],
+    "stageNote": "Important note: The DASH diet powerfully supports blood pressure control, but NEVER stop or reduce prescribed hypertension medication on your own even when readings improve."
+  },
+  "dishes": [
+    {
+      "id": "ha-ca-basa-hap-gung-sa",
+      "title": "Low-Salt Lemongrass, Ginger & Lime Steamed Basa",
+      "regionLabel": "Southern",
+      "typeLabel": "Main Dish",
+      "cookTime": 22,
+      "costLabel": "~$2.2",
+      "calories": 260,
+      "protein": "26g",
+      "thirdVal": "50% Less Salt",
+      "thirdLabel": "Sodium Cut",
+      "badges": ["Omega-3 Rich", "Fragrant Herbs", "Zero Frying"],
+      "summary": "Crushed lemongrass, ginger strips, and fresh lime create vibrant flavor with barely any fish sauce.",
+      "ingredientsMain": ["300g basa steaks (belly fat trimmed)", "2 smashed lemongrass stalks, 1 julienned ginger", "1/2 fresh lime, dill, scallions"],
+      "ingredientsSide": ["1/2 tbsp light fish sauce, 1/2 tsp black pepper"],
+      "steps": [
+        "Line a steaming plate with lemongrass and half the ginger.",
+        "Place fish on top, drizzle 1/2 tbsp light fish sauce and pepper; steam 15–18 minutes.",
+        "Top with herbs and squeeze fresh lime right before serving."
+      ],
+      "catNote": "Bright fresh lime tricks your palate into tasting rich savory depth with half the sodium!"
+    },
+    {
+      "id": "ha-canh-cai-bo-xoi-dau-phu",
+      "title": "Potassium-Rich Spinach & Silken Tofu Soup",
+      "regionLabel": "Northern",
+      "typeLabel": "Soup",
+      "cookTime": 12,
+      "costLabel": "~$1.1",
+      "calories": 125,
+      "protein": "11g",
+      "thirdVal": "High Potassium",
+      "thirdLabel": "Mineral",
+      "badges": ["DASH Classic", "Ready in 12m", "Naturally Sweet"],
+      "summary": "Fresh shiitake broth gives this spinach and silken tofu soup deep umami with almost no salt.",
+      "ingredientsMain": ["250g fresh spinach", "1 block silken tofu cubed", "4 sliced fresh shiitake mushrooms"],
+      "ingredientsSide": ["1 tsp toasted sesame oil, 1/3 tsp low-sodium salt"],
+      "steps": [
+        "Simmer shiitake slices in 700ml water for 5 minutes for natural umami.",
+        "Add silken tofu for 2 minutes, then spinach for 1.5 minutes.",
+        "Finish with sesame oil and serve immediately."
+      ],
+      "catNote": "Fresh shiitake is nature's zero-sodium umami booster!"
+    },
+    {
+      "id": "ha-ca-thu-kho-thom-nhat",
+      "title": "Central Low-Salt Mackerel Braised with Pineapple",
+      "regionLabel": "Central",
+      "typeLabel": "Main Dish",
+      "cookTime": 30,
+      "costLabel": "~$3.2",
+      "calories": 305,
+      "protein": "29g",
+      "thirdVal": "40% Less Salt",
+      "thirdLabel": "Sodium Cut",
+      "badges": ["Omega-3 Rich", "Naturally Tangy", "Family Favorite"],
+      "summary": "Ripe pineapple and tomatoes give traditional Central braised mackerel bold flavor without heavy saltiness.",
+      "ingredientsMain": ["300g mackerel steaks", "1/4 sliced ripe pineapple, 2 ripe tomatoes", "1 smashed fresh turmeric root"],
+      "ingredientsSide": ["1 tbsp light fish sauce, shallots, garlic, 200ml water"],
+      "steps": [
+        "Lightly sear mackerel on a nonstick skillet.",
+        "Layer pineapple, tomatoes, and turmeric in a pot; top with fish.",
+        "Add diluted light fish sauce and simmer gently 20 minutes."
+      ],
+      "catNote": "Tangy pineapple balances savory notes naturally so even Central-style braised fish stays blood-pressure friendly!"
+    },
+    {
+      "id": "ha-salad-ca-chua-bo",
+      "title": "Zero-Salt Avocado, Cherry Tomato & Lime Olive Salad",
+      "regionLabel": "All Regions",
+      "typeLabel": "Light Dish",
+      "cookTime": 10,
+      "costLabel": "~$1.4",
+      "calories": 185,
+      "protein": "4g",
+      "thirdVal": "Potassium Star",
+      "thirdLabel": "Mineral",
+      "badges": ["Zero Salt", "Healthy Fats", "Antioxidants"],
+      "summary": "Creamy avocado and Lycopene-rich cherry tomatoes tossed in zesty lime and extra-virgin olive oil.",
+      "ingredientsMain": ["1/2 diced ripe avocado", "120g halved cherry tomatoes, 1/2 cucumber", "1 handful crisp lettuce"],
+      "ingredientsSide": ["1 tsp extra-virgin olive oil, juice of 1/2 lime, black pepper, cilantro"],
+      "steps": [
+        "Wash and chop fresh produce bite-size.",
+        "Whisk olive oil, lime juice, and cracked pepper; toss gently right before serving."
+      ],
+      "catNote": "Avocado and tomatoes are a dream duo for supple, healthy blood vessels!"
+    }
+  ]
+}

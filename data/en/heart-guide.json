@@ -1,0 +1,199 @@
+{
+  "slug": "tim-mach",
+  "pageTitle": "Heart Health & Cholesterol Nutrition Guide",
+  "quickPills": [
+    "🐟 2–3 fatty fish meals/week",
+    "🍄 Boost mushrooms, wood-ear & oats",
+    "🚫 Zero trans fat & poultry skin"
+  ],
+  "mascotQuotes": [
+    "Soluble fiber in rolled oats, okra, and shiitake acts like a tiny broom sweeping bad LDL away! 🧹",
+    "Two servings of salmon, mackerel, or herring a week is the sweetest gift for your heart~ 🐟",
+    "Remove poultry skin and swap deep-frying for 1 tsp olive oil pan-searing!",
+    "Let crushed garlic rest 10 minutes before cooking to activate maximum heart-friendly Allicin!",
+    "Walk briskly 30 minutes daily to naturally lift your protective HDL cholesterol! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "How does high cholesterol affect heart health?",
+      "answer": "When bad LDL cholesterol and triglycerides stay elevated, they gradually build plaque along artery walls, narrowing blood flow and raising the risk of coronary artery disease, heart attack, and stroke."
+    },
+    {
+      "question": "How do you tell Good Fats from Bad Fats?",
+      "answer": "Good fats (Omega-3 in fatty fish, olive oil, avocado, walnuts) boost protective HDL and calm vessel inflammation. Bad fats (animal lard, poultry skin, organ meats, reused frying oils with trans fats) spike bad LDL."
+    },
+    {
+      "question": "Why does soluble fiber naturally lower cholesterol?",
+      "answer": "Soluble fiber (in oats, okra, shiitake, wood-ear mushrooms, apples, and lentils) binds to bile acids and cholesterol in your gut so your body flushes them out before they enter your bloodstream."
+    },
+    {
+      "question": "Who should prioritize a heart-protective menu?",
+      "answer": "Anyone with high LDL-C or triglycerides, fatty liver, adults over 40, smokers, people with desk jobs, or those managing hypertension or diabetes."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/heart-hero-meal.jpg",
+    "imageAlt": "Heart-healthy Omega-3 salmon and oat mushroom soup",
+    "chip": "❤️ 3 Artery-Friendly Cooking Shifts",
+    "title": "Simple Kitchen Swaps That Cut 50% of Bad Fats",
+    "steps": [
+      { "step": "Step 1", "title": "Trim visible fat & poultry skin", "desc": "Remove chicken/duck skin, fatty pork belly, and organ meats before cooking; favor lean fish, tofu, and poultry breast." },
+      { "step": "Step 2", "title": "Swap deep-frying for steaming, boiling & nonstick searing", "desc": "Use an air fryer or nonstick skillet with just 1 tsp olive or soybean oil — never reuse old frying oil." },
+      { "step": "Step 3", "title": "Add 1 soluble-fiber dish every single day", "desc": "Morning oats, shiitake/wood-ear in savory dishes, or boiled okra gently bind and sweep away excess cholesterol." }
+    ]
+  },
+  "actionSteps": [
+    { "icon": "assets/images/icon-diet.webp", "title": "Eat Fatty Omega-3 Fish 2–3x Weekly", "desc": "Salmon, mackerel, herring, and basa help lower triglycerides and reduce clot risk." },
+    { "icon": "assets/images/icon-metrics.webp", "title": "Load Up on Soluble Fiber", "desc": "Prioritize rolled oats, brown rice, tofu, shiitake, wood-ear mushrooms, okra, apples, and legumes." },
+    { "icon": "assets/images/icon-allergy.webp", "title": "Eliminate Trans Fats & Organ Meats", "desc": "Skip fast food, cream-filled pastries, street deep-fries, pork brain, liver, and intestines." },
+    { "icon": "assets/images/icon-taste.webp", "title": "Cut Added Sugar to Lower Triglycerides", "desc": "Refined sugar and sweet drinks drive triglycerides sharply upward even without eating oil." },
+    { "icon": "assets/images/icon-budget.webp", "title": "Use Healthy Plant Oils Properly", "desc": "Choose olive, canola, soybean, or sesame oil — avoid overheating oil until it smokes." },
+    { "icon": "assets/images/icon-timer.webp", "title": "150 Minutes of Light Cardio Weekly", "desc": "30 minutes of brisk walking, cycling, or swimming 5 days/week noticeably boosts protective HDL." }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Foods That Raise Bad Cholesterol (Limit)",
+      "note": "Trim saturated fats, trans fats, and refined sugars to protect your coronary arteries.",
+      "items": [
+        { "name": "Organ Meats, Pork Brain & Excess Yolks", "metric": "Very High Cholesterol", "tag": "Spikes LDL", "tip": "Avoid brain, liver, and intestines; keep egg yolks to 2–3/week." },
+        { "name": "Fatty Pork Belly / Poultry Skin / Lard", "metric": "High Saturated Fat", "tag": "Plaque Risk", "tip": "Switch to lean tenderloin, skinless breast, fish, and tofu." },
+        { "name": "Deep-Fried Street Foods / Fried Chicken", "metric": "Reused Frying Oil", "tag": "Trans Fat Risk", "tip": "Trans fats simultaneously raise bad LDL and lower good HDL." },
+        { "name": "Cream Pastries / Packaged Cookies", "metric": "Shortening + Sugar", "tag": "Harms Arteries", "tip": "Swap for fresh fruit or raw unsalted walnuts." },
+        { "name": "Thick Coconut Cream / Sweet Desserts", "metric": "Saturated Fat + Sugar", "tag": "Raises Triglycerides", "tip": "Limit heavy coconut curries and sweet coconut puddings." },
+        { "name": "Sausages / Bacon / Pate", "metric": "Hidden Fat + Sodium", "tag": "Heart Burden", "tip": "Choose fresh home-cooked lean proteins." },
+        { "name": "Milk Tea / Sugary Sodas", "metric": "Refined Liquid Sugar", "tag": "Raises Lipids & Liver Fat", "tip": "Switch to warm unsweetened green tea or water." },
+        { "name": "Frequent Alcohol", "metric": "Spikes Triglycerides", "tag": "Stresses Heart Muscle", "tip": "Minimize alcoholic beverages." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Heart-Protective Superfoods (Prioritize)",
+      "note": "Packed with Omega-3s, Beta-glucan soluble fiber, and antioxidants for clear, flexible arteries.",
+      "items": [
+        { "name": "Salmon / Mackerel / Herring", "metric": "Rich EPA & DHA (Omega-3)", "tag": "Lowers Triglycerides", "tip": "Pan-sear lightly or steam to preserve delicate Omega-3s." },
+        { "name": "Whole Rolled Oats", "metric": "Rich Beta-Glucan", "tag": "Sweeps LDL", "tip": "One morning oat bowl helps noticeably reduce LDL-C." },
+        { "name": "Shiitake & Wood-Ear Mushrooms", "metric": "Beta-Glucan + Fiber", "tag": "Artery Helper", "tip": "Add delicious savory depth to steamed and stir-fried dishes." },
+        { "name": "Tofu & Soybeans", "metric": "Plant Protein · 0 Cholesterol", "tag": "Red Meat Swap", "tip": "2–3 tofu meals weekly dramatically cut saturated fat." },
+        { "name": "Walnuts / Almonds / Chia Seeds", "metric": "Plant Omega-3 (ALA)", "tag": "Boosts Good HDL", "tip": "15g unsalted raw nuts for a crunchy afternoon snack." },
+        { "name": "Extra-Virgin Olive Oil / Avocado", "metric": "Monounsaturated Fats", "tag": "Protects Arteries", "tip": "Drizzle lightly over salads or steamed veggies." },
+        { "name": "Asparagus / Broccoli / Okra", "metric": "Folate + Soluble Fiber", "tag": "Calms Inflammation", "tip": "Quickly steam or sauté to lock in crisp nutrients." },
+        { "name": "Unsweetened Green Tea", "metric": "Rich Catechins (EGCG)", "tag": "Antioxidant Shield", "tip": "1–2 warm cups in the morning or early afternoon." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "1-Day Heart & Cholesterol Sample Menu (~1600 kcal)",
+    "meta": "Rich in Omega-3, soluble fiber & plant protein · Minimal saturated fat and refined sugar",
+    "rows": [
+      { "meal": "Breakfast: Shiitake Oat Soup & Warm Green Tea", "items": [{ "food": "Rolled oats: 50g · Fresh shiitake: 50g · Shredded chicken: 30g", "unit": "1 warm savory bowl" }, { "food": "Unsweetened green tea", "unit": "1 small cup" }] },
+      { "meal": "Mid-Morning Snack: Whole Fresh Apple (with skin)", "items": [{ "food": "Fresh apple with skin (rich in Pectin): 150g", "unit": "1 small apple" }] },
+      {
+        "meal": "Lunch: Brown Rice, Seared Salmon with Asparagus & Spinach Soup",
+        "items": [
+          { "food": "Brown rice: 65g dry", "unit": "2/3 rice bowl" },
+          { "food": "Pan-seared salmon with asparagus & cherry tomatoes: 120g + 120g", "unit": "1 complete plate" },
+          { "food": "Light spinach & mushroom soup: 120g greens", "unit": "1 small bowl" }
+        ]
+      },
+      { "meal": "Afternoon Snack: Raw Walnuts & Unsweetened Soy Milk", "items": [{ "food": "Unsalted walnuts: 15g · Unsweetened soy milk: 180ml", "unit": "4–5 halves + 1 glass" }] },
+      {
+        "meal": "Dinner: Mixed Rice, Shiitake Steamed Tofu, Bok Choy & Pomelo",
+        "items": [
+          { "food": "Mixed brown & white rice: 60g dry", "unit": "2/3 rice bowl" },
+          { "food": "Steamed tofu with shiitake & wood-ear: 150g tofu + 60g mushrooms", "unit": "1 medium plate" },
+          { "food": "Blanched bok choy with olive oil: 180g", "unit": "1 full plate" },
+          { "food": "Fresh pomelo: 120g", "unit": "2 segments" }
+        ]
+      }
+    ],
+    "stageNote": "Medical reminder: If you take cholesterol-lowering Statins or blood thinners (Warfarin), check with your doctor before eating large amounts of grapefruit or abruptly changing Vitamin K-rich leafy green intake."
+  },
+  "dishes": [
+    {
+      "id": "tm-ca-hoi-mang-tay",
+      "title": "Crispy-Skin Seared Salmon, Asparagus & Cherry Tomatoes",
+      "regionLabel": "All Regions",
+      "typeLabel": "Main Dish",
+      "cookTime": 18,
+      "costLabel": "~$4.2",
+      "calories": 350,
+      "protein": "31g",
+      "thirdVal": "Omega-3 Star",
+      "thirdLabel": "Healthy Fat",
+      "badges": ["Heart-Healthy", "Minimal Oil", "Ready in 18m"],
+      "summary": "Salmon sears in its own healthy Omega-3 oils alongside folate-rich asparagus and sweet cherry tomatoes.",
+      "ingredientsMain": ["180g salmon fillet patted dry", "150g trimmed asparagus, 100g halved cherry tomatoes", "2 crushed garlic cloves, 1 lemon wedge"],
+      "ingredientsSide": ["1/2 tsp olive oil, pinch of salt, cracked pepper, fresh dill"],
+      "steps": [
+        "Season salmon lightly with pepper and a tiny pinch of salt.",
+        "Sear skin-side down 3 minutes until golden crisp, flip 2 minutes.",
+        "Toss asparagus and cherry tomatoes in the same skillet with garlic 2 minutes; squeeze fresh lemon."
+      ],
+      "catNote": "Salmon releases its own natural Omega-3 oil so you barely need any extra oil in the pan!"
+    },
+    {
+      "id": "tm-dau-phu-nam-dong-co",
+      "title": "Steamed Tofu with Shiitake Glaze & Bok Choy",
+      "regionLabel": "Central",
+      "typeLabel": "Light / Veg",
+      "cookTime": 20,
+      "costLabel": "~$1.3",
+      "calories": 195,
+      "protein": "15g",
+      "thirdVal": "0 Cholesterol",
+      "thirdLabel": "Cholesterol",
+      "badges": ["Plant Protein", "Beta-Glucan Rich", "Silky & Light"],
+      "summary": "Zero-cholesterol silky tofu topped with fragrant ginger-shiitake glaze to naturally support lower LDL.",
+      "ingredientsMain": ["2 blocks soft tofu", "100g sliced fresh shiitake, 200g bok choy"],
+      "ingredientsSide": ["1 tbsp light soy sauce, 1 tsp sesame oil, minced ginger, 1/2 tsp starch slurry"],
+      "steps": [
+        "Steam tofu 8 minutes; blanch bok choy 2 minutes and line the plate.",
+        "Sauté shiitake with ginger, add light soy sauce, 50ml water, and starch slurry.",
+        "Spoon warm glaze over tofu and finish with sesame oil."
+      ],
+      "catNote": "Swapping 2–3 red-meat dinners per week for tofu and mushrooms works wonders for your lipid panel!"
+    },
+    {
+      "id": "tm-chao-yen-mach-nam",
+      "title": "Savory Oat, Shiitake & Shredded Chicken Soup",
+      "regionLabel": "All Regions",
+      "typeLabel": "Breakfast",
+      "cookTime": 15,
+      "costLabel": "~$1.1",
+      "calories": 265,
+      "protein": "19g",
+      "thirdVal": "Soluble Fiber",
+      "thirdLabel": "Beta-Glucan",
+      "badges": ["Sweeps LDL", "Warm & Cozy", "Lasting Energy"],
+      "summary": "Combines two Beta-glucan powerhouses — rolled oats and fresh shiitake — for a heart-loving breakfast.",
+      "ingredientsMain": ["50g rolled oats", "50g thinly sliced fresh shiitake", "50g shredded poached chicken breast"],
+      "ingredientsSide": ["400ml water, 1 ginger slice, herbs, 1/2 tsp olive oil, pepper"],
+      "steps": [
+        "Simmer ginger and shiitake in 400ml water 4 minutes.",
+        "Add rolled oats and cook 4 minutes until creamy; fold in shredded chicken.",
+        "Season lightly, top with herbs and olive oil."
+      ],
+      "catNote": "Starting your morning with warm oat-mushroom soup protects your arteries all day long!"
+    },
+    {
+      "id": "tm-dau-bap-luoc-sot-me",
+      "title": "Crisp Boiled Okra with Toasted Sesame & Olive Dressing",
+      "regionLabel": "Southern",
+      "typeLabel": "Veggie",
+      "cookTime": 10,
+      "costLabel": "~$0.7",
+      "calories": 115,
+      "protein": "4g",
+      "thirdVal": "High Fiber",
+      "thirdLabel": "Soluble Fiber",
+      "badges": ["Ready in 10m", "0 Cholesterol", "Healthy Fats"],
+      "summary": "Bright green okra boiled whole to keep its crisp bite and cholesterol-binding soluble fiber.",
+      "ingredientsMain": ["250g tender okra (keep stems intact while boiling)", "1 tbsp toasted white sesame seeds"],
+      "ingredientsSide": ["1 tsp olive oil, 1 tsp light soy sauce, 1 tsp lime juice, 1 minced garlic clove"],
+      "steps": [
+        "Boil whole okra 3 minutes, plunge briefly into cool water to keep bright green, then trim stems.",
+        "Whisk sesame, olive oil, light soy, lime, and garlic; drizzle over okra."
+      ],
+      "catNote": "Leaving the stems intact while boiling keeps okra crisp and prevents excess stickiness!"
+    }
+  ]
+}

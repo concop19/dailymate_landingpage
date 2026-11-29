@@ -1,6 +1,5 @@
 /**
- * app.js — Nấu Ăn Cùng Mèo Landing Page
- * Đọc dữ liệu từ data/*.json để bạn dễ dàng cập nhật món ăn, bệnh lý và URL Fanpage Facebook.
+ * app.js — Nấu Ăn Cùng Mèo / Cooking With Cat Home Hub (Bilingual VI / EN)
  */
 (function () {
   const state = {
@@ -39,6 +38,9 @@
     currentYear: document.getElementById('currentYear'),
   };
 
+  const tr = (key, fallback) => (window.I18n ? window.I18n.t(key, fallback) : fallback);
+  const dUrl = (p) => (window.I18n ? window.I18n.dataUrl(p) : p);
+
   function escapeHtml(str) {
     return String(str ?? '')
       .replace(/&/g, '&amp;')
@@ -56,7 +58,7 @@
   }
 
   async function loadJson(path) {
-    const res = await fetch(path);
+    const res = await fetch(dUrl(path));
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
     return res.json();
   }
@@ -67,14 +69,10 @@
       el.textContent = config.brandName;
     });
     if (config.facebookPageUrl) {
-      document.querySelectorAll('[data-fb-link]').forEach((el) => {
-        el.setAttribute('href', config.facebookPageUrl);
-      });
+      document.querySelectorAll('[data-fb-link]').forEach((el) => el.setAttribute('href', config.facebookPageUrl));
     }
     if (config.messengerUrl) {
-      document.querySelectorAll('[data-messenger-link]').forEach((el) => {
-        el.setAttribute('href', config.messengerUrl);
-      });
+      document.querySelectorAll('[data-messenger-link]').forEach((el) => el.setAttribute('href', config.messengerUrl));
     }
     if (Array.isArray(config.stats) && els.heroStats) {
       els.heroStats.innerHTML = config.stats
@@ -88,7 +86,7 @@
         .join('');
     }
     if (Array.isArray(config.mascotQuotes) && config.mascotQuotes.length && els.mascotQuoteText) {
-      els.mascotQuoteText.textContent = config.mascotQuotes[0];
+      els.mascotQuoteText.textContent = config.mascotQuotes[state.quoteIndex % config.mascotQuotes.length];
     }
   }
 
@@ -128,6 +126,9 @@
     if (!guide || !els.healthDetailPanel) return;
 
     const matchingCount = state.dishes.filter((d) => d.healthTags.includes(guide.id)).length;
+    const ctaText = tr('common.seeMatchingDishes', 'Xem {count} món hợp cho {name} ↓')
+      .replace('{count}', String(matchingCount))
+      .replace('{name}', guide.shortName);
 
     els.healthDetailPanel.innerHTML = `
       <div class="hd-header">
@@ -139,19 +140,19 @@
           </div>
         </div>
         <button type="button" class="btn btn-sky btn-sm" id="jumpToFilteredDishes">
-          Xem ${matchingCount} món hợp cho ${escapeHtml(guide.shortName)} ↓
+          ${escapeHtml(ctaText)}
         </button>
       </div>
 
       <div class="hd-columns">
         <div class="hd-box hd-box-eat">
-          <h4>✓ Nên ưu tiên trong bữa cơm</h4>
+          <h4>${escapeHtml(tr('common.eatMoreTitle', '✓ Nên ưu tiên trong bữa cơm'))}</h4>
           <ul class="hd-list">
             ${guide.eatMore.map((line) => `<li>${escapeHtml(line)}</li>`).join('')}
           </ul>
         </div>
         <div class="hd-box hd-box-limit">
-          <h4>✕ Cần hạn chế / tránh</h4>
+          <h4>${escapeHtml(tr('common.limitTitle', '✕ Cần hạn chế / tránh'))}</h4>
           <ul class="hd-list">
             ${guide.limit.map((line) => `<li>${escapeHtml(line)}</li>`).join('')}
           </ul>
@@ -160,26 +161,24 @@
 
       <div class="hd-footer-notes">
         <div class="hd-tip">
-          <strong>🐾 Mẹo nấu từ Bếp Mèo:</strong> ${escapeHtml(guide.cookingTips)}
+          <strong>${escapeHtml(tr('common.catCookTip', '🐾 Mẹo nấu từ Bếp Mèo:'))}</strong> ${escapeHtml(guide.cookingTips)}
         </div>
         <div class="hd-disclaimer">
-          <strong>⚕️ Lưu ý an toàn:</strong> ${escapeHtml(guide.disclaimer)}
+          <strong>${escapeHtml(tr('common.safetyNote', '⚕️ Lưu ý an toàn:'))}</strong> ${escapeHtml(guide.disclaimer)}
         </div>
       </div>
     `;
 
     const jumpBtn = document.getElementById('jumpToFilteredDishes');
     if (jumpBtn) {
-      jumpBtn.addEventListener('click', () => {
-        applyHealthFilterAndScroll(guide.id);
-      });
+      jumpBtn.addEventListener('click', () => applyHealthFilterAndScroll(guide.id));
     }
   }
 
   function renderHealthFilterChips() {
     if (!els.healthFilterChips) return;
     const chips = [
-      { id: 'all', label: 'Tất cả' },
+      { id: 'all', label: tr('common.all', 'Tất cả') },
       ...state.healthGuides.map((g) => ({ id: g.id, label: g.shortName })),
     ];
 
@@ -206,25 +205,14 @@
   function getFilteredDishes() {
     const q = normalizeText(state.searchQuery.trim());
     return state.dishes.filter((dish) => {
-      if (state.filterHealth !== 'all' && !dish.healthTags.includes(state.filterHealth)) {
-        return false;
-      }
-      if (state.filterRegion !== 'all' && dish.region !== state.filterRegion) {
-        return false;
-      }
-      if (state.filterType !== 'all' && dish.type !== state.filterType) {
-        return false;
-      }
+      if (state.filterHealth !== 'all' && !dish.healthTags.includes(state.filterHealth)) return false;
+      if (state.filterRegion !== 'all' && dish.region !== state.filterRegion) return false;
+      if (state.filterType !== 'all' && dish.type !== state.filterType) return false;
       if (q) {
         const haystack = normalizeText(
           [
-            dish.title,
-            dish.summary,
-            dish.regionLabel,
-            dish.typeLabel,
-            ...(dish.badges || []),
-            ...(dish.ingredientsMain || []),
-            ...(dish.ingredientsSide || []),
+            dish.title, dish.summary, dish.regionLabel, dish.typeLabel,
+            ...(dish.badges || []), ...(dish.ingredientsMain || []), ...(dish.ingredientsSide || []),
           ].join(' ')
         );
         if (!haystack.includes(q)) return false;
@@ -238,8 +226,8 @@
     if (els.dishResultCount) {
       els.dishResultCount.textContent =
         filtered.length > 0
-          ? `Mèo tìm thấy ${filtered.length} món hợp gu nhà mình!`
-          : 'Chưa thấy món nào khớp bộ lọc';
+          ? tr('common.foundDishes', 'Mèo tìm thấy {count} món hợp gu nhà mình!').replace('{count}', String(filtered.length))
+          : tr('common.noDishes', 'Chưa thấy món nào khớp bộ lọc');
     }
 
     if (!filtered.length) {
@@ -248,11 +236,17 @@
       return;
     }
 
+    const lblEnergy = tr('common.energy', 'Năng lượng');
+    const lblProtein = tr('common.protein', 'Đạm');
+    const lblFiber = tr('common.fiber', 'Chất xơ');
+    const lblMin = tr('common.minutes', 'phút');
+    const lblView = tr('common.viewRecipe', 'Xem công thức →');
+
     els.emptyState.hidden = true;
     els.dishesGrid.innerHTML = filtered
       .map(
         (dish) => `
-        <article class="dish-card parchment-card" tabindex="0" role="button" data-dish-id="${escapeHtml(dish.id)}" aria-label="Xem công thức ${escapeHtml(dish.title)}">
+        <article class="dish-card parchment-card" tabindex="0" role="button" data-dish-id="${escapeHtml(dish.id)}" aria-label="${escapeHtml(dish.title)}">
           <div class="dish-meta-top">
             <span class="wood-chip">📍 ${escapeHtml(dish.regionLabel)}</span>
             <span class="dish-type-pill">${escapeHtml(dish.typeLabel)}</span>
@@ -266,23 +260,14 @@
           </div>
 
           <div class="dish-nutrition-row">
-            <div>
-              <span class="nutri-val">${escapeHtml(dish.calories)} kcal</span>
-              <span class="nutri-lbl">Năng lượng</span>
-            </div>
-            <div>
-              <span class="nutri-val">${escapeHtml(dish.protein)}</span>
-              <span class="nutri-lbl">Đạm</span>
-            </div>
-            <div>
-              <span class="nutri-val">${escapeHtml(dish.fiber)}</span>
-              <span class="nutri-lbl">Chất xơ</span>
-            </div>
+            <div><span class="nutri-val">${escapeHtml(dish.calories)} kcal</span><span class="nutri-lbl">${escapeHtml(lblEnergy)}</span></div>
+            <div><span class="nutri-val">${escapeHtml(dish.protein)}</span><span class="nutri-lbl">${escapeHtml(lblProtein)}</span></div>
+            <div><span class="nutri-val">${escapeHtml(dish.fiber)}</span><span class="nutri-lbl">${escapeHtml(lblFiber)}</span></div>
           </div>
 
           <div class="dish-footer">
-            <span>⏱ ${escapeHtml(dish.cookTime)} phút · ${escapeHtml(dish.costLabel)}</span>
-            <span class="dish-open-link">Xem công thức →</span>
+            <span>⏱ ${escapeHtml(dish.cookTime)} ${escapeHtml(lblMin)} · ${escapeHtml(dish.costLabel)}</span>
+            <span class="dish-open-link">${escapeHtml(lblView)}</span>
           </div>
         </article>`
       )
@@ -307,59 +292,52 @@
     const healthNames = dish.healthTags
       .map((id) => state.healthGuides.find((g) => g.id === id)?.shortName)
       .filter(Boolean);
-
-    const fbUrl = dish.fbPostUrl || state.config?.facebookPageUrl || 'https://www.facebook.com/nauancungmeo';
+    const fbUrl = dish.fbPostUrl || state.config?.facebookPageUrl || 'https://www.facebook.com/manhletapcode/dailymate';
 
     els.modalBody.innerHTML = `
       <span class="wood-chip">📍 ${escapeHtml(dish.regionLabel)} · ${escapeHtml(dish.typeLabel)}</span>
       <h3 class="modal-title" id="modalDishTitle">${escapeHtml(dish.title)}</h3>
 
       <div class="modal-meta-strip">
-        <span class="health-pill">⏱ ${escapeHtml(dish.cookTime)} phút</span>
+        <span class="health-pill">⏱ ${escapeHtml(dish.cookTime)} ${escapeHtml(tr('common.minutes', 'phút'))}</span>
         <span class="health-pill">💰 ${escapeHtml(dish.costLabel)}</span>
         <span class="health-pill">🔥 ${escapeHtml(dish.calories)} kcal</span>
-        <span class="health-pill">💪 Đạm ${escapeHtml(dish.protein)}</span>
-        <span class="health-pill">🥬 Xơ ${escapeHtml(dish.fiber)}</span>
+        <span class="health-pill">💪 ${escapeHtml(tr('common.protein', 'Đạm'))} ${escapeHtml(dish.protein)}</span>
+        <span class="health-pill">🥬 ${escapeHtml(tr('common.fiber', 'Xơ'))} ${escapeHtml(dish.fiber)}</span>
       </div>
 
       ${
         healthNames.length
-          ? `<p style="margin:0 0 12px;font-size:0.88rem;color:#24563F;"><strong>Phù hợp cho:</strong> ${healthNames
+          ? `<p style="margin:0 0 12px;font-size:0.88rem;color:#24563F;"><strong>${escapeHtml(tr('common.suitableFor', 'Phù hợp cho:'))}</strong> ${healthNames
               .map((n) => escapeHtml(n))
               .join(' · ')}</p>`
           : ''
       }
 
       <div class="modal-section">
-        <h4>🧺 Nguyên liệu chính</h4>
-        <ul class="modal-list">
-          ${dish.ingredientsMain.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}
-        </ul>
+        <h4>${escapeHtml(tr('common.modalMainIng', '🧺 Nguyên liệu chính'))}</h4>
+        <ul class="modal-list">${dish.ingredientsMain.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
       </div>
 
       <div class="modal-section">
-        <h4>🧂 Gia vị &amp; Phụ liệu</h4>
-        <ul class="modal-list">
-          ${dish.ingredientsSide.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}
-        </ul>
+        <h4>${escapeHtml(tr('common.modalSideIng', '🧂 Gia vị & Phụ liệu'))}</h4>
+        <ul class="modal-list">${dish.ingredientsSide.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
       </div>
 
       <div class="modal-section">
-        <h4>🍳 Các bước chế biến nhanh</h4>
-        <ol class="modal-list">
-          ${dish.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
-        </ol>
+        <h4>${escapeHtml(tr('common.modalSteps', '🍳 Các bước chế biến nhanh'))}</h4>
+        <ol class="modal-list">${dish.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ol>
       </div>
 
       <div class="modal-cat-note">
-        <strong>🐾 Ghi chú dinh dưỡng từ Bếp Mèo:</strong> ${escapeHtml(dish.catNote)}
+        <strong>${escapeHtml(tr('common.modalCatNote', '🐾 Ghi chú từ Bếp Mèo:'))}</strong> ${escapeHtml(dish.catNote)}
       </div>
 
       <div class="modal-actions">
         <a href="${escapeHtml(fbUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm">
-          Xem &amp; thảo luận trên Fanpage Facebook ↗
+          ${escapeHtml(tr('common.modalFbBtn', 'Xem & thảo luận trên Fanpage Facebook ↗'))}
         </a>
-        <button type="button" class="btn btn-cloud btn-sm" id="modalCloseBottomBtn">Đóng sổ tay</button>
+        <button type="button" class="btn btn-cloud btn-sm" id="modalCloseBottomBtn">${escapeHtml(tr('common.modalCloseBtn', 'Đóng sổ tay'))}</button>
       </div>
     `;
 
@@ -379,6 +357,7 @@
   function renderFamilyPersonas() {
     const personas = state.config?.familyPersonas || [];
     if (!els.familyGrid || !personas.length) return;
+    const btnText = tr('common.viewSuggested', 'Xem món gợi ý ↓');
 
     els.familyGrid.innerHTML = personas
       .map(
@@ -389,26 +368,23 @@
           <span class="family-role">${escapeHtml(p.role)}</span>
           <p class="family-tip">${escapeHtml(p.tip)}</p>
           <button type="button" class="btn btn-cloud btn-sm" data-persona-filter="${escapeHtml(p.recommendedFilter)}">
-            Xem món gợi ý ↓
+            ${escapeHtml(btnText)}
           </button>
         </div>`
       )
       .join('');
 
     els.familyGrid.querySelectorAll('[data-persona-filter]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        applyHealthFilterAndScroll(btn.getAttribute('data-persona-filter'));
-      });
+      btn.addEventListener('click', () => applyHealthFilterAndScroll(btn.getAttribute('data-persona-filter')));
     });
 
-    if (window.LottieManager) {
-      window.LottieManager.initLottieElements(els.familyGrid);
-    }
+    if (window.LottieManager) window.LottieManager.initLottieElements(els.familyGrid);
   }
 
   function renderAllergyGroups() {
     const groups = state.config?.allergyGroups || [];
     if (!els.allergyGrid || !groups.length) return;
+    const exPrefix = tr('common.commonExamples', 'Thường gặp:');
 
     els.allergyGrid.innerHTML = groups
       .map(
@@ -418,7 +394,7 @@
             <span class="allergy-emoji" aria-hidden="true">${escapeHtml(g.emoji)}</span>
             <h3>${escapeHtml(g.name)}</h3>
           </div>
-          <p class="allergy-examples">Thường gặp: ${escapeHtml(g.examples)}</p>
+          <p class="allergy-examples">${escapeHtml(exPrefix)} ${escapeHtml(g.examples)}</p>
           <p class="allergy-note">${escapeHtml(g.note)}</p>
         </div>`
       )
@@ -448,7 +424,6 @@
   }
 
   function bindEvents() {
-    // Mascot quote cycler
     if (els.heroMascotBox) {
       const cycleQuote = () => {
         const quotes = state.config?.mascotQuotes || [];
@@ -465,7 +440,6 @@
       });
     }
 
-    // Search input
     if (els.dishSearchInput) {
       els.dishSearchInput.addEventListener('input', (e) => {
         state.searchQuery = e.target.value;
@@ -473,7 +447,6 @@
       });
     }
 
-    // Region chips
     if (els.regionFilterChips) {
       els.regionFilterChips.querySelectorAll('[data-region]').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -484,7 +457,6 @@
       });
     }
 
-    // Dish type chips
     if (els.typeFilterChips) {
       els.typeFilterChips.querySelectorAll('[data-type]').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -495,7 +467,6 @@
       });
     }
 
-    // Reset filters
     if (els.resetFiltersBtn) {
       els.resetFiltersBtn.addEventListener('click', () => {
         state.filterHealth = 'all';
@@ -510,22 +481,16 @@
       });
     }
 
-    // Modal close handlers
-    if (els.closeModalBtn) {
-      els.closeModalBtn.addEventListener('click', closeRecipeModal);
-    }
+    if (els.closeModalBtn) els.closeModalBtn.addEventListener('click', closeRecipeModal);
     if (els.recipeModal) {
       els.recipeModal.addEventListener('click', (e) => {
         if (e.target === els.recipeModal) closeRecipeModal();
       });
     }
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && els.recipeModal && !els.recipeModal.hidden) {
-        closeRecipeModal();
-      }
+      if (e.key === 'Escape' && els.recipeModal && !els.recipeModal.hidden) closeRecipeModal();
     });
 
-    // Mobile drawer toggle
     if (els.menuToggle && els.mobileDrawer) {
       els.menuToggle.addEventListener('click', () => {
         const isHidden = els.mobileDrawer.hidden;
@@ -540,13 +505,10 @@
       });
     }
 
-    if (els.currentYear) {
-      els.currentYear.textContent = String(new Date().getFullYear());
-    }
+    if (els.currentYear) els.currentYear.textContent = String(new Date().getFullYear());
   }
 
-  async function init() {
-    bindEvents();
+  async function loadAndRenderAll() {
     try {
       const [config, healthGuides, dishes] = await Promise.all([
         loadJson('data/site-config.json'),
@@ -565,15 +527,17 @@
       renderFamilyPersonas();
       renderAllergyGroups();
 
-      if (window.LottieManager) {
-        window.LottieManager.initLottieElements(document);
-      }
+      if (window.LottieManager) window.LottieManager.initLottieElements(document);
     } catch (err) {
-      console.error('[App] Failed to initialize landing page:', err);
-      if (els.dishResultCount) {
-        els.dishResultCount.textContent = 'Không thể tải dữ liệu (hãy chạy qua HTTP server / Vercel).';
-      }
+      console.error('[App] Failed to load data:', err);
     }
+  }
+
+  async function init() {
+    bindEvents();
+    if (window.I18n) await window.I18n.ready();
+    await loadAndRenderAll();
+    window.addEventListener('langchange', loadAndRenderAll);
   }
 
   document.addEventListener('DOMContentLoaded', init);

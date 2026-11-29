@@ -1,0 +1,237 @@
+{
+  "pageTitle": "Kidney Disease Nutrition Guide",
+  "mascotQuotes": [
+    "Cut a little salt today, and your kidneys will feel so much lighter~ 🐾",
+    "Peel, soak, and double-boil high-potassium veggies to wash out 30–50% of their potassium!",
+    "Glass noodles, kudzu starch, and winter melon are the 'kidney-friendly trio' for easy home meals!",
+    "Pre-dialysis CKD lowers protein, while dialysis requires higher quality protein — always confirm with your nephrologist!",
+    "Skip colas and deli meats — inorganic phosphate additives absorb almost 100% into your bloodstream! 🥤"
+  ],
+  "overviewQa": [
+    {
+      "question": "What is Chronic Kidney Disease (CKD)?",
+      "answer": "CKD is the gradual decline in your kidneys' ability to filter waste products (urea, creatinine, excess water, and minerals) from blood. Early stages often progress silently with few noticeable symptoms."
+    },
+    {
+      "question": "What are the most common causes of Kidney Disease?",
+      "answer": "Uncontrolled diabetes and high blood pressure are the leading causes, along with chronic glomerulonephritis, recurring kidney stones, long-term gout, excessive salt intake, and unsupervised painkiller (NSAID) use."
+    },
+    {
+      "question": "Why does daily nutrition directly affect kidney progression?",
+      "answer": "Heavy salt, excess protein, or high Potassium & Phosphorus force kidneys to overwork. Balanced portions reduce urea buildup, prevent swelling, protect remaining kidney function, and help delay dialysis."
+    },
+    {
+      "question": "Who should pay close attention early?",
+      "answer": "People with diabetes, high blood pressure, chronic gout, adults over 60, those with a family history of kidney disease, or anyone with frequent kidney stones or urinary infections."
+    }
+  ],
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Keep Salt Very Low (< 2g–4g/day)",
+      "desc": "Flavor food naturally with ginger, garlic, scallions, and dill. Avoid salty fish sauce, pickles, dried fish, instant noodles, and heavy bouillon."
+    },
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Tailor Protein to Your CKD Stage",
+      "desc": "Pre-dialysis stages typically lower protein (0.6–0.8g/kg/day), favoring high-biological-value picks like egg whites, fish, lean meat, or renal-specific milk."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Manage Potassium & Phosphorus",
+      "desc": "Limit bananas, avocados, concentrated orange juice, organ meats, dried beans, and dark sodas. Soak & double-boil veggies when potassium is elevated."
+    },
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Match Fluids to Urine Output",
+      "desc": "Unlike gout, kidney patients with swelling or low urine output must count all liquids (water, soup, porridge) per their doctor's fluid allowance."
+    },
+    {
+      "icon": "assets/images/icon-reminder.webp",
+      "title": "Never Self-Medicate with Painkillers",
+      "desc": "Avoid over-the-counter NSAID painkillers and unverified herbal remedies that can trigger sudden acute kidney injury."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Gentle Activity & Regular Lab Checks",
+      "desc": "Walk gently 20–30 minutes/day, control blood pressure and glucose, and track eGFR, Creatinine, Potassium, and Phosphorus regularly."
+    }
+  ],
+  "potassiumPrepSteps": [
+    {
+      "step": "Step 1",
+      "title": "Peel & slice thinly",
+      "desc": "Wash thoroughly, peel (potatoes, carrots, squash), and slice into thin pieces to maximize water contact."
+    },
+    {
+      "step": "Step 2",
+      "title": "Soak in warm water for 1–2 hours",
+      "desc": "Submerge vegetables in 5–10x their volume of warm water, changing the water once halfway through, then drain."
+    },
+    {
+      "step": "Step 3",
+      "title": "Boil in plenty of water & discard the broth",
+      "desc": "Boil in abundant fresh water and completely discard the first cooking water (removes 30–50% of water-soluble potassium)."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Limit (High Sodium · Potassium · Phosphorus)",
+      "note": "Reference values per 100g edible portion. Adjust strictly according to your latest blood lab results.",
+      "items": [
+        { "name": "Salty Fish Sauce / Shrimp Paste", "metric": "Sodium ~7,000–9,000 mg", "tag": "Very High Sodium", "tip": "Triggers fluid retention, swelling, and blood pressure spikes." },
+        { "name": "Pickled Mustard / Salted Eggplant", "metric": "Sodium ~1,200–1,800 mg", "tag": "High Sodium", "tip": "Swap for fresh boiled low-potassium vegetables without salt." },
+        { "name": "Instant Noodles (1 pack)", "metric": "Sodium ~1,500–2,000 mg", "tag": "Sodium + Phosphorus", "tip": "One packet nearly hits your entire daily sodium limit." },
+        { "name": "Ripe Banana", "metric": "Potassium ~358 mg", "tag": "High Potassium", "tip": "Can raise blood potassium in CKD stages 3B–5." },
+        { "name": "Avocado", "metric": "Potassium ~485 mg", "tag": "Very High Potassium", "tip": "Limit when blood potassium readings run high." },
+        { "name": "Amaranth / Concentrated Sweet Leaf", "metric": "Potassium ~450–600 mg", "tag": "High Potassium", "tip": "Always double-boil and discard broth if eating." },
+        { "name": "Organ Meats (Liver, Heart, Kidney)", "metric": "Phosphorus ~300–400 mg", "tag": "High Phosphorus", "tip": "Heavily increases urea and phosphorus filtration load." },
+        { "name": "Dark Colas / Deli Meats", "metric": "Inorganic Phosphate Additives", "tag": "90–100% Absorbed", "tip": "Additive phosphates absorb aggressively, harming bones and vessels." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Kidney-Friendly Picks (Low Potassium · Easy Protein Control)",
+      "note": "Focus on fresh, low-potassium produce and clean energy staples to stay well-nourished without overloading kidneys.",
+      "items": [
+        { "name": "Pure Glass Noodles (Miến dong)", "metric": "Protein ~0.6g · Low K", "tag": "Golden Renal Carb", "tip": "Provides clean calories with virtually zero protein load." },
+        { "name": "Kudzu Starch (Bột sắn dây)", "metric": "Protein ~0.7g · Low P", "tag": "Clean Energy", "tip": "Great light snack to meet 1600 kcal safely." },
+        { "name": "Winter Melon / Bottle Gourd / Chayote", "metric": "Potassium ~100–150 mg", "tag": "Low-K Veggies", "tip": "Cooling, mild, and easy to steam or simmer low-salt." },
+        { "name": "White Cabbage", "metric": "Potassium ~170 mg · Fiber", "tag": "Safe & Versatile", "tip": "Tasty boiled or lightly sautéed with 1 tsp oil." },
+        { "name": "Peeled Apple / Fresh Pear", "metric": "Potassium ~107–116 mg", "tag": "Low-K Fruits", "tip": "Refreshing, safe swaps for bananas and orange juice." },
+        { "name": "Egg Whites", "metric": "Pure Protein · Very Low P", "tag": "Top Bio-Value", "tip": "Much lower in phosphorus than egg yolks and easy to digest." },
+        { "name": "Freshwater Fish (Snakehead)", "metric": "Lean Digestible Protein", "tag": "Steam / Boil", "tip": "Keep neat portions (40–50g/meal) per stage." },
+        { "name": "Olive / Soybean Oil", "metric": "Healthy Fats · 0 Sodium", "tag": "Calorie Support", "tip": "Helps hit energy goals without raising blood urea." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "1-Day Kidney-Friendly Sample Menu (~1600 kcal)",
+    "meta": "Energy: ~1600 kcal · Protein: ~36–40g · Salt: < 2g · Reference for non-dialysis CKD adults (50–55kg)",
+    "rows": [
+      {
+        "meal": "Breakfast: Low-Salt Glass Noodle Soup with Minced Pork",
+        "items": [
+          { "food": "Dry glass noodles: 60g", "unit": "1 medium bowl" },
+          { "food": "Lean pork tenderloin: 25g", "unit": "1 tbsp minced" },
+          { "food": "Bean sprouts & scallions: 50g · Oil: 5ml", "unit": "1 small handful · 1 tsp" }
+        ]
+      },
+      {
+        "meal": "Mid-Morning Snack: Warm Kudzu Starch Pudding",
+        "items": [{ "food": "Kudzu starch: 25g · Sugar: 10g (skip if diabetic)", "unit": "1 small bowl (200ml)" }]
+      },
+      {
+        "meal": "Lunch: White Rice, Ginger-Steamed Snakehead Fish, Boiled Cabbage, Winter Melon Soup",
+        "items": [
+          { "food": "White rice: 75g dry", "unit": "1 neat bowl" },
+          { "food": "Ginger-steamed snakehead fish: 45g", "unit": "1 small fillet (2 pieces)" },
+          { "food": "Double-boiled cabbage: 120g · Olive oil: 5ml", "unit": "1 small plate · 1 tsp" },
+          { "food": "Low-salt winter melon soup: 80g melon · 80ml broth", "unit": "1/2 small bowl" },
+          { "food": "Peeled fresh apple: 100g", "unit": "1/2 medium apple" }
+        ]
+      },
+      {
+        "meal": "Afternoon Snack: Tapioca Dumpling / Renal-Specific Low-Protein Milk",
+        "items": [{ "food": "Light tapioca snack or renal formula", "unit": "1 small portion (~180 kcal)" }]
+      },
+      {
+        "meal": "Dinner: Stir-Fried Glass Noodles with Chayote, Steamed Egg Whites & Pear",
+        "items": [
+          { "food": "Glass noodles: 55g (or 70g white rice)", "unit": "1 medium bowl" },
+          { "food": "Ginger-steamed egg whites: 2 egg whites", "unit": "1 soft warm cup" },
+          { "food": "Blanched chayote & carrot sauté: 120g · Oil: 10ml", "unit": "1 small plate · 2 tsp" },
+          { "food": "Peeled fresh pear: 100g", "unit": "1/2 small pear" }
+        ]
+      }
+    ],
+    "stageNote": "Important CKD Stage Distinction: This low-protein menu (~0.6–0.7g/kg) is a reference for NON-DIALYSIS CKD stages 3–4. If you are on HEMODIALYSIS or PERITONEAL DIALYSIS, protein is lost during treatment so you typically need HIGHER protein (1.0–1.2g/kg/day) per your nephrologist."
+  },
+  "kidneyDishes": [
+    {
+      "id": "mien-dong-thit-bam-nhat",
+      "title": "Low-Salt Glass Noodle Soup with Lean Pork",
+      "regionLabel": "Northern",
+      "typeLabel": "Breakfast / Light",
+      "cookTime": 15,
+      "costLabel": "~$1.0",
+      "calories": 340,
+      "protein": "9g",
+      "sodium": "Very Low",
+      "badges": ["Low Protein", "Low Potassium", "Satisfying"],
+      "summary": "Clean-energy glass noodles paired with 25g minced lean pork — comforting without salty bone stock.",
+      "ingredientsMain": ["60g pure glass noodles, soaked soft", "25g finely minced lean pork tenderloin", "50g fresh bean sprouts"],
+      "ingredientsSide": ["1 smashed shallot, scallions, 1 tsp plant oil", "1/4 tsp salt (or omit if experiencing swelling)"],
+      "steps": [
+        "Soak glass noodles in warm water 5 minutes and cut into bite-size lengths.",
+        "Sauté shallot and minced pork in 1 tsp oil until fragrant.",
+        "Add 300ml water, simmer 3 minutes, add noodles and bean sprouts until tender.",
+        "Top with scallions and enjoy warm."
+      ],
+      "catNote": "Swapping one rice meal for glass noodles daily is a classic renal dietitian tip to reach 1600 kcal without extra protein!"
+    },
+    {
+      "id": "long-trang-trung-hap-gung",
+      "title": "Silky Ginger-Steamed Egg Whites",
+      "regionLabel": "All Regions",
+      "typeLabel": "Main Dish",
+      "cookTime": 15,
+      "costLabel": "~$0.8",
+      "calories": 115,
+      "protein": "11g",
+      "sodium": "Low",
+      "badges": ["Low Phosphorus", "Pure Protein", "Easy Digestion"],
+      "summary": "Egg whites offer ultra-clean protein with minimal phosphorus, steamed silky smooth with warming ginger.",
+      "ingredientsMain": ["3 fresh egg whites (yolks removed to cut phosphorus)", "40ml warm water", "2 slices finely minced ginger"],
+      "ingredientsSide": ["1/2 tsp sesame oil, chopped scallion, tiny pinch of salt (optional)"],
+      "steps": [
+        "Gently whisk egg whites with warm water (avoid foam) and strain into a small bowl.",
+        "Stir in minced ginger and a few drops of sesame oil.",
+        "Steam covered over low heat 10–12 minutes until custardy smooth.",
+        "Garnish with scallions and serve warm with rice."
+      ],
+      "catNote": "Egg yolks pack far more phosphorus than egg whites. Steamed egg whites protect bones while tasting silky and cozy!"
+    },
+    {
+      "id": "canh-bi-dao-bau-non-nhat",
+      "title": "Low-Salt Winter Melon & Bottle Gourd Ginger Soup",
+      "regionLabel": "Southern",
+      "typeLabel": "Soup",
+      "cookTime": 20,
+      "costLabel": "~$1.0",
+      "calories": 90,
+      "protein": "2g",
+      "sodium": "Very Low",
+      "badges": ["Low Potassium", "Cooling", "Zero Bone Broth"],
+      "summary": "Two of the lowest-potassium Vietnamese gourds simmered with ginger strips — naturally sweet with zero bouillon.",
+      "ingredientsMain": ["150g peeled sliced winter melon", "150g peeled chunked bottle gourd", "3 slices julienned ginger"],
+      "ingredientsSide": ["1 tsp plant oil, cilantro, scallion whites", "Measure broth within your daily fluid allowance"],
+      "steps": [
+        "Boil 350–400ml water with ginger strips and scallion whites.",
+        "Simmer winter melon 4 minutes, then add bottle gourd for 3 minutes.",
+        "Stir in 1 tsp plant oil for clean energy, top with cilantro, and serve warm."
+      ],
+      "catNote": "If your doctor set a daily fluid limit, remember to count your soup broth as part of your liquid total!"
+    },
+    {
+      "id": "su-su-bap-cai-xao-toi-nhat",
+      "title": "Double-Boiled Chayote & Cabbage Garlic Sauté",
+      "regionLabel": "Central",
+      "typeLabel": "Veggie",
+      "cookTime": 18,
+      "costLabel": "~$0.8",
+      "calories": 135,
+      "protein": "3g",
+      "sodium": "Very Low",
+      "badges": ["Potassium Reduced", "High Fiber", "Aromatic Garlic"],
+      "summary": "Blanched first to cut potassium, then tossed quickly with fragrant garlic so low-salt veggies stay crave-worthy.",
+      "ingredientsMain": ["150g peeled julienned chayote", "150g chopped white cabbage", "3 smashed garlic cloves"],
+      "ingredientsSide": ["2 tsp soybean or olive oil, light pinch of black pepper"],
+      "steps": [
+        "Soak chayote and cabbage in clean water 30–60 minutes, then drain.",
+        "Blanch in plenty of boiling water for 3 minutes and discard all boiling water.",
+        "Sauté garlic in 2 tsp oil over medium heat, toss veggies 2 minutes, and finish with pepper."
+      ],
+      "catNote": "Aromatic sautéed garlic and ginger wake up your taste buds — most people adapt comfortably to low-salt meals within 2 weeks!"
+    }
+  ]
+}

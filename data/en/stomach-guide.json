@@ -1,0 +1,197 @@
+{
+  "slug": "da-day",
+  "pageTitle": "Stomach & Acid Reflux (GERD) Nutrition Guide",
+  "quickPills": [
+    "🥣 Warm meals (40–50°C), chew slowly",
+    "🥬 Cabbage & pumpkin soothe lining",
+    "⏰ Stay upright 2–3 hours after eating"
+  ],
+  "mascotQuotes": [
+    "Never let your stomach get overly empty or overly stuffed — 4–5 neat small meals keep it happiest! 🥣",
+    "Cabbage (Vitamin U) and pumpkin (Pectin) are the ultimate cozy duo for soothing sensitive stomachs~ 🥬",
+    "Skip strong coffee or sour green mango on an empty stomach — your tummy will thank you!",
+    "After dinner, stay upright or take a slow stroll and wait 2–3 hours before lying down! 🌙",
+    "Steam, boil, and simmer until tender, serving food gently warm (40–50°C) for total tummy peace! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "How do Gastritis & Acid Reflux (GERD) happen?",
+      "answer": "Gastritis occurs when stomach acid or H. pylori irritates the protective stomach lining. GERD happens when the lower esophageal valve relaxes too easily, letting acid flow upward and causing heartburn or sour reflux."
+    },
+    {
+      "question": "Why do daily eating habits matter so much?",
+      "answer": "Skipping meals leaves excess acid sitting on an empty lining; overeating or late dinners push acid upward; and harsh chilies, acids, deep-fries, and strong coffee trigger extra acid secretion."
+    },
+    {
+      "question": "Which foods naturally absorb acid & soothe the stomach?",
+      "answer": "Soft starches (warm porridge, soft rice, plain toast, potatoes, oats), tender cooked veggies (white cabbage rich in Vitamin U, pumpkin rich in Pectin, bottle gourd), and gentle steamed proteins (freshwater fish, steamed eggs)."
+    },
+    {
+      "question": "When should you see a gastroenterologist?",
+      "answer": "If upper abdominal pain lasts over 2 weeks, nighttime heartburn happens frequently, or you notice unexplained weight loss, persistent nausea, or dark stools — get checked promptly for H. pylori and medical care."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/stomach-hero-meal.jpg",
+    "imageAlt": "Warm soothing pumpkin porridge, steamed fish, and boiled cabbage",
+    "chip": "🥣 Kitchen Cat's Warm & Gentle Rules",
+    "title": "3 Everyday Habits to Calm Heartburn & Upper-Stomach Pain",
+    "steps": [
+      { "step": "Step 1", "title": "Cook tender & serve warm (40–50°C)", "desc": "Favor porridges, soups, steaming, and gentle boiling. Avoid piping-hot scalding broths or icy refrigerated dishes." },
+      { "step": "Step 2", "title": "Split into 4–5 small meals & chew thoroughly", "desc": "Stop at 70–80% fullness to reduce pressure on the esophageal valve. Slow chewing eases digestive workload." },
+      { "step": "Step 3", "title": "Wait 2–3 hours before lying down", "desc": "Finish dinner early (by 7 PM if possible). For nighttime reflux, slightly elevate the head of your bed by 10–15cm." }
+    ]
+  },
+  "actionSteps": [
+    { "icon": "assets/images/icon-timer.webp", "title": "Eat on Schedule — Never Skip Breakfast", "desc": "Regular meal timing aligns with natural acid secretion so your stomach lining stays protected." },
+    { "icon": "assets/images/icon-diet.webp", "title": "Favor Cabbage, Pumpkin, Porridge & Oats", "desc": "Soft pectin-rich and Vitamin U-rich foods gently coat and calm irritated stomach walls." },
+    { "icon": "assets/images/icon-allergy.webp", "title": "Skip Harsh Acids, Chilies & Sodas", "desc": "Avoid hot chili, heavy pepper, pickled sour veggies, vinegar on an empty stomach, and fizzy drinks." },
+    { "icon": "assets/images/icon-taste.webp", "title": "Cut Deep-Fried & Greasy Dishes", "desc": "Heavy grease slows stomach emptying, worsening bloating and upward acid reflux." },
+    { "icon": "assets/images/icon-reminder.webp", "title": "Limit Strong Coffee, Alcohol & Smoking", "desc": "Caffeine, alcohol, and nicotine weaken the esophageal valve and stimulate excess acid." },
+    { "icon": "assets/images/icon-personal.webp", "title": "Manage Stress & Prioritize Sleep", "desc": "Chronic stress is a top trigger for stomach flare-ups even when your diet is clean." }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Stomach Irritants & Reflux Triggers (Avoid)",
+      "note": "Especially important to avoid during active upper-stomach pain, gastritis flares, or frequent heartburn.",
+      "items": [
+        { "name": "Chili, Heavy Pepper, Satay & Wasabi", "metric": "Irritates Lining", "tag": "Burning Pain", "tip": "Use a tiny slice of fresh warming ginger instead." },
+        { "name": "Pickles, Vinegar, Green Mango & Tamarind", "metric": "High Organic Acid", "tag": "Spikes Acidity", "tip": "Never eat sour fruits on an empty stomach." },
+        { "name": "Strong Coffee / Strong Tea on Empty Stomach", "metric": "High Caffeine", "tag": "Relaxes Reflux Valve", "tip": "Switch to warm water, chamomile, or mild ginger tea." },
+        { "name": "Carbonated Sodas & Alcohol", "metric": "Gas & Pressure", "tag": "Pushes Acid Up", "tip": "Bubbles rapidly increase stomach pressure and belching." },
+        { "name": "Deep-Fried Foods & Fatty Cuts", "metric": "Slows Emptying", "tag": "Heavy Bloating", "tip": "Steam, boil, simmer, or gently pan-sear." },
+        { "name": "Dark Chocolate & Strong Peppermint", "metric": "Relaxes LES Valve", "tag": "GERD Trigger", "tip": "Avoid chocolate or mint tea close to bedtime." },
+        { "name": "Raw / Icy Cold Dishes", "metric": "Triggers Spasms", "tag": "Hard to Digest", "tip": "Stick to freshly cooked, warm foods." },
+        { "name": "Unsupervised NSAID Painkillers", "metric": "Erodes Mucus Barrier", "tag": "Ulcer Risk", "tip": "Always inform your doctor about stomach history before taking pain meds." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Stomach-Soothing Foods (Prioritize)",
+      "note": "Soft, low-acid, soluble-fiber picks that feel comforting and easy to digest.",
+      "items": [
+        { "name": "Tender Cooked White Cabbage", "metric": "Rich in Vitamin U", "tag": "Top Lining Soother", "tip": "Wonderful in warm chicken-cabbage soup or simply boiled soft." },
+        { "name": "Soft Stewed Pumpkin & Potato", "metric": "Rich in Pectin", "tag": "Gentle Coating", "tip": "Pumpkin porridge is a soothing favorite for sensitive days." },
+        { "name": "Rolled Oats & Warm Rice Porridge", "metric": "Acid-Absorbing Starch", "tag": "Calms Acidity", "tip": "Start mornings warmly and gently." },
+        { "name": "Soft Plain Bread / Plain Crackers", "metric": "Absorbs Excess Acid", "tag": "Anti-Hunger Snack", "tip": "1–2 plain pieces at 10 AM or 4 PM prevent gnawing hunger." },
+        { "name": "Ripe Banana & Ripe Papaya", "metric": "Low Acid · Soft", "tag": "Safe Fruits", "tip": "Enjoy after meals rather than on a completely empty stomach." },
+        { "name": "Steamed Snakehead Fish / Chicken / Lean Pork", "metric": "Tender Lean Protein", "tag": "Tissue Repair", "tip": "Mincing or steaming makes digestion effortless." },
+        { "name": "Silky Steamed Eggs", "metric": "Pure Soft Protein", "tag": "Easy Absorption", "tip": "Far gentler on the stomach than oil-fried eggs." },
+        { "name": "Mild Fresh Ginger & Turmeric", "metric": "Natural Curcumin", "tag": "Calms Bloating", "tip": "1–2 thin ginger slices in soup ease gas and nausea." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "1-Day Gentle 5-Meal Stomach Sample Menu (~1600 kcal)",
+    "meta": "5 neat timed meals · Soft, warm, mild, non-acidic, and oil-light",
+    "rows": [
+      { "meal": "Breakfast (7:00 AM): Warm Pumpkin & Minced Lean Pork Porridge", "items": [{ "food": "Rice: 50g · Pumpkin: 120g · Lean pork: 40g", "unit": "1 warm bowl (~45°C)" }] },
+      { "meal": "Mid-Morning (10:00 AM): Soft Plain Toast & Warm Milk", "items": [{ "food": "1 slice soft plain bread · 150ml warm low-fat or soy milk", "unit": "Prevents empty-stomach acid" }] },
+      {
+        "meal": "Lunch (12:00 PM): Soft Rice, Ginger-Steamed Snakehead Fish & Cabbage Carrot Soup",
+        "items": [
+          { "food": "Soft steamed rice: 75g dry", "unit": "1 neat bowl" },
+          { "food": "Ginger-steamed snakehead fish & bottle gourd: 90g + 120g", "unit": "1 oil-free fillet" },
+          { "food": "Soft cabbage & carrot soup: 150g", "unit": "1 small bowl" },
+          { "food": "Ripe papaya: 100g", "unit": "2 soft wedges" }
+        ]
+      },
+      { "meal": "Afternoon (3:30 PM): Soft Steamed Sweet Potato or Ripe Banana", "items": [{ "food": "Steamed sweet potato: 120g (or 1 ripe banana)", "unit": "1 small portion" }] },
+      {
+        "meal": "Dinner (6:30 PM — 3h before bed): Soft Rice, Silky Steamed Egg & Luffa Soup",
+        "items": [
+          { "food": "Soft rice: 65g dry", "unit": "2/3 bowl" },
+          { "food": "Silky steamed egg with minced lean pork: 1 egg + 30g pork", "unit": "1 soft cup" },
+          { "food": "Soft luffa gourd soup: 150g", "unit": "1 small bowl" }
+        ]
+      }
+    ],
+    "stageNote": "Reflux reminder: For GERD, finish dinner before 7:00 PM, avoid drinking large volumes of soup/water right during meals, and stay upright for at least 2–3 hours before bed."
+  },
+  "dishes": [
+    {
+      "id": "dd-chao-bi-do-thit-bam",
+      "title": "Warm Pumpkin & Minced Lean Pork Porridge",
+      "regionLabel": "Northern",
+      "typeLabel": "Porridge / Breakfast",
+      "cookTime": 30,
+      "costLabel": "~$1.4",
+      "calories": 265,
+      "protein": "18g",
+      "thirdVal": "Pectin Rich",
+      "thirdLabel": "Lining Coat",
+      "badges": ["Velvety Soft", "Warming", "Zero Frying"],
+      "summary": "Creamy simmered porridge with sweet pumpkin rich in Pectin to gently coat sensitive stomach walls.",
+      "ingredientsMain": ["80g white rice", "200g diced peeled pumpkin", "100g finely minced lean pork tenderloin"],
+      "ingredientsSide": ["2 ginger slices, chopped scallions, 1/2 tsp light salt, 1 tsp olive oil"],
+      "steps": [
+        "Simmer washed rice and pumpkin in 1L water over low heat 25 minutes until silky.",
+        "Cook minced pork in a splash of water with shallot, stir into porridge 5 minutes.",
+        "Season lightly and enjoy gently warm (~45°C)."
+      ],
+      "catNote": "Always let porridge cool slightly to cozy-warm (~45°C) so it never scalds a sensitive lining!"
+    },
+    {
+      "id": "dd-sup-ga-bap-cai",
+      "title": "Vitamin U Shredded Chicken & Cabbage Soup",
+      "regionLabel": "Northern",
+      "typeLabel": "Soup",
+      "cookTime": 25,
+      "costLabel": "~$1.8",
+      "calories": 210,
+      "protein": "22g",
+      "thirdVal": "Vitamin U",
+      "thirdLabel": "Key Nutrient",
+      "badges": ["Soothes Lining", "Easy Digestion", "Cozy"],
+      "summary": "Soft shredded white cabbage packed with Vitamin U simmered with tender chicken breast.",
+      "ingredientsMain": ["180g boiled shredded chicken breast", "200g finely shredded white cabbage", "1 small diced carrot"],
+      "ingredientsSide": ["1 tbsp starch or ground oats, 1 ginger slice, cilantro, 1/2 tsp salt"],
+      "steps": [
+        "Simmer carrots and cabbage in 700ml light chicken broth 10 minutes until very tender.",
+        "Return shredded chicken, thicken lightly with starch slurry, and serve warm."
+      ],
+      "catNote": "Soft cooked cabbage is gentle, comforting, and ideal for busy office-worker dinners!"
+    },
+    {
+      "id": "dd-ca-loc-hap-bau",
+      "title": "Oil-Free Ginger-Steamed Snakehead Fish & Bottle Gourd",
+      "regionLabel": "Southern",
+      "typeLabel": "Main Dish",
+      "cookTime": 25,
+      "costLabel": "~$2.8",
+      "calories": 270,
+      "protein": "30g",
+      "thirdVal": "0 Frying Oil",
+      "thirdLabel": "Method",
+      "badges": ["Gentle Protein", "Warming Ginger", "Naturally Sweet"],
+      "summary": "Flaky freshwater fish steamed over sweet bottle gourd with mild ginger — zero chilies or frying grease.",
+      "ingredientsMain": ["400g cleaned snakehead fish", "300g chunked young bottle gourd", "1 julienned ginger, scallions"],
+      "ingredientsSide": ["1 tbsp light fish sauce (skip chili & heavy pepper)"],
+      "steps": [
+        "Season fish lightly with ginger and light fish sauce 10 minutes.",
+        "Place over bottle gourd and steam 18 minutes until flaky; top with scallions."
+      ],
+      "catNote": "Skipping chili and heavy pepper lets the sweet gourd and warming ginger shine safely!"
+    },
+    {
+      "id": "dd-trung-hap-thit-bam",
+      "title": "Custardy Steamed Eggs with Minced Lean Pork",
+      "regionLabel": "All Regions",
+      "typeLabel": "Main Dish",
+      "cookTime": 18,
+      "costLabel": "~$1.1",
+      "calories": 225,
+      "protein": "19g",
+      "thirdVal": "Ultra Soft",
+      "thirdLabel": "Texture",
+      "badges": ["Easy Digestion", "Ready in 18m", "Kid-Friendly"],
+      "summary": "Silky pudding-soft steamed eggs with finely minced lean pork — effortless protein for tender tummies.",
+      "ingredientsMain": ["2 eggs whisked with 100ml warm water", "60g finely minced lean pork", "1 chopped scallion"],
+      "ingredientsSide": ["1/2 tsp light fish sauce, few drops sesame oil"],
+      "steps": [
+        "Combine eggs, warm water, minced pork, and fish sauce; strain for silky texture.",
+        "Steam covered over low heat 15 minutes, garnish with scallions and sesame oil."
+      ],
+      "catNote": "Steamed eggs digest twice as gently as oil-fried eggs!"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+[
+  {
+    "id": "canh-bi-dao-nam-rom",
+    "title": "Cooling Winter Melon & Straw Mushroom Soup",
+    "region": "southern",
+    "regionLabel": "Southern",
+    "type": "soup",
+    "typeLabel": "Soup",
+    "cookTime": 20,
+    "costLabel": "~$1.5",
+    "calories": 145,
+    "protein": "9g",
+    "fiber": "5.2g",
+    "healthTags": ["gout", "hypertension", "diabetes", "allergy_healthy"],
+    "badges": ["Low Purine", "Low Salt", "Cooling"],
+    "summary": "Naturally sweet broth from winter melon and fresh straw mushrooms — zero heavy bone stock, ideal for gout and blood pressure.",
+    "ingredientsMain": [
+      "400g peeled winter melon, sliced bite-size",
+      "150g fresh straw mushrooms, halved",
+      "100g silken tofu (or lean minced pork)"
+    ],
+    "ingredientsSide": [
+      "2 scallions, fresh cilantro",
+      "1 smashed slice of fresh ginger",
+      "1/2 tsp low-sodium salt, pinch of pepper"
+    ],
+    "steps": [
+      "Bring 800ml water to a boil with smashed ginger for gentle warmth.",
+      "Simmer straw mushrooms for 4 minutes to release natural sweetness.",
+      "Add winter melon and cook 5–6 minutes until just translucent.",
+      "Gently slip in silken tofu, season lightly, and top with scallions and cilantro."
+    ],
+    "catNote": "Winter melon is 95% water with almost zero purines and rich potassium to help flush uric acid gently!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "ca-loc-hap-bau-gung",
+    "title": "Ginger-Steamed Snakehead Fish & Bottle Gourd",
+    "region": "southern",
+    "regionLabel": "Southern",
+    "type": "main",
+    "typeLabel": "Main Dish",
+    "cookTime": 30,
+    "costLabel": "~$3.0",
+    "calories": 280,
+    "protein": "31g",
+    "fiber": "3.8g",
+    "healthTags": ["stomach", "diabetes", "cholesterol", "hypertension"],
+    "badges": ["Stomach-Gentle", "Lean Protein", "Oil-Free"],
+    "summary": "Tender freshwater fish infused with sweet bottle gourd and warming ginger strips — zero frying oil, soothing for stomach and lipids.",
+    "ingredientsMain": [
+      "500g cleaned snakehead fish, lightly scored",
+      "350g young bottle gourd, cut into chunks",
+      "1 small ginger root julienned, 2 scallions"
+    ],
+    "ingredientsSide": [
+      "1 tbsp light fish sauce",
+      "1/2 tsp mushroom seasoning",
+      "Fresh herbs for serving"
+    ],
+    "steps": [
+      "Marinate fish lightly with ginger strips, scallion whites, and 1 tbsp light fish sauce for 10 minutes.",
+      "Arrange bottle gourd on a deep heatproof plate and place fish on top.",
+      "Steam over medium heat for 18–20 minutes until flaky and fragrant.",
+      "Top with scallions, steam 1 minute more, and serve warm."
+    ],
+    "catNote": "Warm ginger calms stomach spasms while freshwater fish offers super easy-to-digest lean protein!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "uc-ga-ap-chao-bong-cai",
+    "title": "Lemon-Herb Seared Chicken Breast & Broccoli",
+    "region": "national",
+    "regionLabel": "All Regions",
+    "type": "main",
+    "typeLabel": "Main Dish",
+    "cookTime": 25,
+    "costLabel": "~$2.2",
+    "calories": 320,
+    "protein": "38g",
+    "fiber": "4.6g",
+    "healthTags": ["diabetes", "cholesterol", "gout", "allergy_healthy"],
+    "badges": ["Low GI", "High Protein", "Low Saturated Fat"],
+    "summary": "Juicy pan-seared chicken breast paired with crisp steamed broccoli for lasting satiety, steady blood sugar, and clean lipids.",
+    "ingredientsMain": [
+      "250g skinless chicken breast, sliced 1.5cm thick",
+      "200g broccoli florets, 1 small carrot",
+      "2 minced garlic cloves, 1/2 fresh lemon"
+    ],
+    "ingredientsSide": [
+      "1 tsp olive oil",
+      "1 tsp reduced-sodium soy sauce, black pepper"
+    ],
+    "steps": [
+      "Marinate chicken with garlic, black pepper, and light soy sauce for 10 minutes.",
+      "Steam broccoli and carrots for 4 minutes to keep them bright and crunchy.",
+      "Sear chicken in 1 tsp olive oil over medium heat, 3–4 minutes per side.",
+      "Squeeze fresh lemon juice on top and serve with veggies first, then brown rice."
+    ],
+    "catNote": "Covering the pan for the final 2 minutes keeps chicken breast tender and juicy. Eat the broccoli first to flatten glucose spikes!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "canh-cai-bo-xoi-dau-phu",
+    "title": "Spinach & Silken Tofu Soup (Northern Style)",
+    "region": "northern",
+    "regionLabel": "Northern",
+    "type": "soup",
+    "typeLabel": "Soup",
+    "cookTime": 15,
+    "costLabel": "~$1.2",
+    "calories": 130,
+    "protein": "11g",
+    "fiber": "4.0g",
+    "healthTags": ["hypertension", "diabetes", "cholesterol", "allergy_healthy"],
+    "badges": ["Potassium-Rich", "Light", "Ready in 15m"],
+    "summary": "Quick Northern home soup loaded with natural Potassium and Magnesium to relax blood vessels and support healthy blood pressure.",
+    "ingredientsMain": [
+      "250g fresh spinach, washed and chopped",
+      "1 block silken tofu, cubed",
+      "1 smashed shallot & 4 fresh shiitake slices"
+    ],
+    "ingredientsSide": [
+      "1 tsp toasted sesame oil",
+      "1/2 tsp low-sodium salt"
+    ],
+    "steps": [
+      "Boil 750ml water with shallot and shiitake slices for 5 minutes.",
+      "Add silken tofu cubes and simmer gently.",
+      "Stir in spinach for 1.5 minutes until just wilted and bright green.",
+      "Season lightly, finish with sesame oil, and turn off the heat."
+    ],
+    "catNote": "Quick-cooking spinach preserves its vitamins and fresh taste — a classic DASH-friendly staple!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "chao-bi-do-thit-bam",
+    "title": "Warm Pumpkin & Minced Lean Pork Porridge",
+    "region": "northern",
+    "regionLabel": "Northern",
+    "type": "light",
+    "typeLabel": "Light / Veg",
+    "cookTime": 35,
+    "costLabel": "~$1.6",
+    "calories": 265,
+    "protein": "18g",
+    "fiber": "3.5g",
+    "healthTags": ["stomach", "gout", "allergy_healthy"],
+    "badges": ["Soft & Easy", "Soothes Lining", "Kid-Friendly"],
+    "summary": "Velvety rice porridge blended with sweet pumpkin rich in Pectin to coat and soothe sensitive stomachs.",
+    "ingredientsMain": [
+      "100g fragrant white rice",
+      "200g diced peeled pumpkin",
+      "120g finely minced lean pork tenderloin"
+    ],
+    "ingredientsSide": [
+      "2 slices ginger, chopped scallion & cilantro",
+      "1/2 tsp low-sodium salt, 1 tsp olive oil"
+    ],
+    "steps": [
+      "Simmer washed rice and pumpkin in 1L water over low heat for 25 minutes until creamy.",
+      "Cook minced lean pork in a splash of water with shallot (no heavy oil).",
+      "Stir pork into porridge for 5 minutes and season lightly.",
+      "Drizzle olive oil, add herbs, and enjoy warm (~45–50°C)."
+    ],
+    "catNote": "Pumpkin Pectin acts like a gentle blanket for your stomach lining. Let it cool to a cozy warm temperature before eating!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "ca-hoi-ap-chao-mang-tay",
+    "title": "Pan-Seared Salmon with Asparagus & Cherry Tomatoes",
+    "region": "national",
+    "regionLabel": "All Regions",
+    "type": "main",
+    "typeLabel": "Main Dish",
+    "cookTime": 20,
+    "costLabel": "~$4.5",
+    "calories": 360,
+    "protein": "32g",
+    "fiber": "3.9g",
+    "healthTags": ["cholesterol", "hypertension", "diabetes"],
+    "badges": ["Omega-3 Rich", "Heart-Healthy", "Low Carb"],
+    "summary": "Omega-3 fatty acids from salmon help lower triglycerides and protect arteries, paired with folate-rich asparagus.",
+    "ingredientsMain": [
+      "180g salmon fillet, patted dry",
+      "150g trimmed asparagus, 100g halved cherry tomatoes"
+    ],
+    "ingredientsSide": [
+      "1 tsp olive oil, 2 crushed garlic cloves, dill",
+      "Fresh lemon wedge & cracked black pepper"
+    ],
+    "steps": [
+      "Pat salmon dry and season lightly with black pepper and a tiny pinch of salt.",
+      "Sear skin-side down for 3 minutes until crisp, then flip for 2 minutes.",
+      "Sauté asparagus and cherry tomatoes in the same pan with garlic for 2 minutes.",
+      "Finish with a bright squeeze of fresh lemon."
+    ],
+    "catNote": "Two servings of Omega-3 fatty fish per week is one of the best gifts you can give your heart!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "canh-chua-ca-basa-thanh",
+    "title": "Light Southern Tamarind Fish Soup (Low Sugar)",
+    "region": "southern",
+    "regionLabel": "Southern",
+    "type": "soup",
+    "typeLabel": "Soup",
+    "cookTime": 25,
+    "costLabel": "~$2.6",
+    "calories": 240,
+    "protein": "24g",
+    "fiber": "4.5g",
+    "healthTags": ["diabetes", "hypertension", "allergy_healthy"],
+    "badges": ["Low Sugar", "Fiber-Packed", "Southern Classic"],
+    "summary": "A lighter Southern canh chua with 70% less sugar and salt, bursting with okra, tomatoes, and aromatic herbs.",
+    "ingredientsMain": [
+      "300g basa fish steaks (excess belly fat trimmed)",
+      "150g okra, 100g bean sprouts, 2 tomatoes, taro stem",
+      "20g ripe tamarind strained into juice"
+    ],
+    "ingredientsSide": [
+      "Sawtooth herb & rice paddy herb",
+      "1 tbsp light fish sauce (skip refined sugar)"
+    ],
+    "steps": [
+      "Boil 1L water with tamarind juice and tomato wedges.",
+      "Simmer basa fish for 8 minutes over medium heat, skimming foam.",
+      "Add okra and taro stem for 3 minutes, then bean sprouts.",
+      "Season lightly and top generously with fragrant herbs."
+    ],
+    "catNote": "Okra's natural soluble fiber helps slow glucose absorption — a great diabetic-friendly twist on a Southern favorite!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "dau-phu-hap-nam-dong-co",
+    "title": "Steamed Tofu with Shiitake Mushrooms & Bok Choy",
+    "region": "central",
+    "regionLabel": "Central",
+    "type": "light",
+    "typeLabel": "Light / Veg",
+    "cookTime": 20,
+    "costLabel": "~$1.4",
+    "calories": 195,
+    "protein": "15g",
+    "fiber": "4.8g",
+    "healthTags": ["cholesterol", "hypertension", "diabetes", "gout"],
+    "badges": ["Plant Protein", "Zero Cholesterol", "Silky & Light"],
+    "summary": "Silky steamed tofu glazed in a light ginger-shiitake sauce alongside crisp bok choy — zero cholesterol and super soothing.",
+    "ingredientsMain": [
+      "2 blocks soft white tofu",
+      "100g sliced fresh shiitake mushrooms",
+      "200g baby bok choy"
+    ],
+    "ingredientsSide": [
+      "1 tbsp reduced-sodium soy sauce, 1 tsp sesame oil, minced ginger",
+      "1/2 tsp tapioca starch slurry"
+    ],
+    "steps": [
+      "Steam cubed tofu for 8 minutes; blanch bok choy for 2 minutes and arrange around the plate.",
+      "Sauté shiitake with ginger, add light soy sauce, 50ml water, and starch slurry.",
+      "Spoon warm mushroom glaze over tofu and serve immediately."
+    ],
+    "catNote": "Shiitake mushrooms are rich in Beta-glucan, which naturally helps lower bad LDL cholesterol!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "sup-ga-bap-cai-mem",
+    "title": "Soothing Shredded Chicken & Cabbage Soup",
+    "region": "northern",
+    "regionLabel": "Northern",
+    "type": "soup",
+    "typeLabel": "Soup",
+    "cookTime": 30,
+    "costLabel": "~$2.0",
+    "calories": 215,
+    "protein": "23g",
+    "fiber": "3.6g",
+    "healthTags": ["stomach", "gout", "allergy_healthy"],
+    "badges": ["Vitamin U Rich", "Easy Digestion", "Warming"],
+    "summary": "Tender white cabbage packed with stomach-soothing Vitamin U simmered with shredded chicken breast.",
+    "ingredientsMain": [
+      "200g boiled chicken breast, shredded",
+      "200g finely shredded white cabbage",
+      "1 small diced carrot"
+    ],
+    "ingredientsSide": [
+      "1 tbsp tapioca starch or ground oats for light body",
+      "1 slice ginger, cilantro, 1/2 tsp low-sodium salt"
+    ],
+    "steps": [
+      "Boil chicken breast (blanch and discard first water), then shred finely.",
+      "Simmer carrots and cabbage in the light broth for 10 minutes until soft.",
+      "Return chicken, stir in starch slurry gently, season lightly, and serve warm."
+    ],
+    "catNote": "White cabbage is the #1 kitchen friend for sensitive stomachs — cozy for breakfast or a light rainy-evening dinner!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "ca-ngu-kho-thom-it-muoi",
+    "title": "Central-Style Low-Salt Mackerel Braised with Pineapple",
+    "region": "central",
+    "regionLabel": "Central",
+    "type": "main",
+    "typeLabel": "Main Dish",
+    "cookTime": 35,
+    "costLabel": "~$3.4",
+    "calories": 310,
+    "protein": "29g",
+    "fiber": "2.4g",
+    "healthTags": ["cholesterol", "hypertension", "allergy_healthy"],
+    "badges": ["Omega-3 Rich", "40% Less Salt", "Naturally Tangy"],
+    "summary": "Sweet-tangy pineapple and ripe tomatoes give Central Vietnamese braised mackerel rich depth without heavy salt.",
+    "ingredientsMain": [
+      "300g mackerel steaks",
+      "1/4 ripe pineapple sliced, 2 ripe tomatoes",
+      "1 smashed fresh turmeric root"
+    ],
+    "ingredientsSide": [
+      "1.5 tbsp light fish sauce, shallots, garlic",
+      "200ml water or fresh coconut water"
+    ],
+    "steps": [
+      "Lightly pan-sear mackerel on a nonstick skillet (no deep-frying).",
+      "Layer pineapple, tomatoes, and turmeric in a pot; place fish on top.",
+      "Pour in diluted light fish sauce and simmer covered over low heat for 20 minutes.",
+      "Garnish with scallions and serve with boiled greens."
+    ],
+    "catNote": "Fresh turmeric eliminates fishiness and adds natural anti-inflammatory benefits while keeping sodium low!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "goi-cuon-tom-thit-rau-xanh",
+    "title": "Brown-Rice Chicken & Greens Summer Rolls",
+    "region": "southern",
+    "regionLabel": "Southern",
+    "type": "light",
+    "typeLabel": "Light / Veg",
+    "cookTime": 20,
+    "costLabel": "~$1.8",
+    "calories": 230,
+    "protein": "22g",
+    "fiber": "5.5g",
+    "healthTags": ["diabetes", "gout", "cholesterol", "allergy_healthy"],
+    "badges": ["Shellfish-Free", "Extra Greens", "No Frying"],
+    "summary": "Swapping shrimp for poached chicken breast makes these brown-rice rolls safe for shellfish allergies and gout!",
+    "ingredientsMain": [
+      "180g poached chicken breast sliced thin",
+      "Brown rice paper, lettuce, cucumber, carrots, herbs",
+      "50g brown rice vermicelli (half the usual amount)"
+    ],
+    "ingredientsSide": [
+      "Dip: 1 tbsp unsweetened yogurt + 1/2 tbsp ground roasted sesame + lime + light soy"
+    ],
+    "steps": [
+      "Poach chicken breast with ginger, cool, and slice thinly.",
+      "Dip brown rice paper lightly, pile high with fresh greens, add chicken & vermicelli, and roll tightly.",
+      "Serve with creamy tangy yogurt-sesame dip instead of salty fermented paste."
+    ],
+    "catNote": "Double the greens plus brown rice paper turns summer rolls into a dream lunch for steady blood sugar!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  },
+  {
+    "id": "muop-dang-nhoi-thit-nam",
+    "title": "Stuffed Bitter Melon Soup with Lean Pork & Wood-Ear",
+    "region": "central",
+    "regionLabel": "Central",
+    "type": "soup",
+    "typeLabel": "Soup",
+    "cookTime": 30,
+    "costLabel": "~$2.2",
+    "calories": 225,
+    "protein": "21g",
+    "fiber": "4.9g",
+    "healthTags": ["diabetes", "cholesterol", "hypertension"],
+    "badges": ["Glucose-Friendly", "Cooling", "Low Oil"],
+    "summary": "Traditional Vietnamese bitter melon stuffed with lean pork and wood-ear mushroom to support glucose and lipid balance.",
+    "ingredientsMain": [
+      "2 fresh bitter melons, cut into rings and pith scraped clean",
+      "150g lean minced pork (or chicken breast)",
+      "20g soaked finely chopped wood-ear mushrooms"
+    ],
+    "ingredientsSide": [
+      "Minced shallot, scallion, cilantro",
+      "1/2 tsp low-sodium salt, pinch of pepper"
+    ],
+    "steps": [
+      "Mix minced meat with wood-ear mushrooms, shallot, and a pinch of pepper.",
+      "Stuff mixture gently into bitter melon rings.",
+      "Simmer in 900ml water over low heat for 20 minutes until tender and mellow.",
+      "Season lightly, top with herbs, and serve warm."
+    ],
+    "catNote": "Scraping away the inner white membrane softens the bitterness so the whole family enjoys this glucose-friendly classic!",
+    "fbPostUrl": "https://www.facebook.com/manhletapcode/dailymate"
+  }
+]

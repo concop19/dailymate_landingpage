@@ -24,40 +24,42 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body data-page-key="bmi">
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="index.html" class="brand" aria-label="Quay về trang chủ Nấu Ăn Cùng Mèo">
         <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" class="brand-logo" width="42" height="42" />
         <div class="brand-text">
-          <span class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</span>
-          <span class="brand-sub">Công cụ Tính BMI &amp; Calo</span>
+          <span class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</span>
+          <span class="brand-sub" data-i18n="nav.brandSubBmi">Công cụ Tính BMI &amp; Calo</span>
         </div>
       </a>
 
       <nav class="main-nav" aria-label="Điều hướng chính">
-        <a href="index.html" class="nav-link">Trang chủ</a>
-        <a href="index.html#chuyen-de" class="nav-link">Chuyên đề bệnh lý</a>
-        <a href="bua-an.html" class="nav-link">Các bữa ăn</a>
-        <a href="tinh-bmi-calo.html" class="nav-link nav-link-accent">Tính BMI &amp; Calo</a>
-        <a href="app.html" class="nav-link">App Daily Mate</a>
-        <a href="privacy.html" class="nav-link">Bảo mật</a>
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Trang chủ</a>
+        <a href="index.html#chuyen-de" class="nav-link" data-i18n="nav.guides">Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" class="nav-link" data-i18n="nav.meals">Các bữa ăn</a>
+        <a href="tinh-bmi-calo.html" class="nav-link nav-link-accent" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" class="nav-link" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Bảo mật</a>
       </nav>
 
       <div class="header-actions">
-        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span>Ghé Fanpage</span></a>
+        <button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button>
+        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span data-i18n="nav.visitFb">Ghé Fanpage</span></a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
       </div>
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="index.html" class="drawer-link">Trang chủ</a>
-      <a href="index.html#chuyen-de" class="drawer-link">Thư viện 7 Chuyên đề bệnh lý</a>
-      <a href="bua-an.html" class="drawer-link">Thực đơn Các Bữa Ăn</a>
-      <a href="tinh-bmi-calo.html" class="drawer-link">Tính BMI &amp; Calo cùng Mèo</a>
-      <a href="app.html" class="drawer-link">Tải App Daily Mate</a>
-      <a href="privacy.html" class="drawer-link">Chính sách bảo mật</a>
-      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link>Theo dõi Fanpage Facebook</a>
+      <div class="drawer-lang-row"><span data-i18n="nav.language">Ngôn ngữ</span><button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button></div>
+      <a href="index.html" class="drawer-link" data-i18n="nav.home">Trang chủ</a>
+      <a href="index.html#chuyen-de" class="drawer-link" data-i18n="nav.drawerGuides">Thư viện 7 Chuyên đề bệnh lý</a>
+      <a href="bua-an.html" class="drawer-link" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+      <a href="tinh-bmi-calo.html" class="drawer-link" data-i18n="nav.drawerBmi">Tính BMI &amp; Calo cùng Mèo</a>
+      <a href="app.html" class="drawer-link" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+      <a href="privacy.html" class="drawer-link" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
+      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link data-i18n="nav.followFb">Theo dõi Fanpage Facebook</a>
     </div>
   </header>
 
@@ -68,10 +70,10 @@
         <div class="section-head" style="margin-bottom:28px;">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/cat-works.json" aria-hidden="true"></div>
-            <span>Công cụ miễn phí · Công thức Mifflin-St Jeor &amp; Chuẩn Châu Á</span>
+            <span data-i18n="bmi.badge">Công cụ miễn phí · Công thức Mifflin-St Jeor &amp; Chuẩn Châu Á</span>
           </div>
-          <h1 class="hero-title" style="margin-bottom:12px;">Tính <span class="title-accent">BMI, Calo &amp; Nước</span> mỗi ngày cùng Mèo Cam</h1>
-          <p class="section-desc">
+          <h1 class="hero-title" style="margin-bottom:12px;" data-i18n-html="bmi.titleHtml">Tính <span class="title-accent">BMI, Calo &amp; Nước</span> mỗi ngày cùng Mèo Cam</h1>
+          <p class="section-desc" data-i18n="bmi.desc">
             Nhập vài chỉ số cơ bản để biết ngay cơ thể bạn đang ở ngưỡng nào, mỗi ngày nên nạp bao nhiêu Kcal để giảm cân êm hoặc giữ dáng khỏe, và uống bao nhiêu cốc nước là đủ.
           </p>
         </div>
@@ -82,47 +84,47 @@
             <div class="mascot-row" style="margin-top:0;margin-bottom:16px;cursor:default;">
               <div class="mascot-lottie" data-lottie="assets/animations/cat-orange.json" aria-hidden="true"></div>
               <div class="mascot-bubble">
-                <span class="mascot-speaker">Mèo Cam hỏi nhỏ:</span>
-                <p class="mascot-quote">Nhập chiều cao, cân nặng vào đây — Mèo bấm máy tính ra kết quả liền trong 1 giây! 🐾</p>
+                <span class="mascot-speaker" data-i18n="bmi.catAskTitle">Mèo Cam hỏi nhỏ:</span>
+                <p class="mascot-quote" data-i18n="bmi.catAskQuote">Nhập chiều cao, cân nặng vào đây — Mèo bấm máy tính ra kết quả liền trong 1 giây! 🐾</p>
               </div>
             </div>
 
             <div class="form-grid">
               <div class="form-field full">
-                <label>Giới tính</label>
+                <label data-i18n="bmi.lblGender">Giới tính</label>
                 <div class="gender-toggle">
-                  <label class="gender-opt"><input type="radio" name="gender" value="female" checked /><span>♀ Nữ</span></label>
-                  <label class="gender-opt"><input type="radio" name="gender" value="male" /><span>♂ Nam</span></label>
+                  <label class="gender-opt"><input type="radio" name="gender" value="female" checked /><span data-i18n="bmi.optFemale">♀ Nữ</span></label>
+                  <label class="gender-opt"><input type="radio" name="gender" value="male" /><span data-i18n="bmi.optMale">♂ Nam</span></label>
                 </div>
               </div>
 
               <div class="form-field">
-                <label for="inputAge">Độ tuổi (năm)</label>
+                <label for="inputAge" data-i18n="bmi.lblAge">Độ tuổi (năm)</label>
                 <input type="number" id="inputAge" min="12" max="100" value="28" required />
               </div>
 
               <div class="form-field">
-                <label for="inputHeight">Chiều cao (cm)</label>
+                <label for="inputHeight" data-i18n="bmi.lblHeight">Chiều cao (cm)</label>
                 <input type="number" id="inputHeight" min="120" max="230" value="162" required />
               </div>
 
               <div class="form-field full">
-                <label for="inputWeight">Cân nặng hiện tại (kg)</label>
+                <label for="inputWeight" data-i18n="bmi.lblWeight">Cân nặng hiện tại (kg)</label>
                 <input type="number" id="inputWeight" min="30" max="220" step="0.5" value="56" required />
               </div>
 
               <div class="form-field full">
-                <label for="inputActivity">Mức độ vận động hàng ngày</label>
+                <label for="inputActivity" data-i18n="bmi.lblActivity">Mức độ vận động hàng ngày</label>
                 <select id="inputActivity">
-                  <option value="1.2">🛋 Ít vận động (ngồi văn phòng, ít tập thể dục)</option>
-                  <option value="1.375" selected>🚶 Nhẹ nhàng (đi bộ, tập nhẹ 1–3 buổi/tuần)</option>
-                  <option value="1.55">🏃 Vừa phải (tập thể dục 3–5 buổi/tuần)</option>
-                  <option value="1.725">⚡ Nhiều vận động (tập nặng / lao động chân tay)</option>
+                  <option value="1.2" data-i18n="bmi.act1">🛋 Ít vận động (ngồi văn phòng, ít tập thể dục)</option>
+                  <option value="1.375" selected data-i18n="bmi.act2">🚶 Nhẹ nhàng (đi bộ, tập nhẹ 1–3 buổi/tuần)</option>
+                  <option value="1.55" data-i18n="bmi.act3">🏃 Vừa phải (tập thể dục 3–5 buổi/tuần)</option>
+                  <option value="1.725" data-i18n="bmi.act4">⚡ Nhiều vận động (tập nặng / lao động chân tay)</option>
                 </select>
               </div>
             </div>
 
-            <button type="submit" class="btn btn-wood btn-lg" style="width:100%;">✦ Tính chỉ số ngay</button>
+            <button type="submit" class="btn btn-wood btn-lg" style="width:100%;" data-i18n="bmi.submitBtn">✦ Tính chỉ số ngay</button>
           </form>
 
           <!-- Live Result Card -->
@@ -139,14 +141,14 @@
         <div class="cta-banner parchment-card">
           <div class="cta-lottie-wrap"><div class="cta-lottie" data-lottie="assets/animations/cat-dance.json" aria-hidden="true"></div></div>
           <div class="cta-content">
-            <span class="wood-chip">Lưu hồ sơ cho cả gia đình</span>
-            <h2 class="cta-title">Muốn theo dõi BMI &amp; nhận gợi ý món tự động mỗi ngày?</h2>
+            <span class="wood-chip" data-i18n="bmi.ctaChip">Lưu hồ sơ cho cả gia đình</span>
+            <h2 class="cta-title" data-i18n-html="bmi.ctaTitle">Muốn theo dõi BMI &amp; nhận gợi ý món tự động mỗi ngày?</h2>
             <p class="cta-desc">
               Trong app <strong>Daily Mate</strong>, bạn có thể lưu chỉ số cơ thể, lịch sử cân nặng, dị ứng và khẩu vị 3 miền cho từng thành viên gia đình để nhận gợi ý bữa ăn khớp thời tiết mỗi ngày.
             </p>
             <div class="cta-buttons">
-              <a href="app.html" class="btn btn-wood btn-lg"><span>Xem App Daily Mate →</span></a>
-              <a href="bua-an.html" class="btn btn-cloud btn-lg"><span>Chọn mâm cơm theo Calo</span></a>
+              <a href="app.html" class="btn btn-wood btn-lg"><span data-i18n="bmi.ctaBtn1">Xem App Daily Mate →</span></a>
+              <a href="bua-an.html" class="btn btn-cloud btn-lg"><span data-i18n="bmi.ctaBtn2">Chọn mâm cơm theo Calo</span></a>
             </div>
           </div>
         </div>
@@ -159,27 +161,28 @@
       <div class="footer-brand">
         <div class="footer-brand-head">
           <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" width="44" height="44" class="brand-logo" />
-          <div><strong class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</strong><p class="footer-tagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p></div>
+          <div><strong class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</strong><p class="footer-tagline" data-i18n="common.footerTagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p></div>
         </div>
         <p class="disclaimer-box"><strong>Lưu ý:</strong> Công cụ tính BMI/TDEE chỉ mang tính tham khảo cho người trưởng thành khỏe mạnh; không áp dụng trực tiếp cho phụ nữ mang thai, vận động viên chuyên nghiệp hoặc bệnh nhân suy thận có giới hạn dịch.</p>
       </div>
       <div class="footer-links">
-        <h4>Khám phá nhanh</h4>
-        <a href="index.html#chuyen-de">7 Chuyên đề bệnh lý</a>
-        <a href="bua-an.html">Thực đơn Các Bữa Ăn</a>
-        <a href="tinh-bmi-calo.html">Tính BMI &amp; Calo cùng Mèo</a>
-        <a href="app.html">Tải App Daily Mate</a>
-        <a href="privacy.html">Chính sách bảo mật &amp; Y khoa</a>
+        <h4 data-i18n="common.footerQuickTitle">Khám phá nhanh</h4>
+        <a href="index.html#chuyen-de" data-i18n="common.footerAllGuides">7 Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+        <a href="tinh-bmi-calo.html" data-i18n="nav.drawerBmi">Tính BMI &amp; Calo cùng Mèo</a>
+        <a href="app.html" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+        <a href="privacy.html" data-i18n="common.footerPrivacy">Chính sách bảo mật &amp; Y khoa</a>
       </div>
       <div class="footer-mascot">
         <div class="footer-cat-lottie" data-lottie="assets/animations/cat-lazy.json" aria-hidden="true"></div>
         <p class="footer-signoff">“Hiểu cơ thể mình để ăn ngon mà vẫn khỏe đẹp~” 🐾</p>
       </div>
     </div>
-    <div class="footer-bottom"><div class="container footer-bottom-inner"><span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Đồng hành cùng Daily Mate</span><a href="#top" class="back-to-top">Lên đầu trang ↑</a></div></div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Đồng hành cùng Daily Mate</span><a href="#top" class="back-to-top" data-i18n="common.backToTop">Lên đầu trang ↑</a></div></div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
   <script src="js/lottie-manager.js" defer></script>
   <script src="js/bmi-calculator.js" defer></script>
 </body>

@@ -24,40 +24,42 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body data-page-key="meals">
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="index.html" class="brand" aria-label="Quay về trang chủ Nấu Ăn Cùng Mèo">
         <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" class="brand-logo" width="42" height="42" />
         <div class="brand-text">
-          <span class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</span>
-          <span class="brand-sub">Gợi ý Mâm Cơm Cả Ngày</span>
+          <span class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</span>
+          <span class="brand-sub" data-i18n="nav.brandSubMeals">Gợi ý Mâm Cơm Cả Ngày</span>
         </div>
       </a>
 
       <nav class="main-nav" aria-label="Điều hướng chính">
-        <a href="index.html" class="nav-link">Trang chủ</a>
-        <a href="index.html#chuyen-de" class="nav-link">Chuyên đề bệnh lý</a>
-        <a href="bua-an.html" class="nav-link nav-link-accent">Các bữa ăn</a>
-        <a href="tinh-bmi-calo.html" class="nav-link">Tính BMI &amp; Calo</a>
-        <a href="app.html" class="nav-link">App Daily Mate</a>
-        <a href="privacy.html" class="nav-link">Bảo mật</a>
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Trang chủ</a>
+        <a href="index.html#chuyen-de" class="nav-link" data-i18n="nav.guides">Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" class="nav-link nav-link-accent" data-i18n="nav.meals">Các bữa ăn</a>
+        <a href="tinh-bmi-calo.html" class="nav-link" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" class="nav-link" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Bảo mật</a>
       </nav>
 
       <div class="header-actions">
-        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span>Ghé Fanpage</span></a>
+        <button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button>
+        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span data-i18n="nav.visitFb">Ghé Fanpage</span></a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
       </div>
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="index.html" class="drawer-link">Trang chủ</a>
-      <a href="index.html#chuyen-de" class="drawer-link">Thư viện 7 Chuyên đề bệnh lý</a>
-      <a href="bua-an.html" class="drawer-link">Thực đơn Các Bữa Ăn</a>
-      <a href="tinh-bmi-calo.html" class="drawer-link">Tính BMI &amp; Calo cùng Mèo</a>
-      <a href="app.html" class="drawer-link">Tải App Daily Mate</a>
-      <a href="privacy.html" class="drawer-link">Chính sách bảo mật</a>
-      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link>Theo dõi Fanpage Facebook</a>
+      <div class="drawer-lang-row"><span data-i18n="nav.language">Ngôn ngữ</span><button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button></div>
+      <a href="index.html" class="drawer-link" data-i18n="nav.home">Trang chủ</a>
+      <a href="index.html#chuyen-de" class="drawer-link" data-i18n="nav.drawerGuides">Thư viện 7 Chuyên đề bệnh lý</a>
+      <a href="bua-an.html" class="drawer-link" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+      <a href="tinh-bmi-calo.html" class="drawer-link" data-i18n="nav.drawerBmi">Tính BMI &amp; Calo cùng Mèo</a>
+      <a href="app.html" class="drawer-link" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+      <a href="privacy.html" class="drawer-link" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
+      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link data-i18n="nav.followFb">Theo dõi Fanpage Facebook</a>
     </div>
   </header>
 
@@ -66,20 +68,20 @@
       <div class="hero-sky-bg" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow-pill"><span class="dot-warm" aria-hidden="true"></span><span>Mâm cơm trọn bộ · Checklist đi chợ tiện lợi</span></div>
-          <h1 class="hero-title">Thực đơn <span class="title-accent">Các Bữa Ăn</span> tròn vị cho cả ngày</h1>
-          <p class="hero-lead">
+          <div class="eyebrow-pill"><span class="dot-warm" aria-hidden="true"></span><span data-i18n="meals.eyebrow">Mâm cơm trọn bộ · Checklist đi chợ tiện lợi</span></div>
+          <h1 class="hero-title" data-i18n-html="meals.heroTitleHtml">Thực đơn <span class="title-accent">Các Bữa Ăn</span> tròn vị cho cả ngày</h1>
+          <p class="hero-lead" data-i18n-html="meals.heroLeadHtml">
             Không chỉ là từng món lẻ — Bếp Mèo phối sẵn trọn bộ <strong>Mâm cơm Sáng · Trưa · Tối · Bữa Phụ</strong>
             đủ món mặn, canh, rau và tráng miệng, lọc theo từng nhóm bệnh lý kèm danh sách đi chợ tick ngay trên điện thoại.
           </p>
           <div class="hero-cta-row">
-            <a href="#chon-bua-an" class="btn btn-wood btn-lg"><span>Chọn mâm cơm hôm nay</span><span aria-hidden="true">↓</span></a>
-            <a href="index.html#mon-an" class="btn btn-cloud btn-lg"><span>Xem kho món lẻ</span></a>
+            <a href="#chon-bua-an" class="btn btn-wood btn-lg"><span data-i18n="meals.cta1">Chọn mâm cơm hôm nay</span><span aria-hidden="true">↓</span></a>
+            <a href="index.html#mon-an" class="btn btn-cloud btn-lg"><span data-i18n="meals.cta2">Xem kho món lẻ</span></a>
           </div>
           <div class="kidney-quick-pills">
-            <span class="wood-chip">🌅 Sáng nhanh 10–15p</span>
-            <span class="wood-chip">☀️ Trưa đủ 4 nhóm chất</span>
-            <span class="wood-chip">🌙 Tối nhẹ bụng dễ ngủ</span>
+            <span class="wood-chip" data-i18n="meals.pill1">🌅 Sáng nhanh 10–15p</span>
+            <span class="wood-chip" data-i18n="meals.pill2">☀️ Trưa đủ 4 nhóm chất</span>
+            <span class="wood-chip" data-i18n="meals.pill3">🌙 Tối nhẹ bụng dễ ngủ</span>
           </div>
         </div>
 
@@ -90,15 +92,15 @@
             </svg>
             <div class="hero-art-wrap">
               <img src="assets/images/meals-hero-tray.jpg" alt="Mâm cơm gia đình Việt Nam ấm áp bên hai chú mèo" class="hero-bowl-img hero-meal-cover" width="480" height="360" />
-              <div class="floating-tag tag-top-left"><img src="assets/images/icon-diet.webp" alt="" width="24" height="24" /><span>12 mâm cơm chuẩn</span></div>
-              <div class="floating-tag tag-top-right"><img src="assets/images/icon-budget.webp" alt="" width="24" height="24" /><span>Checklist đi chợ</span></div>
+              <div class="floating-tag tag-top-left"><img src="assets/images/icon-diet.webp" alt="" width="24" height="24" /><span data-i18n="meals.tagLeft">12 mâm cơm chuẩn</span></div>
+              <div class="floating-tag tag-top-right"><img src="assets/images/icon-budget.webp" alt="" width="24" height="24" /><span data-i18n="meals.tagRight">Checklist đi chợ</span></div>
             </div>
             <div class="mascot-row" id="mealsMascotBox" role="button" tabindex="0" aria-label="Nhấn để nghe Mèo Cam gợi ý bữa ăn">
               <div class="mascot-lottie" data-lottie="assets/animations/cat-calico.json" aria-hidden="true"></div>
               <div class="mascot-bubble">
-                <span class="mascot-speaker">Bếp Mèo gợi ý:</span>
+                <span class="mascot-speaker" data-i18n="common.mascotSpeaker">Bếp Mèo gợi ý:</span>
                 <p class="mascot-quote" id="mealsMascotQuote">Không cần đau đầu nghĩ 'hôm nay ăn gì' nữa!</p>
-                <span class="mascot-hint">Chạm vào Mèo để đổi câu 🐾</span>
+                <span class="mascot-hint" data-i18n="common.mascotHint">Chạm vào Mèo để đổi câu 🐾</span>
               </div>
             </div>
           </div>
@@ -110,31 +112,31 @@
     <section class="section" id="chon-bua-an">
       <div class="container">
         <div class="section-head">
-          <div class="section-badge"><div class="mini-lottie" data-lottie="assets/animations/icon-suggest.json" aria-hidden="true"></div><span>Lọc theo khung giờ &amp; thể trạng</span></div>
-          <h2 class="section-title">Chọn bữa ăn &amp; nhóm sức khỏe của gia đình bạn</h2>
+          <div class="section-badge"><div class="mini-lottie" data-lottie="assets/animations/icon-suggest.json" aria-hidden="true"></div><span data-i18n="meals.secBadge">Lọc theo khung giờ &amp; thể trạng</span></div>
+          <h2 class="section-title" data-i18n-html="meals.secTitle">Chọn bữa ăn &amp; nhóm sức khỏe của gia đình bạn</h2>
           <p class="section-desc">Bấm vào nút <strong>Checklist đi chợ</strong> trên mỗi mâm cơm để mở danh sách nguyên liệu tick trực tiếp.</p>
         </div>
 
         <div class="filter-panel parchment-card">
           <div class="food-tab-bar" id="mealTimeTabs" style="margin-bottom:4px;">
-            <button type="button" class="btn btn-sky btn-sm active" data-meal-time="all">🍱 Tất cả các bữa</button>
-            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="breakfast">🌅 Bữa Sáng</button>
-            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="lunch">☀️ Bữa Trưa</button>
-            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="dinner">🌙 Bữa Tối</button>
-            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="snack">🍵 Bữa Phụ</button>
+            <button type="button" class="btn btn-sky btn-sm active" data-meal-time="all" data-i18n="meals.tabAll">🍱 Tất cả các bữa</button>
+            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="breakfast" data-i18n="meals.tabBreakfast">🌅 Bữa Sáng</button>
+            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="lunch" data-i18n="meals.tabLunch">☀️ Bữa Trưa</button>
+            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="dinner" data-i18n="meals.tabDinner">🌙 Bữa Tối</button>
+            <button type="button" class="btn btn-cloud btn-sm" data-meal-time="snack" data-i18n="meals.tabSnack">🍵 Bữa Phụ</button>
           </div>
 
           <div class="filter-top-row" style="border-top:1px dashed rgba(200,169,110,0.5);padding-top:12px;">
             <div class="filter-group">
-              <span class="filter-label">Phù hợp cho:</span>
+              <span class="filter-label" data-i18n="meals.filterLabel">Phù hợp cho:</span>
               <div class="chip-row" id="mealHealthChips">
-                <button type="button" class="chip active" data-meal-health="all">Tất cả</button>
-                <button type="button" class="chip" data-meal-health="kidney">Bệnh Thận</button>
-                <button type="button" class="chip" data-meal-health="gout">Bệnh Gout</button>
-                <button type="button" class="chip" data-meal-health="diabetes">Đường huyết</button>
-                <button type="button" class="chip" data-meal-health="hypertension">Cao huyết áp</button>
-                <button type="button" class="chip" data-meal-health="heart">Tim mạch</button>
-                <button type="button" class="chip" data-meal-health="family">Cả gia đình</button>
+                <button type="button" class="chip active" data-meal-health="all" data-i18n="meals.chipAll">Tất cả</button>
+                <button type="button" class="chip" data-meal-health="kidney" data-i18n="meals.chipKidney">Bệnh Thận</button>
+                <button type="button" class="chip" data-meal-health="gout" data-i18n="meals.chipGout">Bệnh Gout</button>
+                <button type="button" class="chip" data-meal-health="diabetes" data-i18n="meals.chipDiabetes">Đường huyết</button>
+                <button type="button" class="chip" data-meal-health="hypertension" data-i18n="meals.chipHypertension">Cao huyết áp</button>
+                <button type="button" class="chip" data-meal-health="heart" data-i18n="meals.chipHeart">Tim mạch</button>
+                <button type="button" class="chip" data-meal-health="family" data-i18n="meals.chipFamily">Cả gia đình</button>
               </div>
             </div>
             <div class="filter-mascot-status">
@@ -148,9 +150,9 @@
 
         <div class="empty-state parchment-card" id="mealsEmptyState" hidden>
           <div class="empty-lottie" data-lottie="assets/animations/cat-lazy.json" aria-hidden="true"></div>
-          <h3>Chưa có mâm cơm khớp bộ lọc này rồi…</h3>
+          <h3 data-i18n="meals.emptyTitle">Chưa có mâm cơm khớp bộ lọc này rồi…</h3>
           <p>Bấm nút dưới để xem lại toàn bộ 12 mâm cơm nhà Mèo nhé!</p>
-          <button type="button" class="btn btn-sky" id="resetMealsBtn">Xem tất cả mâm cơm</button>
+          <button type="button" class="btn btn-sky" id="resetMealsBtn" data-i18n="meals.resetBtn">Xem tất cả mâm cơm</button>
         </div>
       </div>
     </section>
@@ -163,15 +165,15 @@
             <span class="wood-chip">Cẩm nang chuyên sâu từng bệnh lý</span>
             <h2 class="cta-title">Muốn xem bảng định lượng &amp; nguyên tắc ăn uống chi tiết?</h2>
             <div class="related-guides-strip" style="justify-content:flex-start;margin-bottom:18px;">
-              <a href="benh-gout.html" class="related-pill">Bệnh Gout</a>
-              <a href="benh-than.html" class="related-pill">Bệnh Thận</a>
-              <a href="duong-huyet.html" class="related-pill">Đường trong máu</a>
-              <a href="cao-huyet-ap.html" class="related-pill">Cao huyết áp</a>
-              <a href="tim-mach.html" class="related-pill">Tim mạch</a>
+              <a href="benh-gout.html" class="related-pill" data-i18n="common.pillGout">Bệnh Gout</a>
+              <a href="benh-than.html" class="related-pill" data-i18n="common.pillKidney">Bệnh Thận</a>
+              <a href="duong-huyet.html" class="related-pill" data-i18n="common.pillDiabetes">Đường trong máu</a>
+              <a href="cao-huyet-ap.html" class="related-pill" data-i18n="common.pillHypertension">Cao huyết áp</a>
+              <a href="tim-mach.html" class="related-pill" data-i18n="common.pillHeart">Tim mạch</a>
             </div>
             <div class="cta-buttons">
-              <a href="index.html" class="btn btn-wood btn-lg"><span>← Về Trang Chủ</span></a>
-              <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-cloud btn-lg" data-fb-link><span>Ghé Fanpage Facebook ↗</span></a>
+              <a href="index.html" class="btn btn-wood btn-lg"><span data-i18n="meals.ctaHomeBtn">← Về Trang Chủ</span></a>
+              <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-cloud btn-lg" data-fb-link><span data-i18n="common.ctaFbBtn">Ghé Fanpage Facebook ↗</span></a>
             </div>
           </div>
         </div>
@@ -184,26 +186,26 @@
       <div class="footer-brand">
         <div class="footer-brand-head">
           <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" width="44" height="44" class="brand-logo" />
-          <div><strong class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</strong><p class="footer-tagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p></div>
+          <div><strong class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</strong><p class="footer-tagline" data-i18n="common.footerTagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p></div>
         </div>
         <p class="disclaimer-box"><strong>Lưu ý y khoa:</strong> Gợi ý mâm cơm mang tính tham khảo cho bữa ăn hàng ngày, không thay thế tư vấn dinh dưỡng lâm sàng của bác sĩ.</p>
       </div>
       <div class="footer-links">
-        <h4>Khám phá nhanh</h4>
-        <a href="index.html#chuyen-de">7 Chuyên đề bệnh lý</a>
-        <a href="da-day.html">Đau dạ dày &amp; GERD</a>
-        <a href="gan-nhiem-mo.html">Gan nhiễm mỡ &amp; Giảm cân</a>
-        <a href="bua-an.html">Thực đơn Các Bữa Ăn</a>
-        <a href="tinh-bmi-calo.html">Tính BMI &amp; Calo</a>
-        <a href="app.html">App Daily Mate</a>
-        <a href="privacy.html">Chính sách bảo mật</a>
+        <h4 data-i18n="common.footerQuickTitle">Khám phá nhanh</h4>
+        <a href="index.html#chuyen-de" data-i18n="common.footerAllGuides">7 Chuyên đề bệnh lý</a>
+        <a href="da-day.html" data-i18n="common.footerStomach">Đau dạ dày &amp; GERD</a>
+        <a href="gan-nhiem-mo.html" data-i18n="common.footerLiver">Gan nhiễm mỡ &amp; Giảm cân</a>
+        <a href="bua-an.html" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+        <a href="tinh-bmi-calo.html" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
       </div>
       <div class="footer-mascot">
         <div class="footer-cat-lottie" data-lottie="assets/animations/cat-lazy.json" aria-hidden="true"></div>
         <p class="footer-signoff">“Mâm cơm ấm nóng mỗi ngày là liều thuốc dịu dàng nhất~” 🐾</p>
       </div>
     </div>
-    <div class="footer-bottom"><div class="container footer-bottom-inner"><span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Đồng hành cùng Daily Mate</span><a href="#top" class="back-to-top">Lên đầu trang ↑</a></div></div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Đồng hành cùng Daily Mate</span><a href="#top" class="back-to-top" data-i18n="common.backToTop">Lên đầu trang ↑</a></div></div>
   </footer>
 
   <!-- SHOPPING CHECKLIST MODAL -->
@@ -215,6 +217,7 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
   <script src="js/lottie-manager.js" defer></script>
   <script src="js/meals-page.js" defer></script>
 </body>

@@ -42,28 +42,29 @@
 
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body data-page-key="home">
   <!-- Sticky Storybook Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Trang chủ Nấu Ăn Cùng Mèo">
         <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" class="brand-logo" width="42" height="42" />
         <div class="brand-text">
-          <span class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</span>
-          <span class="brand-sub">Bếp nhỏ &amp; Dinh dưỡng</span>
+          <span class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</span>
+          <span class="brand-sub" data-i18n="nav.brandSubHome">Bếp nhỏ &amp; Dinh dưỡng</span>
         </div>
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
-        <a href="index.html" class="nav-link nav-link-accent">Trang chủ</a>
-        <a href="#chuyen-de" class="nav-link">Chuyên đề bệnh lý</a>
-        <a href="bua-an.html" class="nav-link">Các bữa ăn</a>
-        <a href="tinh-bmi-calo.html" class="nav-link">Tính BMI &amp; Calo</a>
-        <a href="app.html" class="nav-link">App Daily Mate</a>
-        <a href="privacy.html" class="nav-link">Bảo mật</a>
+        <a href="index.html" class="nav-link nav-link-accent" data-i18n="nav.home">Trang chủ</a>
+        <a href="#chuyen-de" class="nav-link" data-i18n="nav.guides">Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" class="nav-link" data-i18n="nav.meals">Các bữa ăn</a>
+        <a href="tinh-bmi-calo.html" class="nav-link" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" class="nav-link" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Bảo mật</a>
       </nav>
 
       <div class="header-actions">
+        <button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button>
         <a
           href="https://www.facebook.com/nauancungmeo"
           target="_blank"
@@ -74,7 +75,7 @@
           <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="currentColor" d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.55c0-.93.26-1.56 1.59-1.56h1.7V3.13c-.29-.04-1.3-.13-2.47-.13-2.45 0-4.12 1.49-4.12 4.24v2.36H7.44v3.2h2.76V21h3.3z"/>
           </svg>
-          <span>Ghé Fanpage</span>
+          <span data-i18n="nav.visitFb">Ghé Fanpage</span>
         </a>
         <button
           type="button"
@@ -91,12 +92,13 @@
 
     <!-- Mobile Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#chuyen-de" class="drawer-link">Thư viện 7 Chuyên đề bệnh lý</a>
-      <a href="bua-an.html" class="drawer-link">Thực đơn Các Bữa Ăn</a>
-      <a href="tinh-bmi-calo.html" class="drawer-link">Tính BMI &amp; Calo cùng Mèo</a>
-      <a href="app.html" class="drawer-link">Tải App Daily Mate</a>
-      <a href="privacy.html" class="drawer-link">Chính sách bảo mật</a>
-      <a href="#mon-an" class="drawer-link">Kho món ăn chia sẻ</a>
+      <div class="drawer-lang-row"><span data-i18n="nav.language">Ngôn ngữ</span><button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button></div>
+      <a href="#chuyen-de" class="drawer-link" data-i18n="nav.drawerGuides">Thư viện 7 Chuyên đề bệnh lý</a>
+      <a href="bua-an.html" class="drawer-link" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+      <a href="tinh-bmi-calo.html" class="drawer-link" data-i18n="nav.drawerBmi">Tính BMI &amp; Calo cùng Mèo</a>
+      <a href="app.html" class="drawer-link" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+      <a href="privacy.html" class="drawer-link" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
+      <a href="#mon-an" class="drawer-link" data-i18n="nav.drawerRecipes">Kho món ăn chia sẻ</a>
       <a
         href="https://www.facebook.com/nauancungmeo"
         target="_blank"
@@ -117,15 +119,15 @@
         <div class="hero-copy">
           <div class="eyebrow-pill">
             <span class="dot-warm" aria-hidden="true"></span>
-            <span>Fanpage chia sẻ cơm nhà &amp; dinh dưỡng lành mạnh</span>
+            <span data-i18n="home.eyebrow">Fanpage chia sẻ cơm nhà &amp; dinh dưỡng lành mạnh</span>
           </div>
 
-          <h1 class="hero-title">
+          <h1 class="hero-title" data-i18n-html="home.heroTitleHtml">
             Nấu bữa cơm nhà <span class="title-accent">ấm bụng</span>,<br />
             hiểu đúng <span class="title-accent">dinh dưỡng</span> từng ngày
           </h1>
 
-          <p class="hero-lead">
+          <p class="hero-lead" data-i18n-html="home.heroLeadHtml">
             Góc bếp nhỏ của <strong>Nấu Ăn Cùng Mèo</strong> — nơi tụi mình chia sẻ những món ăn Việt
             dễ nấu, nguyên liệu gần gũi cùng sổ tay ăn uống khoa học cho người
             <strong>Tiểu đường, Huyết áp cao, Gout, Đau dạ dày &amp; Mỡ máu</strong>.
@@ -133,7 +135,7 @@
 
           <div class="hero-cta-row">
             <a href="#mon-an" class="btn btn-wood btn-lg">
-              <span>Khám phá kho món ăn</span>
+              <span data-i18n="home.heroCta1">Khám phá kho món ăn</span>
               <span aria-hidden="true">↓</span>
             </a>
             <a
@@ -143,7 +145,7 @@
               class="btn btn-cloud btn-lg"
               data-fb-link
             >
-              <span>Theo dõi Fanpage FB</span>
+              <span data-i18n="home.heroCta2">Theo dõi Fanpage FB</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -174,11 +176,11 @@
               />
               <div class="floating-tag tag-top-left">
                 <img src="assets/images/icon-diet.webp" alt="" width="24" height="24" />
-                <span>Cân bằng dinh dưỡng</span>
+                <span data-i18n="home.tagLeft">Cân bằng dinh dưỡng</span>
               </div>
               <div class="floating-tag tag-top-right">
                 <img src="assets/images/icon-timer.webp" alt="" width="24" height="24" />
-                <span>15–35 phút vào bếp</span>
+                <span data-i18n="home.tagRight">15–35 phút vào bếp</span>
               </div>
             </div>
 
@@ -190,11 +192,11 @@
                 aria-hidden="true"
               ></div>
               <div class="mascot-bubble">
-                <span class="mascot-speaker">Mèo Cam mách nhỏ:</span>
+                <span class="mascot-speaker" data-i18n="common.mascotSpeaker">Mèo Cam mách nhỏ:</span>
                 <p class="mascot-quote" id="mascotQuoteText">
                   Hôm nay nhà mình ăn gì cho vừa ngon vừa nhẹ bụng nha? 🍲
                 </p>
-                <span class="mascot-hint">Chạm vào Mèo để đổi câu 🐾</span>
+                <span class="mascot-hint" data-i18n="common.mascotHint">Chạm vào Mèo để đổi câu 🐾</span>
               </div>
             </div>
           </div>
@@ -215,9 +217,9 @@
         <div class="section-head">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/icon-diet.json" aria-hidden="true"></div>
-            <span>Sổ tay dinh dưỡng theo thể trạng</span>
+            <span data-i18n="home.secHealthBadge">Sổ tay dinh dưỡng theo thể trạng</span>
           </div>
-          <h2 class="section-title">Ăn ngon đúng cách cho 6 nhóm sức khỏe phổ biến</h2>
+          <h2 class="section-title" data-i18n="home.secHealthTitle">Ăn ngon đúng cách cho 6 nhóm sức khỏe phổ biến</h2>
           <p class="section-desc">
             Chọn tình trạng sức khỏe bạn hoặc người thân đang quan tâm để xem nhanh nguyên tắc
             <strong>Nên ăn gì · Hạn chế gì</strong> và lọc ngay các món phù hợp.
@@ -240,9 +242,9 @@
         <div class="section-head">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/cat-works.json" aria-hidden="true"></div>
-            <span>Thư viện chuyên đề chuyên sâu</span>
+            <span data-i18n="home.secHubBadge">Thư viện chuyên đề chuyên sâu</span>
           </div>
-          <h2 class="section-title">Khám phá Thư viện Chuyên đề Bệnh lý, Bữa ăn &amp; Công cụ</h2>
+          <h2 class="section-title" data-i18n-html="home.secHubTitle">Khám phá Thư viện Chuyên đề Bệnh lý, Bữa ăn &amp; Công cụ</h2>
           <p class="section-desc">
             Mỗi trang chuyên đề đều có bảng định lượng thực phẩm, mẹo sơ chế, thực đơn mẫu và công thức chi tiết từ Bếp Mèo.
           </p>
@@ -251,74 +253,74 @@
         <div class="hub-grid">
           <a href="benh-gout.html" class="hub-card parchment-card">
             <img src="assets/images/gout-hero-meal.jpg" alt="Chế độ dinh dưỡng Bệnh Gout" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Chuẩn TR-VDD-0013</span>
-            <h3 class="hub-title">Bệnh Gout &amp; Acid Uric</h3>
-            <p class="hub-desc">Bảng hàm lượng Purin (Gan lợn 515mg, Cá mòi 345mg...), lượng Vitamin C và thực đơn 1600 kcal Viện Dinh Dưỡng.</p>
-            <div class="hub-link-row"><span>Xem cẩm nang Gout</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubGoutChip">Chuẩn TR-VDD-0013</span>
+            <h3 class="hub-title" data-i18n="home.hubGoutTitle">Bệnh Gout &amp; Acid Uric</h3>
+            <p class="hub-desc" data-i18n="home.hubGoutDesc">Bảng hàm lượng Purin (Gan lợn 515mg, Cá mòi 345mg...), lượng Vitamin C và thực đơn 1600 kcal Viện Dinh Dưỡng.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubGoutLink">Xem cẩm nang Gout</span><span>→</span></div>
           </a>
 
           <a href="benh-than.html" class="hub-card parchment-card">
             <img src="assets/images/kidney-hero-meal.jpg" alt="Chế độ dinh dưỡng Bệnh Thận" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Nhạt muối · Giảm Kali</span>
-            <h3 class="hub-title">Chế Độ Dinh Dưỡng Bệnh Thận</h3>
-            <p class="hub-desc">Kỹ thuật 3 bước luộc giảm 30–50% Kali, cân chỉnh đạm theo giai đoạn và thực đơn 5 bữa nhẹ thận 1600 kcal.</p>
-            <div class="hub-link-row"><span>Xem cẩm nang Thận</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubKidneyChip">Nhạt muối · Giảm Kali</span>
+            <h3 class="hub-title" data-i18n="home.hubKidneyTitle">Chế Độ Dinh Dưỡng Bệnh Thận</h3>
+            <p class="hub-desc" data-i18n="home.hubKidneyDesc">Kỹ thuật 3 bước luộc giảm 30–50% Kali, cân chỉnh đạm theo giai đoạn và thực đơn 5 bữa nhẹ thận 1600 kcal.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubKidneyLink">Xem cẩm nang Thận</span><span>→</span></div>
           </a>
 
           <a href="duong-huyet.html" class="hub-card parchment-card">
             <img src="assets/images/diabetes-hero-meal.jpg" alt="Kiểm soát Đường Trong Máu" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Chỉ số GI thấp</span>
-            <h3 class="hub-title">Đường Trong Máu (Tiểu Đường)</h3>
-            <p class="hub-desc">Quy tắc Đĩa Ăn 1/2 Rau xanh, thứ tự ăn Rau → Đạm → Tinh bột chậm và bảng thực phẩm GI thấp dễ tra cứu.</p>
-            <div class="hub-link-row"><span>Xem cẩm nang Đường huyết</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubDiabetesChip">Chỉ số GI thấp</span>
+            <h3 class="hub-title" data-i18n="home.hubDiabetesTitle">Đường Trong Máu (Tiểu Đường)</h3>
+            <p class="hub-desc" data-i18n="home.hubDiabetesDesc">Quy tắc Đĩa Ăn 1/2 Rau xanh, thứ tự ăn Rau → Đạm → Tinh bột chậm và bảng thực phẩm GI thấp dễ tra cứu.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubDiabetesLink">Xem cẩm nang Đường huyết</span><span>→</span></div>
           </a>
 
           <a href="cao-huyet-ap.html" class="hub-card parchment-card">
             <img src="assets/images/hypertension-hero-meal.jpg" alt="Dinh dưỡng Cao Huyết Áp" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Chuẩn DASH Việt hóa</span>
-            <h3 class="hub-title">Cao Huyết Áp &amp; Ăn Nhạt</h3>
-            <p class="hub-desc">3 bước cai mặn bằng gừng sả chanh, bảng nhận diện 'muối ẩn' trong món quen và thực đơn giàu Kali – Magie.</p>
-            <div class="hub-link-row"><span>Xem cẩm nang Huyết áp</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubHypertensionChip">Chuẩn DASH Việt hóa</span>
+            <h3 class="hub-title" data-i18n="home.hubHypertensionTitle">Cao Huyết Áp &amp; Ăn Nhạt</h3>
+            <p class="hub-desc" data-i18n="home.hubHypertensionDesc">3 bước cai mặn bằng gừng sả chanh, bảng nhận diện 'muối ẩn' trong món quen và thực đơn giàu Kali – Magie.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubHypertensionLink">Xem cẩm nang Huyết áp</span><span>→</span></div>
           </a>
 
           <a href="tim-mach.html" class="hub-card parchment-card">
             <img src="assets/images/heart-hero-meal.jpg" alt="Dinh dưỡng Tim Mạch và Mỡ Máu" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Omega-3 &amp; Beta-glucan</span>
-            <h3 class="hub-title">Tim Mạch &amp; Mỡ Máu</h3>
-            <p class="hub-desc">Phân biệt chất béo tốt – xấu, cách giảm 50% mỡ bão hòa khi nấu ăn và thực đơn sạch mạch máu.</p>
-            <div class="hub-link-row"><span>Xem cẩm nang Tim mạch</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubHeartChip">Omega-3 &amp; Beta-glucan</span>
+            <h3 class="hub-title" data-i18n="home.hubHeartTitle">Tim Mạch &amp; Mỡ Máu</h3>
+            <p class="hub-desc" data-i18n="home.hubHeartDesc">Phân biệt chất béo tốt – xấu, cách giảm 50% mỡ bão hòa khi nấu ăn và thực đơn sạch mạch máu.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubHeartLink">Xem cẩm nang Tim mạch</span><span>→</span></div>
           </a>
 
           <a href="da-day.html" class="hub-card parchment-card">
             <img src="assets/images/stomach-hero-meal.jpg" alt="Dinh dưỡng Đau Dạ Dày và Trào Ngược" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Mềm · Ấm · Chia 5 bữa</span>
-            <h3 class="hub-title">Đau Dạ Dày &amp; Trào Ngược</h3>
-            <p class="hub-desc">Thực phẩm êm niêm mạc (bắp cải Vitamin U, bí đỏ Pectin, cháo ấm), đồ chua cay cần tránh và thực đơn 5 bữa nhỏ.</p>
-            <div class="hub-link-row"><span>Xem cẩm nang Dạ dày</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubStomachChip">Mềm · Ấm · Chia 5 bữa</span>
+            <h3 class="hub-title" data-i18n="home.hubStomachTitle">Đau Dạ Dày &amp; Trào Ngược</h3>
+            <p class="hub-desc" data-i18n="home.hubStomachDesc">Thực phẩm êm niêm mạc (bắp cải Vitamin U, bí đỏ Pectin, cháo ấm), đồ chua cay cần tránh và thực đơn 5 bữa nhỏ.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubStomachLink">Xem cẩm nang Dạ dày</span><span>→</span></div>
           </a>
 
           <a href="gan-nhiem-mo.html" class="hub-card parchment-card">
             <img src="assets/images/liver-hero-meal.jpg" alt="Dinh dưỡng Gan Nhiễm Mỡ và Giảm Cân" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Sạch gan · Giảm cân êm</span>
-            <h3 class="hub-title">Gan Nhiễm Mỡ &amp; Giảm Cân</h3>
-            <p class="hub-desc">Cắt đường Fructose &amp; rượu bia, tăng rau xanh đậm – Omega-3 và thực đơn ~1500 kcal giảm mỡ nội tạng bền vững.</p>
-            <div class="hub-link-row"><span>Xem cẩm nang Sạch gan</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubLiverChip">Sạch gan · Giảm cân êm</span>
+            <h3 class="hub-title" data-i18n="home.hubLiverTitle">Gan Nhiễm Mỡ &amp; Giảm Cân</h3>
+            <p class="hub-desc" data-i18n="home.hubLiverDesc">Cắt đường Fructose &amp; rượu bia, tăng rau xanh đậm – Omega-3 và thực đơn ~1500 kcal giảm mỡ nội tạng bền vững.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubLiverLink">Xem cẩm nang Sạch gan</span><span>→</span></div>
           </a>
 
           <a href="bua-an.html" class="hub-card parchment-card">
             <img src="assets/images/meals-hero-tray.jpg" alt="Thực đơn Các Bữa Ăn Trong Ngày" class="hub-thumb" width="400" height="250" />
-            <span class="wood-chip">Sáng · Trưa · Tối · Phụ</span>
-            <h3 class="hub-title">Thực Đơn Các Bữa Ăn &amp; Đi Chợ</h3>
-            <p class="hub-desc">12 mâm cơm phối sẵn trọn bộ theo khung giờ &amp; bệnh lý, kèm Checklist đi chợ tick ngay trên điện thoại.</p>
-            <div class="hub-link-row"><span>Chọn mâm cơm hôm nay</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubMealsChip">Sáng · Trưa · Tối · Phụ</span>
+            <h3 class="hub-title" data-i18n="home.hubMealsTitle">Thực Đơn Các Bữa Ăn &amp; Đi Chợ</h3>
+            <p class="hub-desc" data-i18n="home.hubMealsDesc">12 mâm cơm phối sẵn trọn bộ theo khung giờ &amp; bệnh lý, kèm Checklist đi chợ tick ngay trên điện thoại.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubMealsLink">Chọn mâm cơm hôm nay</span><span>→</span></div>
           </a>
 
           <a href="tinh-bmi-calo.html" class="hub-card parchment-card">
             <img src="assets/images/hero-bowl.png" alt="Công cụ tính BMI và Calo cùng Mèo Cam" class="hub-thumb" style="object-fit:contain;padding:10px;" width="400" height="250" />
-            <span class="wood-chip">Công cụ tương tác miễn phí</span>
-            <h3 class="hub-title">Tính BMI, Calo &amp; Lượng Nước</h3>
-            <p class="hub-desc">Nhập chiều cao, cân nặng để Mèo Cam tính ngay BMI chuẩn châu Á, TDEE giảm/giữ cân và số cốc nước nên uống.</p>
-            <div class="hub-link-row"><span>Mở máy tính BMI &amp; Calo</span><span>→</span></div>
+            <span class="wood-chip" data-i18n="home.hubBmiChip">Công cụ tương tác miễn phí</span>
+            <h3 class="hub-title" data-i18n="home.hubBmiTitle">Tính BMI, Calo &amp; Lượng Nước</h3>
+            <p class="hub-desc" data-i18n="home.hubBmiDesc">Nhập chiều cao, cân nặng để Mèo Cam tính ngay BMI chuẩn châu Á, TDEE giảm/giữ cân và số cốc nước nên uống.</p>
+            <div class="hub-link-row"><span data-i18n="home.hubBmiLink">Mở máy tính BMI &amp; Calo</span><span>→</span></div>
           </a>
         </div>
       </div>
@@ -330,9 +332,9 @@
         <div class="section-head">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/icon-suggest.json" aria-hidden="true"></div>
-            <span>Công thức chia sẻ trên Fanpage</span>
+            <span data-i18n="home.secRecipesBadge">Công thức chia sẻ trên Fanpage</span>
           </div>
-          <h2 class="section-title">Kho món ăn nhà làm — Lọc theo bệnh lý &amp; vùng miền</h2>
+          <h2 class="section-title" data-i18n-html="home.secRecipesTitle">Kho món ăn nhà làm — Lọc theo bệnh lý &amp; vùng miền</h2>
           <p class="section-desc">
             Mỗi món ăn đều được Mèo cân chỉnh giảm muối, giảm đường, giữ trọn vị ngon tự nhiên
             và ghi rõ chỉ số dinh dưỡng tham khảo.
@@ -349,7 +351,7 @@
               <input
                 type="search"
                 id="dishSearchInput"
-                placeholder="Tìm món ăn hoặc nguyên liệu (vd: bí đao, cá lóc, tiểu đường...)"
+                data-i18n-placeholder="home.searchPlaceholder" placeholder="Tìm món ăn hoặc nguyên liệu (vd: bí đao, cá lóc, tiểu đường...)"
                 autocomplete="off"
               />
             </label>
@@ -361,29 +363,29 @@
           </div>
 
           <div class="filter-group">
-            <span class="filter-label">Theo bệnh lý:</span>
+            <span class="filter-label" data-i18n="home.filterHealth">Theo bệnh lý:</span>
             <div class="chip-row" id="healthFilterChips"></div>
           </div>
 
           <div class="filter-split-row">
             <div class="filter-group">
-              <span class="filter-label">Vùng miền:</span>
+              <span class="filter-label" data-i18n="home.filterRegion">Vùng miền:</span>
               <div class="chip-row" id="regionFilterChips">
-                <button type="button" class="chip active" data-region="all">Tất cả</button>
-                <button type="button" class="chip" data-region="northern">Miền Bắc</button>
-                <button type="button" class="chip" data-region="central">Miền Trung</button>
-                <button type="button" class="chip" data-region="southern">Miền Nam</button>
-                <button type="button" class="chip" data-region="national">3 miền</button>
+                <button type="button" class="chip active" data-region="all" data-i18n="common.all">Tất cả</button>
+                <button type="button" class="chip" data-region="northern" data-i18n="common.north">Miền Bắc</button>
+                <button type="button" class="chip" data-region="central" data-i18n="common.central">Miền Trung</button>
+                <button type="button" class="chip" data-region="southern" data-i18n="common.south">Miền Nam</button>
+                <button type="button" class="chip" data-region="national" data-i18n="common.national">3 miền</button>
               </div>
             </div>
 
             <div class="filter-group">
-              <span class="filter-label">Loại món:</span>
+              <span class="filter-label" data-i18n="home.filterType">Loại món:</span>
               <div class="chip-row" id="typeFilterChips">
-                <button type="button" class="chip active" data-type="all">Tất cả</button>
-                <button type="button" class="chip" data-type="soup">Món canh</button>
-                <button type="button" class="chip" data-type="main">Món mặn</button>
-                <button type="button" class="chip" data-type="light">Chay / Nhẹ</button>
+                <button type="button" class="chip active" data-type="all" data-i18n="common.all">Tất cả</button>
+                <button type="button" class="chip" data-type="soup" data-i18n="common.soup">Món canh</button>
+                <button type="button" class="chip" data-type="main" data-i18n="common.mainDish">Món mặn</button>
+                <button type="button" class="chip" data-type="light" data-i18n="common.lightDish">Chay / Nhẹ</button>
               </div>
             </div>
           </div>
@@ -395,9 +397,9 @@
         <!-- Empty State -->
         <div class="empty-state parchment-card" id="emptyState" hidden>
           <div class="empty-lottie" data-lottie="assets/animations/cat-lazy.json" aria-hidden="true"></div>
-          <h3>Mèo tìm chưa thấy món khớp bộ lọc này rồi…</h3>
+          <h3 data-i18n="home.emptyTitle">Mèo tìm chưa thấy món khớp bộ lọc này rồi…</h3>
           <p>Thử đổi từ khóa hoặc bấm nút dưới để xem lại toàn bộ thực đơn nhà Mèo nhé!</p>
-          <button type="button" class="btn btn-sky" id="resetFiltersBtn">Xem tất cả món ăn</button>
+          <button type="button" class="btn btn-sky" id="resetFiltersBtn" data-i18n="home.resetBtn">Xem tất cả món ăn</button>
         </div>
       </div>
     </section>
@@ -408,9 +410,9 @@
         <div class="section-head">
           <div class="section-badge">
             <img src="assets/images/icon-personal.webp" alt="" width="24" height="24" />
-            <span>Mỗi thành viên một nhu cầu dinh dưỡng</span>
+            <span data-i18n="home.secFamilyBadge">Mỗi thành viên một nhu cầu dinh dưỡng</span>
           </div>
-          <h2 class="section-title">Bữa cơm chung, chăm đúng thể trạng từng người</h2>
+          <h2 class="section-title" data-i18n="home.secFamilyTitle">Bữa cơm chung, chăm đúng thể trạng từng người</h2>
           <p class="section-desc">
             Nhà có người lớn tuổi cần ăn nhạt, bố cần kiểm soát mỡ máu hay bé nhỏ bụng yếu?
             Chọn nhân vật để xem gợi ý thực đơn phù hợp ngay.
@@ -427,9 +429,9 @@
         <div class="section-head">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/icon-allergy.json" aria-hidden="true"></div>
-            <span>Lưu ý an toàn khi nấu cơm nhà</span>
+            <span data-i18n="home.secAllergyBadge">Lưu ý an toàn khi nấu cơm nhà</span>
           </div>
-          <h2 class="section-title">Cẩm nang 6 nhóm nguyên liệu dễ gây dị ứng &amp; nhạy cảm</h2>
+          <h2 class="section-title" data-i18n-html="home.secAllergyTitle">Cẩm nang 6 nhóm nguyên liệu dễ gây dị ứng &amp; nhạy cảm</h2>
           <p class="section-desc">
             Ghi nhớ nhanh các nhóm thực phẩm hay gặp cùng nguyên liệu thay thế lành tính
             để bữa cơm vừa ngon vừa an tâm.
@@ -448,8 +450,8 @@
             <div class="cta-lottie" data-lottie="assets/animations/cat-dance.json" aria-hidden="true"></div>
           </div>
           <div class="cta-content">
-            <span class="wood-chip">Cộng đồng yêu bếp &amp; sống khỏe</span>
-            <h2 class="cta-title">Cùng vào bếp mỗi ngày trên Fanpage Nấu Ăn Cùng Mèo!</h2>
+            <span class="wood-chip" data-i18n="home.ctaChip">Cộng đồng yêu bếp &amp; sống khỏe</span>
+            <h2 class="cta-title" data-i18n="home.ctaTitle">Cùng vào bếp mỗi ngày trên Fanpage Nấu Ăn Cùng Mèo!</h2>
             <p class="cta-desc">
               Cập nhật công thức món mới hàng tuần, hỏi đáp mẹo nấu ăn cho người có bệnh nền,
               và nhận thực đơn gợi ý theo thời tiết &amp; khẩu vị cùng app đồng hành <strong>Daily Mate</strong>.
@@ -474,7 +476,7 @@
                 class="btn btn-cloud btn-lg"
                 data-messenger-link
               >
-                <span>Nhắn tin góp ý món ăn 💬</span>
+                <span data-i18n="home.ctaMsgBtn">Nhắn tin góp ý món ăn 💬</span>
               </a>
             </div>
           </div>
@@ -490,8 +492,8 @@
         <div class="footer-brand-head">
           <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" width="44" height="44" class="brand-logo" />
           <div>
-            <strong class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</strong>
-            <p class="footer-tagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p>
+            <strong class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</strong>
+            <p class="footer-tagline" data-i18n="common.footerTagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p>
           </div>
         </div>
         <p class="disclaimer-box">
@@ -502,14 +504,14 @@
       </div>
 
       <div class="footer-links">
-        <h4>Khám phá nhanh</h4>
-        <a href="#chuyen-de">7 Chuyên đề bệnh lý</a>
-        <a href="da-day.html">Đau dạ dày &amp; GERD</a>
-        <a href="gan-nhiem-mo.html">Gan nhiễm mỡ &amp; Giảm cân</a>
-        <a href="bua-an.html">Thực đơn Các Bữa Ăn</a>
-        <a href="tinh-bmi-calo.html">Tính BMI &amp; Calo</a>
-        <a href="app.html">Tải App Daily Mate</a>
-        <a href="privacy.html">Chính sách bảo mật</a>
+        <h4 data-i18n="common.footerQuickTitle">Khám phá nhanh</h4>
+        <a href="#chuyen-de" data-i18n="common.footerAllGuides">7 Chuyên đề bệnh lý</a>
+        <a href="da-day.html" data-i18n="common.footerStomach">Đau dạ dày &amp; GERD</a>
+        <a href="gan-nhiem-mo.html" data-i18n="common.footerLiver">Gan nhiễm mỡ &amp; Giảm cân</a>
+        <a href="bua-an.html" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+        <a href="tinh-bmi-calo.html" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+        <a href="privacy.html" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
       </div>
 
       <div class="footer-mascot">
@@ -520,7 +522,7 @@
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
         <span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Đồng hành cùng Daily Mate</span>
-        <a href="#top" class="back-to-top">Lên đầu trang ↑</a>
+        <a href="#top" class="back-to-top" data-i18n="common.backToTop">Lên đầu trang ↑</a>
       </div>
     </div>
   </footer>
@@ -535,6 +537,7 @@
 
   <!-- Lottie-web player -->
   <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
   <script src="js/lottie-manager.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>

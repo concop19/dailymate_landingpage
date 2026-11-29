@@ -42,28 +42,29 @@
 
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body data-page-key="kidney">
   <!-- Sticky Storybook Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="index.html" class="brand" aria-label="Quay về trang chủ Nấu Ăn Cùng Mèo">
         <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" class="brand-logo" width="42" height="42" />
         <div class="brand-text">
-          <span class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</span>
-          <span class="brand-sub">Chuyên đề Dinh dưỡng Bệnh Thận</span>
+          <span class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</span>
+          <span class="brand-sub" data-i18n="nav.brandSubKidney">Chuyên đề Dinh dưỡng Bệnh Thận</span>
         </div>
       </a>
 
       <nav class="main-nav" aria-label="Điều hướng chính">
-        <a href="index.html" class="nav-link">Trang chủ</a>
-        <a href="index.html#chuyen-de" class="nav-link nav-link-accent">Chuyên đề bệnh lý</a>
-        <a href="bua-an.html" class="nav-link">Các bữa ăn</a>
-        <a href="tinh-bmi-calo.html" class="nav-link">Tính BMI &amp; Calo</a>
-        <a href="app.html" class="nav-link">App Daily Mate</a>
-        <a href="privacy.html" class="nav-link">Bảo mật</a>
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Trang chủ</a>
+        <a href="index.html#chuyen-de" class="nav-link nav-link-accent" data-i18n="nav.guides">Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" class="nav-link" data-i18n="nav.meals">Các bữa ăn</a>
+        <a href="tinh-bmi-calo.html" class="nav-link" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" class="nav-link" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Bảo mật</a>
       </nav>
 
       <div class="header-actions">
+        <button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button>
         <a
           href="https://www.facebook.com/manhletapcode/dailymate"
           target="_blank"
@@ -74,7 +75,7 @@
           <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="currentColor" d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.55c0-.93.26-1.56 1.59-1.56h1.7V3.13c-.29-.04-1.3-.13-2.47-.13-2.45 0-4.12 1.49-4.12 4.24v2.36H7.44v3.2h2.76V21h3.3z"/>
           </svg>
-          <span>Ghé Fanpage</span>
+          <span data-i18n="nav.visitFb">Ghé Fanpage</span>
         </a>
         <button
           type="button"
@@ -90,13 +91,14 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="index.html" class="drawer-link">Trang chủ</a>
-      <a href="index.html#chuyen-de" class="drawer-link">Thư viện 7 Chuyên đề bệnh lý</a>
-      <a href="bua-an.html" class="drawer-link">Thực đơn Các Bữa Ăn</a>
-      <a href="tinh-bmi-calo.html" class="drawer-link">Tính BMI &amp; Calo cùng Mèo</a>
-      <a href="app.html" class="drawer-link">Tải App Daily Mate</a>
-      <a href="privacy.html" class="drawer-link">Chính sách bảo mật</a>
-      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link>Theo dõi Fanpage Facebook</a>
+      <div class="drawer-lang-row"><span data-i18n="nav.language">Ngôn ngữ</span><button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button></div>
+      <a href="index.html" class="drawer-link" data-i18n="nav.home">Trang chủ</a>
+      <a href="index.html#chuyen-de" class="drawer-link" data-i18n="nav.drawerGuides">Thư viện 7 Chuyên đề bệnh lý</a>
+      <a href="bua-an.html" class="drawer-link" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+      <a href="tinh-bmi-calo.html" class="drawer-link" data-i18n="nav.drawerBmi">Tính BMI &amp; Calo cùng Mèo</a>
+      <a href="app.html" class="drawer-link" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+      <a href="privacy.html" class="drawer-link" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
+      <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood drawer-cta" data-fb-link data-i18n="nav.followFb">Theo dõi Fanpage Facebook</a>
     </div>
   </header>
 
@@ -108,14 +110,14 @@
         <div class="hero-copy">
           <div class="eyebrow-pill">
             <span class="dot-warm" aria-hidden="true"></span>
-            <span>Tài liệu chuyên đề · Tham khảo chuẩn Dinh dưỡng Lâm sàng</span>
+            <span><span data-i18n="kidney.eyebrow">Tài liệu chuyên đề · Tham khảo chuẩn Dinh dưỡng Lâm sàng</span></span>
           </div>
 
-          <h1 class="hero-title">
+          <h1 class="hero-title" data-i18n-html="kidney.heroTitleHtml">
             Chế độ dinh dưỡng cho người <span class="title-accent">Bệnh Thận</span>
           </h1>
 
-          <p class="hero-lead">
+          <p class="hero-lead" data-i18n-html="kidney.heroLeadHtml">
             Ăn nhạt đúng cách, cân chỉnh đạm hợp giai đoạn và kiểm soát tốt
             <strong>Natri – Kali – Phốt-pho</strong> giúp giảm tải cho thận, giữ sức khỏe ổn định
             mà bữa cơm nhà vẫn ấm áp, ngon miệng mỗi ngày.
@@ -132,9 +134,9 @@
           </div>
 
           <div class="kidney-quick-pills">
-            <span class="wood-chip">🧂 Muối &lt; 2g–4g/ngày</span>
-            <span class="wood-chip">🥗 Giảm Kali bằng luộc 2 nước</span>
-            <span class="wood-chip">🍜 Ưu tiên miến dong, bí đao</span>
+            <span class="wood-chip" data-i18n="kidney.pill1">🧂 Muối &lt; 2g–4g/ngày</span>
+            <span class="wood-chip" data-i18n="kidney.pill2">🥗 Giảm Kali bằng luộc 2 nước</span>
+            <span class="wood-chip" data-i18n="kidney.pill3">🍜 Ưu tiên miến dong, bí đao</span>
           </div>
         </div>
 
@@ -160,22 +162,22 @@
               />
               <div class="floating-tag tag-top-left">
                 <img src="assets/images/icon-metrics.webp" alt="" width="24" height="24" />
-                <span>Thực đơn 1600 kcal</span>
+                <span><span data-i18n="kidney.tagLeft">Thực đơn 1600 kcal</span></span>
               </div>
               <div class="floating-tag tag-top-right">
                 <img src="assets/images/icon-diet.webp" alt="" width="24" height="24" />
-                <span>Nhạt muối · Nhẹ thận</span>
+                <span><span data-i18n="kidney.tagRight">Nhạt muối · Nhẹ thận</span></span>
               </div>
             </div>
 
             <div class="mascot-row" id="kidneyMascotBox" role="button" tabindex="0" aria-label="Nhấn để nghe Mèo Cam mách nhỏ mẹo bảo vệ thận">
               <div class="mascot-lottie" data-lottie="assets/animations/cat-orange.json" aria-hidden="true"></div>
               <div class="mascot-bubble">
-                <span class="mascot-speaker">Mèo Cam nhắc nhỏ:</span>
+                <span class="mascot-speaker" data-i18n="common.mascotSpeaker">Mèo Cam nhắc nhỏ:</span>
                 <p class="mascot-quote" id="kidneyMascotQuote">
                   Ăn nhạt hơn một chút, thận nhẹ gánh đi rất nhiều đó sen ơi~ 🐾
                 </p>
-                <span class="mascot-hint">Chạm vào Mèo để xem thêm mẹo 🐾</span>
+                <span class="mascot-hint" data-i18n="common.mascotHint">Chạm vào Mèo để xem thêm mẹo 🐾</span>
               </div>
             </div>
           </div>
@@ -195,12 +197,12 @@
         <div class="section-head">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/icon-diet.json" aria-hidden="true"></div>
-            <span>Kiến thức nền tảng dễ hiểu</span>
+            <span><span data-i18n="cond.secQaBadge">Kiến thức nền tảng dễ hiểu</span></span>
           </div>
-          <h2 class="section-title">4 điều cần hiểu rõ trước khi lên thực đơn cho người bệnh thận</h2>
-          <p class="section-desc">
+          <h2 class="section-title"><span data-i18n-html="kidney.qaTitle">4 điều cần hiểu rõ trước khi lên thực đơn cho người bệnh thận</span></h2>
+          <p class="section-desc"><span data-i18n="kidney.qaDesc">
             Tóm lược ngắn gọn, dễ đọc cho cả người bệnh và người thân trực tiếp đi chợ, nấu cơm mỗi ngày.
-          </p>
+          </span></p>
         </div>
 
         <div class="qa-grid" id="kidneyQaGrid"></div>
@@ -213,12 +215,12 @@
         <div class="section-head">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/cat-works.json" aria-hidden="true"></div>
-            <span>Áp dụng ngay trong gian bếp</span>
+            <span><span data-i18n="cond.secActBadge">Áp dụng ngay trong gian bếp</span></span>
           </div>
-          <h2 class="section-title">Bạn cần làm gì mỗi ngày để giảm gánh nặng cho thận?</h2>
-          <p class="section-desc">
+          <h2 class="section-title"><span data-i18n-html="kidney.actTitle">Bạn cần làm gì mỗi ngày để giảm gánh nặng cho thận?</span></h2>
+          <p class="section-desc"><span data-i18n="kidney.actDesc">
             6 thói quen cốt lõi giúp bảo vệ chức năng lọc của thận và hạn chế biến chứng phù, tăng huyết áp, rối loạn điện giải.
-          </p>
+          </span></p>
         </div>
 
         <div class="habits-showcase parchment-card">
@@ -232,8 +234,8 @@
             />
           </div>
           <div class="habits-prep-col">
-            <span class="wood-chip">💧 Mẹo bếp đặc biệt cho người Kali máu cao</span>
-            <h3 class="habits-prep-title">Kỹ thuật 3 bước giảm 30–50% Kali trong rau củ</h3>
+            <span class="wood-chip" data-i18n="kidney.prepChip">💧 Mẹo bếp đặc biệt cho người Kali máu cao</span>
+            <h3 class="habits-prep-title" data-i18n="kidney.prepTitle">Kỹ thuật 3 bước giảm 30–50% Kali trong rau củ</h3>
             <div class="prep-steps-list" id="potassiumPrepList"></div>
           </div>
         </div>
@@ -248,19 +250,19 @@
         <div class="section-head">
           <div class="section-badge">
             <img src="assets/images/icon-allergy.webp" alt="" width="24" height="24" />
-            <span>Tra cứu nhanh khi đi chợ</span>
+            <span><span data-i18n="cond.secFoodBadge">Tra cứu nhanh khi đi chợ</span></span>
           </div>
-          <h2 class="section-title">Bảng thực phẩm cần lưu ý &amp; thực phẩm thân thiện cho thận</h2>
-          <p class="section-desc">
+          <h2 class="section-title"><span data-i18n-html="kidney.foodTitle">Bảng thực phẩm cần lưu ý &amp; thực phẩm thân thiện cho thận</span></h2>
+          <p class="section-desc"><span data-i18n="kidney.foodDesc">
             Chuyển đổi giữa 2 nhóm để nhận diện thực phẩm giàu Natri – Kali – Phốt-pho và chọn nguyên liệu thay thế an toàn.
-          </p>
+          </span></p>
         </div>
 
         <div class="food-tab-bar" role="tablist" aria-label="Chọn nhóm thực phẩm">
-          <button type="button" class="btn btn-sky btn-sm food-tab-btn active" role="tab" aria-selected="true" data-food-tab="limit">
+          <button type="button" class="btn btn-sky btn-sm food-tab-btn active" role="tab" aria-selected="true" data-food-tab="limit" data-i18n="kidney.tabLimit">
             ⚠️ Nhóm cần hạn chế (Natri · Kali · Phốt-pho cao)
           </button>
-          <button type="button" class="btn btn-cloud btn-sm food-tab-btn" role="tab" aria-selected="false" data-food-tab="prefer">
+          <button type="button" class="btn btn-cloud btn-sm food-tab-btn" role="tab" aria-selected="false" data-food-tab="prefer" data-i18n="kidney.tabPrefer">
             ✓ Nhóm thân thiện cho thận (Ít Kali · Dễ kiểm soát đạm)
           </button>
         </div>
@@ -276,7 +278,7 @@
         <div class="section-head">
           <div class="section-badge">
             <div class="mini-lottie" data-lottie="assets/animations/icon-suggest.json" aria-hidden="true"></div>
-            <span>Định lượng gram &amp; đơn vị thường dùng</span>
+            <span><span data-i18n="cond.secMenuBadge">Định lượng gram &amp; đơn vị thường dùng</span></span>
           </div>
           <h2 class="section-title" id="sampleMenuTitle">Thực đơn tham khảo 1 ngày (~1600 kcal)</h2>
           <p class="section-desc" id="sampleMenuMeta"></p>
@@ -287,8 +289,8 @@
             <table class="notebook-table" aria-label="Bảng thực đơn tham khảo 1600 kcal cho người bệnh thận">
               <thead>
                 <tr>
-                  <th>Các món ăn &amp; Định lượng (g)</th>
-                  <th>Đơn vị thường dùng</th>
+                  <th data-i18n="common.tableColFood">Các món ăn &amp; Định lượng (g)</th>
+                  <th data-i18n="common.tableColUnit">Đơn vị thường dùng</th>
                 </tr>
               </thead>
               <tbody id="sampleMenuBody"></tbody>
@@ -300,8 +302,8 @@
 
         <!-- 4 Công thức món nhạt mở Modal -->
         <div class="sub-section-head" id="mon-ngon-than">
-          <h3 class="sub-section-title">4 công thức cơm nhà thân thiện với thận (Bấm để xem chi tiết)</h3>
-          <p class="sub-section-desc">Đầy đủ nguyên liệu, bước làm và ghi chú giảm muối – giảm Kali từ Bếp Mèo.</p>
+          <h3 class="sub-section-title"><span data-i18n="kidney.dishesTitle">4 công thức cơm nhà thân thiện với thận (Bấm để xem chi tiết)</span></h3>
+          <p class="sub-section-desc"><span data-i18n="cond.secDishesSub">Đầy đủ nguyên liệu, bước làm và ghi chú giảm muối – giảm Kali từ Bếp Mèo.</span></p>
         </div>
 
         <div class="dishes-grid kidney-dishes-grid" id="kidneyDishesGrid"></div>
@@ -316,19 +318,19 @@
             <div class="cta-lottie" data-lottie="assets/animations/cat-dance.json" aria-hidden="true"></div>
           </div>
           <div class="cta-content">
-            <span class="wood-chip">Đồng hành cùng gia đình Việt</span>
-            <h2 class="cta-title">Xem trọn bộ cẩm nang dinh dưỡng &amp; mâm cơm cả ngày</h2>
+            <span class="wood-chip" data-i18n="common.relatedChip">Đồng hành cùng gia đình Việt</span>
+            <h2 class="cta-title" data-i18n="common.relatedTitle">Xem trọn bộ cẩm nang dinh dưỡng &amp; mâm cơm cả ngày</h2>
             <div class="related-guides-strip" style="justify-content:flex-start;margin-bottom:18px;">
-              <a href="benh-gout.html" class="related-pill">Bệnh Gout</a>
-              <a href="benh-than.html" class="related-pill current">Bệnh Thận</a>
-              <a href="duong-huyet.html" class="related-pill">Đường trong máu</a>
-              <a href="cao-huyet-ap.html" class="related-pill">Cao huyết áp</a>
-              <a href="tim-mach.html" class="related-pill">Tim mạch</a>
-              <a href="bua-an.html" class="related-pill">🍱 Các bữa ăn</a>
+              <a href="benh-gout.html" class="related-pill" data-i18n="common.pillGout">Bệnh Gout</a>
+              <a href="benh-than.html" class="related-pill current" data-i18n="common.pillKidney">Bệnh Thận</a>
+              <a href="duong-huyet.html" class="related-pill" data-i18n="common.pillDiabetes">Đường trong máu</a>
+              <a href="cao-huyet-ap.html" class="related-pill" data-i18n="common.pillHypertension">Cao huyết áp</a>
+              <a href="tim-mach.html" class="related-pill" data-i18n="common.pillHeart">Tim mạch</a>
+              <a href="bua-an.html" class="related-pill" data-i18n="common.pillMeals">🍱 Các bữa ăn</a>
             </div>
             <div class="cta-buttons">
               <a href="bua-an.html" class="btn btn-wood btn-lg">
-                <span>Xem Thực Đơn Các Bữa Ăn →</span>
+                <span data-i18n="common.ctaMealsBtn">Xem Thực Đơn Các Bữa Ăn →</span>
               </a>
               <a
                 href="https://www.facebook.com/manhletapcode/dailymate"
@@ -337,7 +339,7 @@
                 class="btn btn-cloud btn-lg"
                 data-fb-link
               >
-                <span>Ghé Fanpage Facebook ↗</span>
+                <span data-i18n="common.ctaFbBtn">Ghé Fanpage Facebook ↗</span>
               </a>
             </div>
           </div>
@@ -353,8 +355,8 @@
         <div class="footer-brand-head">
           <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" width="44" height="44" class="brand-logo" />
           <div>
-            <strong class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</strong>
-            <p class="footer-tagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p>
+            <strong class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</strong>
+            <p class="footer-tagline" data-i18n="common.footerTagline">Cơm nhà ấm bụng · Dinh dưỡng lành mạnh</p>
           </div>
         </div>
         <p class="disclaimer-box">
@@ -366,14 +368,14 @@
       </div>
 
       <div class="footer-links">
-        <h4>Khám phá nhanh</h4>
-        <a href="index.html#chuyen-de">7 Chuyên đề bệnh lý</a>
-        <a href="da-day.html">Đau dạ dày &amp; GERD</a>
-        <a href="gan-nhiem-mo.html">Gan nhiễm mỡ &amp; Giảm cân</a>
-        <a href="bua-an.html">Thực đơn Các Bữa Ăn</a>
-        <a href="tinh-bmi-calo.html">Tính BMI &amp; Calo</a>
-        <a href="app.html">App Daily Mate</a>
-        <a href="privacy.html">Chính sách bảo mật</a>
+        <h4 data-i18n="common.footerQuickTitle">Khám phá nhanh</h4>
+        <a href="index.html#chuyen-de" data-i18n="common.footerAllGuides">7 Chuyên đề bệnh lý</a>
+        <a href="da-day.html" data-i18n="common.footerStomach">Đau dạ dày &amp; GERD</a>
+        <a href="gan-nhiem-mo.html" data-i18n="common.footerLiver">Gan nhiễm mỡ &amp; Giảm cân</a>
+        <a href="bua-an.html" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+        <a href="tinh-bmi-calo.html" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
       </div>
 
       <div class="footer-mascot">
@@ -384,7 +386,7 @@
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
         <span>© <span id="currentYear">2026</span> Nấu Ăn Cùng Mèo · Đồng hành cùng Daily Mate</span>
-        <a href="#top" class="back-to-top">Lên đầu trang ↑</a>
+        <a href="#top" class="back-to-top" data-i18n="common.backToTop">Lên đầu trang ↑</a>
       </div>
     </div>
   </footer>
@@ -398,6 +400,7 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
   <script src="js/lottie-manager.js" defer></script>
   <script src="js/kidney-page.js" defer></script>
 </body>

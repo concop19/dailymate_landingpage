@@ -1,0 +1,64 @@
+{
+  "brandName": "Cooking With Cat",
+  "tagline": "Warm home meals · Mindful daily nutrition for every body",
+  "facebookPageUrl": "https://www.facebook.com/manhletapcode/dailymate",
+  "messengerUrl": "https://m.me/manhletapcode",
+  "siteUrl": "https://dailymate-landingpage.vercel.app",
+  "companionAppName": "Daily Mate",
+  "mascotQuotes": [
+    "What cozy, gentle meal should we cook at home today? 🍲",
+    "Managing gout? Skip organ meats, load up on greens, and sip 8–10 glasses of water! 🐾",
+    "Diabetes doesn't mean boring food — just pair slow carbs with plenty of crunchy fiber!",
+    "Cut half a spoon of fish sauce and brighten dishes with ginger, garlic & fresh lime for calm blood pressure! 🍋",
+    "Sensitive stomach? Keep meals warm, soft, and chew slowly to soothe your tummy~",
+    "Tap any health card below so Cat can filter matching home recipes for your family! ✨"
+  ],
+  "stats": [
+    { "value": "12+", "label": "Curated home recipes" },
+    { "value": "7", "label": "In-depth health guides" },
+    { "value": "3 Regions", "label": "North · Central · South" },
+    { "value": "100%", "label": "Everyday market ingredients" }
+  ],
+  "familyPersonas": [
+    {
+      "id": "grandma",
+      "name": "Grandparents",
+      "role": "Soft · Low Salt · Heart-Friendly",
+      "animation": "assets/animations/family-grandma.json",
+      "tip": "Clear veggie soups, ginger-steamed fish, and minimal salt or frying keep blood pressure steady and digestion gentle.",
+      "recommendedFilter": "hypertension"
+    },
+    {
+      "id": "father",
+      "name": "Busy Dad",
+      "role": "Gout · Cholesterol · Steady Energy",
+      "animation": "assets/animations/family-father.json",
+      "tip": "Balance lean proteins (chicken breast, tofu, freshwater fish), boost soluble fiber, and cut red meat & beer.",
+      "recommendedFilter": "gout"
+    },
+    {
+      "id": "mother",
+      "name": "Home Chef Mom",
+      "role": "Steady Glucose · Glow · Balance",
+      "animation": "assets/animations/family-mother.json",
+      "tip": "Follow the 1/2 Veggies + 1/4 Lean Protein + 1/4 Whole Grain plate rule — ready in 20–30 minutes.",
+      "recommendedFilter": "diabetes"
+    },
+    {
+      "id": "kitten",
+      "name": "Kids & Sensitive Tummies",
+      "role": "Gentle Stomach · Allergy-Safe",
+      "animation": "assets/animations/family-kitten.json",
+      "tip": "Pumpkin porridge, steamed snakehead fish, and silky steamed eggs — always double-checking shellfish & nut allergens.",
+      "recommendedFilter": "stomach"
+    }
+  ],
+  "allergyGroups": [
+    { "key": "seafood", "emoji": "🦐", "name": "Shellfish", "examples": "Shrimp, crab, clams, oysters, squid", "note": "Swap with freshwater fish, chicken breast, or tofu if sensitive." },
+    { "key": "dairy", "emoji": "🥛", "name": "Dairy & Eggs", "examples": "Cow's milk, cheese, butter, eggs", "note": "Use unsweetened soy or oat milk in soups and warm porridges." },
+    { "key": "nut", "emoji": "🥜", "name": "Peanuts & Tree Nuts", "examples": "Peanuts, cashews, walnuts, sesame", "note": "Watch out for hidden peanuts in spring roll dipping sauces and satay." },
+    { "key": "gluten", "emoji": "🍞", "name": "Gluten (Wheat)", "examples": "Wheat bread, egg noodles, regular soy sauce", "note": "Choose rice, rice vermicelli, glass noodles, and gluten-free tamari." },
+    { "key": "soy", "emoji": "🫛", "name": "Soybeans", "examples": "Tofu, soy milk, fermented soy paste", "note": "Get plant protein from mung beans, lentils, and mushrooms instead." },
+    { "key": "spice", "emoji": "🌶️", "name": "Hot Spices", "examples": "Chili, heavy black pepper, satay, wasabi", "note": "Keep mild for gastritis, acid reflux, and young children." }
+  ]
+}

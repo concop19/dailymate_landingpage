@@ -20,39 +20,41 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body data-page-key="privacy">
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="index.html" class="brand" aria-label="Quay về trang chủ Nấu Ăn Cùng Mèo">
         <img src="assets/images/logo-cat.png" alt="Logo Nấu Ăn Cùng Mèo" class="brand-logo" width="42" height="42" />
         <div class="brand-text">
-          <span class="brand-name" data-brand-name>Nấu Ăn Cùng Mèo</span>
-          <span class="brand-sub">Bảo mật &amp; Miễn trừ y khoa</span>
+          <span class="brand-name" data-brand-name data-i18n="nav.brandName">Nấu Ăn Cùng Mèo</span>
+          <span class="brand-sub" data-i18n="nav.brandSubPrivacy">Bảo mật &amp; Miễn trừ y khoa</span>
         </div>
       </a>
 
       <nav class="main-nav" aria-label="Điều hướng chính">
-        <a href="index.html" class="nav-link">Trang chủ</a>
-        <a href="index.html#chuyen-de" class="nav-link">Chuyên đề bệnh lý</a>
-        <a href="bua-an.html" class="nav-link">Các bữa ăn</a>
-        <a href="tinh-bmi-calo.html" class="nav-link">Tính BMI &amp; Calo</a>
-        <a href="app.html" class="nav-link">App Daily Mate</a>
-        <a href="privacy.html" class="nav-link nav-link-accent">Bảo mật</a>
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Trang chủ</a>
+        <a href="index.html#chuyen-de" class="nav-link" data-i18n="nav.guides">Chuyên đề bệnh lý</a>
+        <a href="bua-an.html" class="nav-link" data-i18n="nav.meals">Các bữa ăn</a>
+        <a href="tinh-bmi-calo.html" class="nav-link" data-i18n="nav.bmi">Tính BMI &amp; Calo</a>
+        <a href="app.html" class="nav-link" data-i18n="nav.app">App Daily Mate</a>
+        <a href="privacy.html" class="nav-link nav-link-accent" data-i18n="nav.privacy">Bảo mật</a>
       </nav>
 
       <div class="header-actions">
-        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span>Ghé Fanpage</span></a>
+        <button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button>
+        <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link><span data-i18n="nav.visitFb">Ghé Fanpage</span></a>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
       </div>
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="index.html" class="drawer-link">Trang chủ</a>
-      <a href="index.html#chuyen-de" class="drawer-link">Thư viện 7 Chuyên đề bệnh lý</a>
-      <a href="bua-an.html" class="drawer-link">Thực đơn Các Bữa Ăn</a>
-      <a href="tinh-bmi-calo.html" class="drawer-link">Tính BMI &amp; Calo cùng Mèo</a>
-      <a href="app.html" class="drawer-link">Tải App Daily Mate</a>
-      <a href="privacy.html" class="drawer-link">Chính sách bảo mật</a>
+      <div class="drawer-lang-row"><span data-i18n="nav.language">Ngôn ngữ</span><button type="button" class="lang-switch" data-lang-toggle aria-label="Switch language"><span data-lang-opt="vi" class="is-active">VI</span><span data-lang-opt="en">EN</span></button></div>
+      <a href="index.html" class="drawer-link" data-i18n="nav.home">Trang chủ</a>
+      <a href="index.html#chuyen-de" class="drawer-link" data-i18n="nav.drawerGuides">Thư viện 7 Chuyên đề bệnh lý</a>
+      <a href="bua-an.html" class="drawer-link" data-i18n="nav.drawerMeals">Thực đơn Các Bữa Ăn</a>
+      <a href="tinh-bmi-calo.html" class="drawer-link" data-i18n="nav.drawerBmi">Tính BMI &amp; Calo cùng Mèo</a>
+      <a href="app.html" class="drawer-link" data-i18n="nav.drawerApp">Tải App Daily Mate</a>
+      <a href="privacy.html" class="drawer-link" data-i18n="nav.drawerPrivacy">Chính sách bảo mật</a>
     </div>
   </header>
 
@@ -60,8 +62,8 @@
     <section class="section">
       <div class="container">
         <article class="legal-sheet parchment-card notebook-bg">
-          <span class="wood-chip">Cập nhật lần cuối: 30/11/2026</span>
-          <h1 class="hero-title" style="font-size:clamp(1.7rem,3vw,2.35rem);margin-top:12px;">
+          <span class="wood-chip" data-i18n="privacy.updated">Cập nhật lần cuối: 30/11/2026</span>
+          <h1 class="hero-title" style="font-size:clamp(1.7rem,3vw,2.35rem);margin-top:12px;" data-i18n="privacy.title">
             Chính Sách Bảo Mật &amp; Tuyên Bố Miễn Trừ Y Khoa
           </h1>
           <p>
@@ -69,7 +71,7 @@
             <strong>Daily Mate</strong> (Android package: <code>com.vietmanh.dailymate</code>).
           </p>
 
-          <h2>1. Tuyên bố miễn trừ trách nhiệm y khoa (Medical Disclaimer)</h2>
+          <h2 data-i18n="privacy.h1">1. Tuyên bố miễn trừ trách nhiệm y khoa (Medical Disclaimer)</h2>
           <p>
             Toàn bộ bài viết, bảng thành phần thực phẩm, thực đơn mẫu (1500–1600 kcal), công cụ tính BMI/Calo và gợi ý món ăn
             trên website <strong>Nấu Ăn Cùng Mèo</strong> cũng như trong ứng dụng <strong>Daily Mate</strong> chỉ mang mục đích
@@ -80,13 +82,13 @@
             <li>Người mắc bệnh lý mạn tính (đặc biệt là suy thận mạn có/chưa lọc máu, đái tháo đường đang dùng Insulin, tăng huyết áp, bệnh tim mạch hoặc tiền sử sốc phản vệ thực phẩm) cần luôn tuân thủ chỉ định riêng từ bác sĩ điều trị.</li>
           </ul>
 
-          <h2>2. Dữ liệu chúng tôi thu thập (Information We Collect)</h2>
+          <h2 data-i18n="privacy.h2">2. Dữ liệu chúng tôi thu thập (Information We Collect)</h2>
           <ul>
             <li><strong>Trên Website Nấu Ăn Cùng Mèo:</strong> Website là trang tĩnh; các công cụ như Tính BMI/Calo và Checklist đi chợ chạy hoàn toàn trên trình duyệt của bạn và <strong>không gửi hay lưu dữ liệu cá nhân lên máy chủ</strong>.</li>
             <li><strong>Trên Ứng dụng Daily Mate:</strong> Khi bạn tạo tài khoản và sử dụng app, chúng tôi chỉ lưu những thông tin bạn chủ động nhập để cá nhân hóa gợi ý món ăn: email đăng nhập, tên hiển thị thành viên gia đình, khẩu vị vùng miền, danh sách dị ứng/chế độ ăn, chỉ số cơ thể (chiều cao, cân nặng), vị trí tương đối (nếu bạn cấp quyền để đọc thời tiết địa phương) và lịch sử món đã ăn/yêu thích.</li>
           </ul>
 
-          <h2>3. Mục đích sử dụng &amp; Bảo vệ dữ liệu</h2>
+          <h2 data-i18n="privacy.h3">3. Mục đích sử dụng &amp; Bảo vệ dữ liệu</h2>
           <ul>
             <li>Dữ liệu chỉ được dùng để vận hành tính năng gợi ý bữa ăn, lọc dị ứng và đồng bộ hồ sơ cá nhân của bạn qua hạ tầng bảo mật (Supabase Auth &amp; mã hóa HTTPS/TLS).</li>
             <li>Chúng tôi <strong>không bán, không cho thuê và không chia sẻ</strong> dữ liệu cá nhân hay thông tin sức khỏe của bạn cho bên thứ ba vì mục đích quảng cáo.</li>
@@ -102,15 +104,15 @@
             any time by contacting us via our official Facebook page below.
           </p>
 
-          <h2>5. Liên hệ &amp; Yêu cầu xóa dữ liệu (Contact &amp; Data Deletion)</h2>
+          <h2 data-i18n="privacy.h5">5. Liên hệ &amp; Yêu cầu xóa dữ liệu (Contact &amp; Data Deletion)</h2>
           <p>
             Mọi câu hỏi về quyền riêng tư, góp ý nội dung dinh dưỡng hoặc yêu cầu xóa dữ liệu tài khoản Daily Mate, vui lòng liên hệ trực tiếp qua Fanpage chính thức:
           </p>
           <div class="modal-actions" style="margin-top:14px;">
             <a href="https://www.facebook.com/manhletapcode/dailymate" target="_blank" rel="noopener noreferrer" class="btn btn-wood btn-sm" data-fb-link>
-              Liên hệ Fanpage Nấu Ăn Cùng Mèo ↗
+              <span data-i18n="privacy.contactBtn">Liên hệ Fanpage Nấu Ăn Cùng Mèo ↗</span>
             </a>
-            <a href="index.html" class="btn btn-cloud btn-sm">← Quay về Trang chủ</a>
+            <a href="index.html" class="btn btn-cloud btn-sm" data-i18n="privacy.homeBtn">← Quay về Trang chủ</a>
           </div>
         </article>
       </div>
@@ -141,5 +143,6 @@
       if (yr) yr.textContent = String(new Date().getFullYear());
     });
   </script>
+  <script src="js/i18n.js" defer></script>
 </body>
 </html>

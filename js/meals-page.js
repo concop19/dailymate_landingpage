@@ -1,6 +1,5 @@
 /**
- * meals-page.js — Trang Thực Đơn Các Bữa Ăn Trong Ngày (bua-an.html)
- * Lọc mâm cơm hoàn chỉnh theo Bữa (Sáng/Trưa/Tối/Phụ) & Bệnh lý + Checklist đi chợ tương tác.
+ * meals-page.js — Thực Đơn Các Bữa Ăn Trong Ngày (Bilingual VI / EN)
  */
 (function () {
   const state = {
@@ -28,6 +27,9 @@
     currentYear: document.getElementById('currentYear'),
   };
 
+  const tr = (key, fallback) => (window.I18n ? window.I18n.t(key, fallback) : fallback);
+  const dUrl = (p) => (window.I18n ? window.I18n.dataUrl(p) : p);
+
   function escapeHtml(str) {
     return String(str ?? '')
       .replace(/&/g, '&amp;')
@@ -38,7 +40,7 @@
   }
 
   async function loadJson(path) {
-    const res = await fetch(path);
+    const res = await fetch(dUrl(path));
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
     return res.json();
   }
@@ -49,9 +51,7 @@
       el.textContent = config.brandName;
     });
     if (config.facebookPageUrl) {
-      document.querySelectorAll('[data-fb-link]').forEach((el) => {
-        el.setAttribute('href', config.facebookPageUrl);
-      });
+      document.querySelectorAll('[data-fb-link]').forEach((el) => el.setAttribute('href', config.facebookPageUrl));
     }
   }
 
@@ -69,8 +69,8 @@
     if (els.mealCountText) {
       els.mealCountText.textContent =
         filtered.length > 0
-          ? `Mèo gợi ý ${filtered.length} mâm cơm tròn vị cho bạn!`
-          : 'Chưa có mâm cơm khớp bộ lọc này';
+          ? tr('common.foundTrays', 'Mèo gợi ý {count} mâm cơm tròn vị cho bạn!').replace('{count}', String(filtered.length))
+          : tr('common.noTrays', 'Chưa có mâm cơm khớp bộ lọc này');
     }
 
     if (!filtered.length) {
@@ -78,6 +78,10 @@
       if (els.emptyState) els.emptyState.hidden = false;
       return;
     }
+
+    const whyPrefix = tr('common.whyGoodPrefix', '🐾 Điểm cộng dinh dưỡng:');
+    const chkBtn = tr('common.shoppingChecklist', '🛒 Checklist đi chợ');
+    const lblMin = tr('common.minutes', 'phút');
 
     if (els.emptyState) els.emptyState.hidden = true;
     els.traysGrid.innerHTML = filtered
@@ -88,41 +92,26 @@
             <span class="wood-chip">${escapeHtml(tray.mealTimeLabel)}</span>
             <span class="dish-type-pill">🔥 ~${escapeHtml(tray.totalKcal)} kcal</span>
           </div>
-
           <h3 class="dish-title">${escapeHtml(tray.title)}</h3>
-
           <div class="dish-health-badges">
             ${tray.healthLabels.map((lbl) => `<span class="health-pill">✦ ${escapeHtml(lbl)}</span>`).join('')}
           </div>
-
           <ul class="tray-courses">
             ${tray.courses
-              .map(
-                (c) => `
-                <li>
-                  <span class="course-role">${escapeHtml(c.role)}:</span>
-                  <span>${escapeHtml(c.name)}</span>
-                </li>`
-              )
+              .map((c) => `<li><span class="course-role">${escapeHtml(c.role)}:</span> <span>${escapeHtml(c.name)}</span></li>`)
               .join('')}
           </ul>
-
-          <p class="tray-why"><strong>🐾 Điểm cộng dinh dưỡng:</strong> ${escapeHtml(tray.whyGood)}</p>
-
+          <p class="tray-why"><strong>${escapeHtml(whyPrefix)}</strong> ${escapeHtml(tray.whyGood)}</p>
           <div class="dish-footer">
-            <span>⏱ ${escapeHtml(tray.prepTime)} phút · ${escapeHtml(tray.cost)}</span>
-            <button type="button" class="btn btn-sky btn-sm" data-open-shopping="${escapeHtml(tray.id)}">
-              🛒 Checklist đi chợ
-            </button>
+            <span>⏱ ${escapeHtml(tray.prepTime)} ${escapeHtml(lblMin)} · ${escapeHtml(tray.cost)}</span>
+            <button type="button" class="btn btn-sky btn-sm" data-open-shopping="${escapeHtml(tray.id)}">${escapeHtml(chkBtn)}</button>
           </div>
         </article>`
       )
       .join('');
 
     els.traysGrid.querySelectorAll('[data-open-shopping]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        openShoppingModal(btn.getAttribute('data-open-shopping'));
-      });
+      btn.addEventListener('click', () => openShoppingModal(btn.getAttribute('data-open-shopping')));
     });
   }
 
@@ -133,34 +122,18 @@
     els.modalBody.innerHTML = `
       <span class="wood-chip">${escapeHtml(tray.mealTimeLabel)} · 🔥 ~${escapeHtml(tray.totalKcal)} kcal</span>
       <h3 class="modal-title" id="shoppingModalTitle">${escapeHtml(tray.title)}</h3>
-      <p style="margin:0 0 14px;font-size:0.9rem;color:#5D4037;">
-        Chạm vào từng nguyên liệu để đánh dấu đã mua khi đi chợ nhé!
-      </p>
-
+      <p style="margin:0 0 14px;font-size:0.9rem;color:#5D4037;">${escapeHtml(tr('common.shoppingHint', 'Chạm vào từng nguyên liệu để đánh dấu đã mua khi đi chợ nhé!'))}</p>
       <div class="checklist-box">
         ${tray.shoppingList
-          .map(
-            (item, idx) => `
-            <label class="check-item">
-              <input type="checkbox" id="chk-${idx}" />
-              <span>${escapeHtml(item)}</span>
-            </label>`
-          )
+          .map((item, idx) => `<label class="check-item"><input type="checkbox" id="chk-${idx}" /><span>${escapeHtml(item)}</span></label>`)
           .join('')}
       </div>
-
-      <div class="modal-cat-note">
-        <strong>🐾 Bếp Mèo nhắn:</strong> ${escapeHtml(tray.whyGood)}
-      </div>
-
-      <div class="modal-actions">
-        <button type="button" class="btn btn-cloud btn-sm" id="closeShoppingBottom">Đóng danh sách</button>
-      </div>
+      <div class="modal-cat-note"><strong>${escapeHtml(tr('common.catSays', '🐾 Bếp Mèo nhắn:'))}</strong> ${escapeHtml(tray.whyGood)}</div>
+      <div class="modal-actions"><button type="button" class="btn btn-cloud btn-sm" id="closeShoppingBottom">${escapeHtml(tr('common.closeChecklist', 'Đóng danh sách'))}</button></div>
     `;
 
     els.modal.hidden = false;
     document.body.style.overflow = 'hidden';
-
     const closeBtn = document.getElementById('closeShoppingBottom');
     if (closeBtn) closeBtn.addEventListener('click', closeShoppingModal);
   }
@@ -231,14 +204,8 @@
     }
 
     if (els.closeModalBtn) els.closeModalBtn.addEventListener('click', closeShoppingModal);
-    if (els.modal) {
-      els.modal.addEventListener('click', (e) => {
-        if (e.target === els.modal) closeShoppingModal();
-      });
-    }
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && els.modal && !els.modal.hidden) closeShoppingModal();
-    });
+    if (els.modal) els.modal.addEventListener('click', (e) => { if (e.target === els.modal) closeShoppingModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && els.modal && !els.modal.hidden) closeShoppingModal(); });
 
     if (els.menuToggle && els.mobileDrawer) {
       els.menuToggle.addEventListener('click', () => {
@@ -253,14 +220,10 @@
         });
       });
     }
-
-    if (els.currentYear) {
-      els.currentYear.textContent = String(new Date().getFullYear());
-    }
+    if (els.currentYear) els.currentYear.textContent = String(new Date().getFullYear());
   }
 
-  async function init() {
-    bindEvents();
+  async function loadAndRender() {
     try {
       const [config, data] = await Promise.all([
         loadJson('data/site-config.json'),
@@ -268,19 +231,22 @@
       ]);
       state.config = config;
       state.data = data;
-
       applyConfig(config);
       if (data.mascotQuotes?.length && els.mascotQuote) {
-        els.mascotQuote.textContent = data.mascotQuotes[0];
+        els.mascotQuote.textContent = data.mascotQuotes[state.quoteIndex % data.mascotQuotes.length];
       }
       renderTrays();
-
-      if (window.LottieManager) {
-        window.LottieManager.initLottieElements(document);
-      }
+      if (window.LottieManager) window.LottieManager.initLottieElements(document);
     } catch (err) {
-      console.error('[MealsPage] Failed to initialize:', err);
+      console.error('[MealsPage] Failed to load:', err);
     }
+  }
+
+  async function init() {
+    bindEvents();
+    if (window.I18n) await window.I18n.ready();
+    await loadAndRender();
+    window.addEventListener('langchange', loadAndRender);
   }
 
   document.addEventListener('DOMContentLoaded', init);

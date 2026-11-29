@@ -1,0 +1,197 @@
+{
+  "slug": "gan-nhiem-mo",
+  "pageTitle": "Fatty Liver & Sustainable Weight Loss Guide",
+  "quickPills": [
+    "🚫 Cut sugary drinks & alcohol",
+    "🥦 Boost dark greens & plant protein",
+    "🏃 Steady loss ~0.5kg/week"
+  ],
+  "mascotQuotes": [
+    "Many think fatty liver only comes from oil — actually sugary milk tea, sodas, and alcohol are culprit #1! 🧋",
+    "Losing just 5–7% of body weight visibly melts fat stored inside your liver~ ✨",
+    "Lose weight steadily (~0.5kg/week) — crash starvation can actually stress your liver more!",
+    "Unsweetened green tea and Omega-3 fatty fish are wonderful everyday allies for a clean liver! 🍵",
+    "A 30-minute brisk walk + light dinner before 7:30 PM is the golden recipe for liver health! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "What is Fatty Liver and why is it so common among desk workers?",
+      "answer": "Fatty liver happens when fat exceeds 5% of liver weight. Beyond alcohol, the biggest modern driver is surplus calories from liquid sugars (milk tea, soda), refined starches, and long hours sitting."
+    },
+    {
+      "question": "Why does Fructose trigger fatty liver faster than cooking oil?",
+      "answer": "Unlike glucose, excess fructose (packed in sodas, milk tea, pastries, and syrups) is processed almost exclusively by the liver — which rapidly converts the overload into triglyceride fat droplets stored right inside liver cells."
+    },
+    {
+      "question": "How much weight loss actually improves fatty liver?",
+      "answer": "Clinical studies show losing 5% of body weight clearly reduces liver fat, while 7–10% weight loss can even calm liver inflammation. The key is steady, sustainable loss of 0.5–1kg/week."
+    },
+    {
+      "question": "Can lean people also develop fatty liver?",
+      "answer": "Yes! Around 10–20% of lean adults still develop 'lean fatty liver' due to visceral belly fat, frequent sweets/refined carbs, low physical activity, or metabolic genetics."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/liver-hero-meal.jpg",
+    "imageAlt": "Fresh Vietnamese liver-friendly meal with brown rice, tofu, okra, and green tea",
+    "chip": "🌿 The 3 Cut – 3 Boost Liver Formula",
+    "title": "3 Practical Steps to Turn Fatty Liver Around at Home",
+    "steps": [
+      { "step": "Step 1", "title": "Eliminate 'liquid calories' (soda, milk tea, alcohol)", "desc": "Simply swapping sugary drinks and beer for water and unsweetened green tea cuts 250–400 empty calories every day." },
+      { "step": "Step 2", "title": "Create a gentle 300–500 kcal daily deficit", "desc": "Swap half of white rice for brown rice, double boiled/steamed veggies, and choose lean protein (fish, chicken breast, tofu) to stay full." },
+      { "step": "Step 3", "title": "Move 150 minutes per week", "desc": "Brisk walking, cycling, swimming, or light strength training directly burns visceral liver fat even before the scale moves much." }
+    ]
+  },
+  "actionSteps": [
+    { "icon": "assets/images/icon-allergy.webp", "title": "Stop Alcohol & Sugary Drinks", "desc": "Cutting alcohol and high-fructose beverages is the single fastest step to halt new fat buildup in the liver." },
+    { "icon": "assets/images/icon-metrics.webp", "title": "Lose Weight Steadily (0.5–1kg/week)", "desc": "Check your TDEE with our BMI calculator and aim for a gentle 300–500 kcal deficit — never crash starve." },
+    { "icon": "assets/images/icon-diet.webp", "title": "Load Up on Cruciferous & Leafy Greens", "desc": "Broccoli, spinach, okra, bitter melon, and oats slow fat absorption and nourish liver detox pathways." },
+    { "icon": "assets/images/icon-taste.webp", "title": "Favor Fatty Fish, Tofu & Chicken Breast", "desc": "Omega-3s from salmon/mackerel and zero-cholesterol tofu calm liver inflammation and lower triglycerides." },
+    { "icon": "assets/images/icon-budget.webp", "title": "Skip Late-Night Snacking After 8 PM", "desc": "A light dinner before 7:30 PM gives your liver restful overnight recovery." },
+    { "icon": "assets/images/icon-timer.webp", "title": "Track Liver Enzymes & Ultrasound", "desc": "Recheck AST, ALT, GGT, and lipids every 3–6 months to celebrate your progress." }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Top Fatty Liver Triggers (Avoid)",
+      "note": "Removing these items gives liver cells immediate breathing room and trims waistlines.",
+      "items": [
+        { "name": "All Alcoholic Drinks", "metric": "Direct Liver Toxin", "tag": "#1 Trigger", "tip": "Alcohol halts liver fat-burning and accelerates inflammation." },
+        { "name": "Milk Tea, Sodas & Energy Drinks", "metric": "High Fructose Syrup", "tag": "Fast Liver Fat", "tip": "One full-topping milk tea easily packs 450–550 kcal." },
+        { "name": "Deep-Fried Chicken / Fries / Street Fries", "metric": "Trans Fat + High Cal", "tag": "Visceral Fat", "tip": "Switch to nonstick pan-searing or air-frying." },
+        { "name": "Pastries, White Bread & Heavy Noodles", "metric": "High-GI Refined Carbs", "tag": "Insulin Surge", "tip": "High insulin signals the liver to synthesize extra fat." },
+        { "name": "Organ Meats, Fatty Belly & Poultry Skin", "metric": "Saturated Fat", "tag": "Raises LDL & Liver Fat", "tip": "Choose lean cuts, fish, and tofu instead." },
+        { "name": "Candied Dried Fruit & Bottled Juices", "metric": "Concentrated Sugar", "tag": "Hidden Fructose", "tip": "Eat fresh whole low-sugar fruits (pomelo, guava, green apple)." },
+        { "name": "Late-Night Fast Food", "metric": "Overnight Fat Storage", "tag": "Disrupts Liver Clock", "tip": "If hungry late, sip warm water or 1/2 cup plain yogurt." },
+        { "name": "Unregulated Weight-Loss Pills", "metric": "Drug-Induced Liver Injury", "tag": "Dangerous", "tip": "Rely only on clean nutrition and steady exercise." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Liver-Cleansing & Slimming Picks (Prioritize)",
+      "note": "High in antioxidants, Omega-3s, soluble fiber, and lean protein for high fullness at lower calories.",
+      "items": [
+        { "name": "Broccoli & Dark Leafy Greens", "metric": "Rich in Sulforaphane", "tag": "Liver Ally", "tip": "Steam or boil first in the meal to naturally trim calories." },
+        { "name": "Okra & Fresh Shiitake Mushrooms", "metric": "High Soluble Fiber", "tag": "Low Calorie", "tip": "Savory and filling while binding excess dietary fats." },
+        { "name": "Salmon, Mackerel & Steamed Basa", "metric": "Rich Omega-3", "tag": "Reduces Liver Fat", "tip": "Enjoy 2–3 fish meals weekly instead of fatty red meat." },
+        { "name": "Tofu & Plant Proteins", "metric": "Low Cal · 0 Cholesterol", "tag": "Gentle on Liver", "tip": "Helps preserve lean muscle during steady weight loss." },
+        { "name": "Brown Rice & Whole Rolled Oats", "metric": "Slow Carbs · Satiety", "tag": "Steady Insulin", "tip": "Curbs afternoon snack cravings effortlessly." },
+        { "name": "Fresh Pomelo & Green Apple", "metric": "Naringenin + Pectin", "tag": "Liver Antioxidants", "tip": "Crisp, low-sugar desserts packed with fiber." },
+        { "name": "Warm Unsweetened Green Tea", "metric": "Rich Catechins (EGCG)", "tag": "Supports Fat Burn", "tip": "1–2 warm cups morning/afternoon (not on empty stomach)." },
+        { "name": "Raw Unsalted Walnuts / Almonds", "metric": "Vitamin E + Omega-3", "tag": "Calms Liver", "tip": "Keep neat portions of 10–15g/day." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "1-Day Fatty Liver & Gentle Weight Loss Menu (~1500 kcal)",
+    "meta": "Sustainable mild calorie deficit · Zero refined sugar · Rich in dark greens, lean protein & Omega-3s",
+    "rows": [
+      { "meal": "Breakfast: Savory Oat, Egg & Greens Bowl + Green Tea", "items": [{ "food": "Rolled oats: 40g · 1 Egg · Leafy greens: 100g", "unit": "1 warm bowl (~280 kcal)" }, { "food": "Unsweetened green tea", "unit": "1 cup" }] },
+      { "meal": "Mid-Morning Snack: Fresh Pomelo", "items": [{ "food": "Fresh pomelo: 150g", "unit": "2–3 segments" }] },
+      {
+        "meal": "Lunch: Brown Rice, Seared Chicken Breast, Boiled Okra & Winter Melon Soup",
+        "items": [
+          { "food": "Boiled okra & broccoli (eat first): 200g", "unit": "1 full plate" },
+          { "food": "Lemon-pepper seared chicken breast: 120g", "unit": "1 medium fillet" },
+          { "food": "Cooling winter melon & straw mushroom soup", "unit": "1 small bowl" },
+          { "food": "Brown rice: 55g dry", "unit": "1/2–2/3 rice bowl" }
+        ]
+      },
+      { "meal": "Afternoon Snack: Plain Unsweetened Yogurt & Walnuts", "items": [{ "food": "Plain yogurt: 100g · Raw walnuts: 10g", "unit": "1 small cup + 3–4 halves" }] },
+      {
+        "meal": "Dinner (before 7:30 PM): Shiitake Steamed Tofu, Bok Choy & 1/2 Bowl Brown Rice",
+        "items": [
+          { "food": "Steamed tofu with shiitake & wood-ear: 150g tofu + 60g mushrooms", "unit": "1 medium plate" },
+          { "food": "Blanched bok choy with light garlic soy: 200g", "unit": "1 full plate" },
+          { "food": "Brown rice: 45g dry", "unit": "1/2 neat bowl" }
+        ]
+      }
+    ],
+    "stageNote": "Orange Cat's tip: Try our BMI & Calorie Calculator (/tinh-bmi-calo) to find your exact safe weight-loss calorie target based on your height, weight, and activity level!"
+  },
+  "dishes": [
+    {
+      "id": "gan-uc-ga-sot-chanh-bong-cai",
+      "title": "Lemon-Pepper Seared Chicken Breast & Steamed Broccoli",
+      "regionLabel": "All Regions",
+      "typeLabel": "Main Dish",
+      "cookTime": 20,
+      "costLabel": "~$1.9",
+      "calories": 295,
+      "protein": "36g",
+      "thirdVal": "Low Fat",
+      "thirdLabel": "Fat Level",
+      "badges": ["Lean Muscle", "Zero Sugar", "High Satiety"],
+      "summary": "Classic high-protein, low-calorie pairing that keeps you satisfied while trimming visceral fat.",
+      "ingredientsMain": ["180g skinless chicken breast sliced", "200g broccoli florets, 100g okra"],
+      "ingredientsSide": ["1 tsp olive oil, minced garlic, black pepper, 1/2 lemon"],
+      "steps": [
+        "Marinate chicken with garlic, pepper, and light soy 10 minutes.",
+        "Steam broccoli and okra 4 minutes until crisp-tender.",
+        "Sear chicken 3 minutes per side over medium heat; brighten with fresh lemon."
+      ],
+      "catNote": "Broccoli's natural Sulforaphane is a superstar compound for supporting a cleaner liver!"
+    },
+    {
+      "id": "gan-canh-bi-dao-nam-rom",
+      "title": "Ultra-Light Winter Melon & Straw Mushroom Soup",
+      "regionLabel": "Southern",
+      "typeLabel": "Soup",
+      "cookTime": 15,
+      "costLabel": "~$1.1",
+      "calories": 110,
+      "protein": "7g",
+      "thirdVal": "95% Water",
+      "thirdLabel": "Hydration",
+      "badges": ["Very Low Cal", "Oil-Free", "Cooling"],
+      "summary": "Refreshing low-calorie soup that fills you up gently before rice so calorie deficits feel effortless.",
+      "ingredientsMain": ["350g peeled sliced winter melon", "120g halved fresh straw mushrooms", "1 ginger slice, herbs"],
+      "ingredientsSide": ["750ml water, 1/2 tsp low-sodium salt"],
+      "steps": [
+        "Boil water with ginger, simmer mushrooms 4 minutes, then add winter melon 5 minutes until translucent.",
+        "Season lightly and garnish with fresh herbs."
+      ],
+      "catNote": "Starting lunch with a bowl of winter melon soup naturally helps you feel full with fewer calories!"
+    },
+    {
+      "id": "gan-dau-phu-nam-dong-co",
+      "title": "Steamed Tofu with Shiitake & Wood-Ear Mushrooms",
+      "regionLabel": "Central",
+      "typeLabel": "Light / Veg",
+      "cookTime": 20,
+      "costLabel": "~$1.2",
+      "calories": 185,
+      "protein": "15g",
+      "thirdVal": "0 Cholesterol",
+      "thirdLabel": "Cholesterol",
+      "badges": ["Plant Protein", "Beta-Glucan", "Light Dinner"],
+      "summary": "Zero-cholesterol evening dish that lets your liver rest comfortably overnight.",
+      "ingredientsMain": ["2 blocks soft tofu", "80g fresh shiitake, 15g sliced wood-ear mushrooms"],
+      "ingredientsSide": ["1 tbsp light soy sauce, minced ginger, 1/2 tsp sesame oil"],
+      "steps": [
+        "Steam tofu 8 minutes; quickly sauté shiitake & wood-ear with ginger and light soy.",
+        "Spoon warm mushrooms over tofu and top with scallions."
+      ],
+      "catNote": "Wood-ear and shiitake mushrooms both supply soluble fiber that helps lower both blood and liver fat!"
+    },
+    {
+      "id": "gan-goi-cuon-uc-ga-rau",
+      "title": "Brown-Rice Chicken & Fresh Greens Summer Rolls",
+      "regionLabel": "Southern",
+      "typeLabel": "Light Meal",
+      "cookTime": 15,
+      "costLabel": "~$1.5",
+      "calories": 220,
+      "protein": "21g",
+      "thirdVal": "High Fiber",
+      "thirdLabel": "Fullness",
+      "badges": ["Zero Frying", "Low Calorie", "Fresh & Crisp"],
+      "summary": "Crisp brown-rice rolls stuffed with greens and poached chicken, paired with light yogurt-sesame dip.",
+      "ingredientsMain": ["Brown rice paper, 150g shredded poached chicken breast", "Abundant lettuce, cucumber, carrot, herbs"],
+      "ingredientsSide": ["Dip: 2 tbsp unsweetened yogurt + toasted sesame + lime + light soy"],
+      "steps": [
+        "Roll generous fresh greens and chicken tightly inside moistened brown rice paper.",
+        "Dip in tangy low-fat yogurt-sesame sauce instead of sugary bottled dips."
+      ],
+      "catNote": "Light, crunchy, low-calorie, and packed with fiber — an unbeatable dinner swap!"
+    }
+  ]
+}

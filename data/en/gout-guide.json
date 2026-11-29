@@ -1,0 +1,239 @@
+{
+  "slug": "benh-gout",
+  "pageTitle": "Gout Nutrition Guide",
+  "quickPills": [
+    "💧 Drink 8–10 glasses of water/day",
+    "🍊 Boost sweet leaf, pomelo & citrus",
+    "🚫 Avoid organ meats & alcohol"
+  ],
+  "mascotQuotes": [
+    "Managing gout? Sip 8–10 glasses of water daily so your kidneys flush Uric Acid smoothly~ 💧",
+    "Pork liver packs 515mg purines and sardines 345mg — definitely skip those during gout care!",
+    "Sweet leaf (185mg) and pomelo (95mg) are loaded with Vitamin C to naturally lower Uric Acid! 🍊",
+    "Blanch meat briefly and discard the first boiling water to wash out soluble purines!",
+    "Walk 30 minutes daily and keep a steady healthy weight to keep big-toe flares away! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "What is Gout?",
+      "answer": "Gout is a metabolic disorder that causes painful joint inflammation — most commonly in smaller joints like the knees, ankles, feet, wrists, and especially the base of the big toe."
+    },
+    {
+      "question": "What are the most common causes of Gout?",
+      "answer": "Three main factors: increased uric acid production, reduced uric acid excretion by the kidneys, and consuming too many purine-rich foods like red meat, organ meats, and certain seafood."
+    },
+    {
+      "question": "What is Uric Acid?",
+      "answer": "Uric acid is a natural byproduct created when old body cells break down or when we digest purine-containing foods. When blood levels climb too high, urate crystals form inside joints and trigger sharp pain."
+    },
+    {
+      "question": "Who is at higher risk of developing Gout?",
+      "answer": "People with a family history of gout, men, individuals who are overweight or drink alcohol/beer frequently, those eating high-purine diets, or people with diabetes, kidney disease, or metabolic disorders."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/kidney-habits-guide.jpg",
+    "imageAlt": "Kitchen Cat preparing low-purine ingredients",
+    "chip": "🔥 Purine-Lowering Kitchen Tips",
+    "title": "3 Cooking Steps to Reduce Purines & Protect Your Joints",
+    "steps": [
+      {
+        "step": "Step 1",
+        "title": "Blanch & discard the first boiling water",
+        "desc": "Purines dissolve readily in water. Blanch meat or fish for 2–3 minutes and discard the first broth — never drink concentrated bone broths."
+      },
+      {
+        "step": "Step 2",
+        "title": "Steam, boil, or lightly sauté lean portions",
+        "desc": "Favor skinless poultry, lean pork, eggs, and moderate tofu in neat 50g portions per meal per NIN guidelines."
+      },
+      {
+        "step": "Step 3",
+        "title": "Pair every meal with Vitamin C produce",
+        "desc": "Sweet leaf, cabbage, Malabar spinach, pomelo, oranges, and papaya provide Vitamin C that helps kidneys excrete uric acid."
+      }
+    ]
+  },
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Drink 8–10 glasses of water daily",
+      "desc": "Steady hydration (2–2.5L/day) dilutes uric acid, boosts kidney clearance, and helps prevent kidney stones."
+    },
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Eat Vitamin C fruits & leafy greens",
+      "desc": "Enjoy oranges, tangerines, pomelo, papaya, sweet leaf, Malabar spinach, and cabbage daily."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Cut alcohol, beer & sugary sodas",
+      "desc": "Alcohol (especially beer) and high-fructose sodas block uric acid excretion and trigger acute flares."
+    },
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Limit high-purine meats & seafood",
+      "desc": "Avoid organ meats (liver, kidney), heavy red meat, and high-purine fish like sardines, anchovies, herring, and tuna."
+    },
+    {
+      "icon": "assets/images/icon-personal.webp",
+      "title": "Maintain a healthy weight gradually",
+      "desc": "Excess weight increases uric acid production. Lose weight steadily — crash fasting can spike uric acid."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Exercise at least 30 minutes daily",
+      "desc": "Walking, cycling, or gentle swimming supports metabolism, joint mobility, and cardiovascular health."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ High-Purine Foods per 100g (Limit / Avoid)",
+      "note": "Official figures from Vietnam National Institute of Nutrition (TR-VDD-0013 — Vietnamese Food Composition Table 2007), per 100g edible portion.",
+      "items": [
+        { "name": "Pork Liver", "metric": "Purine: 515 mg / 100g", "tag": "Very High — Avoid", "tip": "Top organ meat trigger that quickly spikes blood uric acid." },
+        { "name": "Sardines", "metric": "Purine: 345 mg / 100g", "tag": "Very High — Avoid", "tip": "Small oily marine fish (along with anchovies & herring) are purine-dense." },
+        { "name": "Pork Kidney", "metric": "Purine: 334 mg / 100g", "tag": "Very High — Avoid", "tip": "Eliminate all organ meats from gout meal plans." },
+        { "name": "Salmon", "metric": "Purine: 170 mg / 100g", "tag": "Moderate–High", "tip": "Enjoy only small portions when stable; skip during flares." },
+        { "name": "Carp Fish", "metric": "Purine: 160 mg / 100g", "tag": "Moderate–High", "tip": "Keep portions to 50g/meal and avoid concentrated fish stew broth." },
+        { "name": "Beef", "metric": "Purine: 133 mg / 100g", "tag": "Red Meat — Limit", "tip": "Swap frequent red meat for skinless chicken, eggs, or tofu." },
+        { "name": "Beer, Alcohol & Soda", "metric": "Blocks Uric Acid Clearance", "tag": "Flare Trigger", "tip": "Beer contains both alcohol and yeast purines — a double flare trigger." },
+        { "name": "Concentrated Bone Broth", "metric": "High Dissolved Purines", "tag": "Avoid Drinking", "tip": "Make fresh vegetable soups (sweet leaf, Malabar spinach, winter melon) instead." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Vitamin C in Fresh Greens & Fruits per 100g (Prioritize)",
+      "note": "Official figures from Vietnam National Institute of Nutrition (TR-VDD-0013 — Vietnamese Food Composition Table 2007).",
+      "items": [
+        { "name": "Sweet Leaf (Rau ngót)", "metric": "Vitamin C: 185 mg / 100g", "tag": "Vitamin C Champion", "tip": "Makes a soothing, naturally sweet lunch soup for gout care." },
+        { "name": "Fresh Pomelo", "metric": "Vitamin C: 95 mg / 100g", "tag": "Top Dessert Pick", "tip": "2 fresh segments after lunch help boost uric acid excretion." },
+        { "name": "Malabar Spinach (Mồng tơi)", "metric": "Vitamin C: 72 mg / 100g", "tag": "Fiber & Vit C", "tip": "Light dinner soup that cools the body and aids digestion." },
+        { "name": "Amaranth Greens (Rau dền)", "metric": "Vitamin C: 63 mg / 100g", "tag": "Gout-Friendly Green", "tip": "Delicious simply boiled or in light vegetable broth." },
+        { "name": "Ripe Papaya", "metric": "Vitamin C: 54 mg / 100g", "tag": "Digestive Enzymes", "tip": "Rich in antioxidants and gentle on digestion." },
+        { "name": "Fresh Orange", "metric": "Vitamin C: 40 mg / 100g", "tag": "Everyday Citrus", "tip": "Eat whole segments (150g) to keep natural fiber intact." },
+        { "name": "Low-Fat Unsweetened Milk", "metric": "Supports Lower Uric Acid", "tag": "Purine-Free Protein", "tip": "200ml mid-morning milk adds clean protein with virtually zero purines." },
+        { "name": "Boiled Sweet Potato & Peanut Sticky Rice", "metric": "Wholesome Carbs", "tag": "Very Low Purine", "tip": "Provides steady satiety in the official NIN 1600 kcal menu." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "1-Day Gout Sample Menu (1600 kcal — NIN Standard)",
+    "meta": "Based on Vietnam National Institute of Nutrition (TR-VDD-0013) · Energy: 1600 kcal · Reference for 50–55kg adults",
+    "rows": [
+      { "meal": "Breakfast: Peanut Sticky Rice (Xôi lạc)", "items": [{ "food": "Glutinous rice: 40g · Peanuts: 10g", "unit": "1 small serving" }] },
+      { "meal": "Mid-Morning Snack: Fresh Milk", "items": [{ "food": "Low-fat unsweetened milk: 200ml", "unit": "1 glass / small carton" }] },
+      {
+        "meal": "Lunch: Steamed Rice, Sautéed Chicken, Cabbage, Sweet-Leaf Soup & Pomelo",
+        "items": [
+          { "food": "White rice: 75g dry", "unit": "1 neat rice bowl" },
+          { "food": "Skinless sautéed chicken: 50g", "unit": "2 medium pieces" },
+          { "food": "Stir-fried cabbage: 150g · Oil: 1 tsp", "unit": "1 small bowl" },
+          { "food": "Sweet-leaf soup: 50g leaves · Oil: 5ml", "unit": "50ml broth · 3 small bites" },
+          { "food": "Fresh pomelo", "unit": "2 segments" }
+        ]
+      },
+      { "meal": "Afternoon Snack: Boiled Sweet Potato", "items": [{ "food": "Sweet potato: 200g", "unit": "1 medium potato" }] },
+      {
+        "meal": "Dinner: Steamed Rice, Braised Lean Pork, Water Spinach, Malabar Spinach Soup & Orange",
+        "items": [
+          { "food": "White rice: 75g dry", "unit": "1 neat rice bowl" },
+          { "food": "Lightly braised lean pork: 50g", "unit": "6–8 thin slices" },
+          { "food": "Stir-fried water spinach: 150g · Oil: 10ml", "unit": "1 small bowl" },
+          { "food": "Malabar spinach soup: 50g leaves", "unit": "50ml broth · 3 bites" },
+          { "food": "Fresh orange: 150g", "unit": "1 medium orange" }
+        ]
+      }
+    ],
+    "stageNote": "During an acute gout flare: Follow your doctor's anti-inflammatory and uric-acid medications strictly, avoid all organ meats, red meat, seafood, and alcohol, and drink 2–2.5L of warm water daily."
+  },
+  "dishes": [
+    {
+      "id": "gout-canh-rau-ngot-thanh",
+      "title": "Light Vitamin C Sweet-Leaf Soup (Canh Rau Ngót)",
+      "regionLabel": "Northern",
+      "typeLabel": "Soup",
+      "cookTime": 15,
+      "costLabel": "~$0.8",
+      "calories": 95,
+      "protein": "4g",
+      "thirdVal": "185mg Vit C",
+      "thirdLabel": "Vit C / 100g",
+      "badges": ["Vitamin C Star", "Zero Bone Broth", "Cooling"],
+      "summary": "A classic NIN gout-menu soup with natural sweetness straight from fresh sweet-leaf greens.",
+      "ingredientsMain": ["100g fresh sweet-leaf greens, washed and lightly bruised", "1 tsp plant oil", "1 smashed shallot"],
+      "ingredientsSide": ["500ml water", "1/2 tsp low-sodium salt"],
+      "steps": [
+        "Gently rub sweet-leaf greens to release natural sweetness.",
+        "Sauté shallot in 1 tsp oil and toss greens briefly for 1 minute.",
+        "Add 500ml water and simmer 4–5 minutes until tender; season lightly."
+      ],
+      "catNote": "Sweet leaf contains 185mg of Vitamin C per 100g — over 4x an orange! Sweet and delicious with zero meat stock!"
+    },
+    {
+      "id": "gout-thit-ga-rang-gung",
+      "title": "Ginger-Sautéed Skinless Chicken (Controlled Portion)",
+      "regionLabel": "All Regions",
+      "typeLabel": "Main Dish",
+      "cookTime": 20,
+      "costLabel": "~$1.8",
+      "calories": 240,
+      "protein": "26g",
+      "thirdVal": "Low Purine",
+      "thirdLabel": "Purine Level",
+      "badges": ["Lean White Meat", "Blanched First", "Fragrant Ginger"],
+      "summary": "Blanched skinless chicken sautéed lightly with ginger strips — comforting and safe for uric acid control.",
+      "ingredientsMain": ["150g skinless chicken cut bite-size (2–3 servings)", "1 small ginger root julienned", "2 minced shallots"],
+      "ingredientsSide": ["1 tsp oil, 1 tbsp light fish sauce, pinch of pepper, scallions"],
+      "steps": [
+        "Blanch chicken in boiling water for 2 minutes, then drain and rinse to wash out soluble purines.",
+        "Sauté shallots and ginger in 1 tsp oil; add chicken and light fish sauce with 2 tbsp water.",
+        "Simmer covered 10 minutes, top with scallions. Enjoy a neat 50g portion per meal."
+      ],
+      "catNote": "Keeping chicken portions around 50g per meal gives you clean strength without pushing uric acid up!"
+    },
+    {
+      "id": "gout-cai-bap-xao-toi",
+      "title": "Crisp Garlic Stir-Fried White Cabbage",
+      "regionLabel": "Northern",
+      "typeLabel": "Veggie",
+      "cookTime": 12,
+      "costLabel": "~$0.7",
+      "calories": 110,
+      "protein": "3g",
+      "thirdVal": "Near Zero",
+      "thirdLabel": "Purine",
+      "badges": ["Ultra Low Purine", "High Fiber", "Ready in 12m"],
+      "summary": "Quick high-heat cabbage stir-fry with fragrant garlic and minimal oil to lock in crunch and Vitamin C.",
+      "ingredientsMain": ["300g shredded white cabbage", "3 crushed garlic cloves", "1 thin ginger slice (optional)"],
+      "ingredientsSide": ["1–2 tsp plant oil, 1/2 tsp low-sodium salt, scallions"],
+      "steps": [
+        "Wash and drain cabbage thoroughly so it stays crisp.",
+        "Sauté garlic in 1 tsp oil, then stir-fry cabbage over high heat for 3–4 minutes.",
+        "Season lightly, toss with scallions, and serve immediately."
+      ],
+      "catNote": "Cruciferous cabbage is virtually purine-free and super filling for steady weight maintenance!"
+    },
+    {
+      "id": "gout-canh-mong-toi-bi-dao",
+      "title": "Light Malabar Spinach & Luffa Dinner Soup",
+      "regionLabel": "Southern",
+      "typeLabel": "Soup",
+      "cookTime": 12,
+      "costLabel": "~$0.6",
+      "calories": 75,
+      "protein": "3g",
+      "thirdVal": "72mg Vit C",
+      "thirdLabel": "Vit C / 100g",
+      "badges": ["Vitamin C Rich", "Gentle Fiber", "Light Dinner"],
+      "summary": "Vibrant green Malabar spinach simmered with sweet luffa — zero shellfish or bone stock needed.",
+      "ingredientsMain": ["150g fresh Malabar spinach leaves", "1/2 peeled sliced luffa gourd"],
+      "ingredientsSide": ["500ml water, 1/2 tsp low-sodium salt, 1 tsp plant oil"],
+      "steps": [
+        "Boil 500ml water and simmer luffa slices for 2 minutes.",
+        "Add Malabar spinach and cook 2 minutes until bright green.",
+        "Finish with 1 tsp plant oil and light seasoning."
+      ],
+      "catNote": "Luffa gives this soup rich natural sweetness with zero crab or shrimp — perfect for gout-friendly dinners!"
+    }
+  ]
+}

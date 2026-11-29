@@ -1,0 +1,128 @@
+[
+  {
+    "id": "diabetes",
+    "name": "Diabetes (Blood Sugar)",
+    "shortName": "Blood Sugar",
+    "icon": "assets/images/icon-metrics.webp",
+    "badgeColor": "#24563F",
+    "badgeBg": "#E3F4EA",
+    "summary": "Keep post-meal glucose steady with slow-digesting carbs, soluble fiber, and lean protein.",
+    "eatMore": [
+      "Leafy greens (spinach, broccoli, bitter melon, winter melon) eaten first",
+      "Low-GI carbs: brown rice, rolled oats, gently boiled sweet potato",
+      "Lean protein: steamed fish, chicken breast, tofu, mushrooms, boiled eggs"
+    ],
+    "limit": [
+      "Large bowls of white rice or refined rice noodles in one sitting",
+      "Sweet glazes, heavily caramelized stews, sodas, and milk tea",
+      "Very sweet tropical fruits on an empty stomach (durian, ripe mango, lychee)"
+    ],
+    "cookingTips": "Follow the meal order: Greens first → Protein & soup → Slow carbs last to visibly flatten post-meal glucose spikes.",
+    "disclaimer": "If you use insulin or blood-sugar medication, monitor your readings and consult your doctor before changing portions."
+  },
+  {
+    "id": "hypertension",
+    "name": "High Blood Pressure",
+    "shortName": "Blood Pressure",
+    "icon": "assets/images/icon-diet.webp",
+    "badgeColor": "#1F4A66",
+    "badgeBg": "#DCEBF5",
+    "summary": "Cut Sodium (salt) and boost natural Potassium & Magnesium from greens and fish — Vietnamese DASH style.",
+    "eatMore": [
+      "Potassium-rich produce: spinach, sweet leaf, pumpkin, tomatoes, banana, avocado",
+      "Omega-3 rich fish (salmon, mackerel, steamed basa) 2–3 meals/week",
+      "Aromatic natural seasonings: ginger, garlic, lemongrass, fresh lime, dill"
+    ],
+    "limit": [
+      "Heavy salt, fish sauce, bouillon powder, pickled veggies, dried fish, shrimp paste",
+      "Deli meats, sausages, instant noodles, and salty restaurant broths",
+      "Deep-fried foods, heavy saturated fats, alcohol, and strong coffee"
+    ],
+    "cookingTips": "Season 30% lighter than usual and unlock savory depth with fresh shiitake mushrooms, ginger, and a squeeze of lime.",
+    "disclaimer": "A low-sodium DASH diet strongly supports healthy blood pressure but never replaces prescribed medication."
+  },
+  {
+    "id": "gout",
+    "name": "Gout (High Uric Acid)",
+    "shortName": "Gout",
+    "icon": "assets/images/icon-taste.webp",
+    "badgeColor": "#8A4B0B",
+    "badgeBg": "#FDEBC8",
+    "summary": "Choose low-purine proteins, boost Vitamin C-rich greens & citrus, and drink 8–10 glasses of water daily.",
+    "eatMore": [
+      "Hydrating low-purine veggies: winter melon, chayote, cucumber, cabbage, sweet leaf",
+      "Safer proteins: eggs, moderate tofu, low-fat milk, skinless chicken breast",
+      "Vitamin C fruits (pomelo, guava, orange) and 2–2.5L plain water daily"
+    ],
+    "limit": [
+      "Organ meats (pork liver, kidney) and concentrated bone broths",
+      "High-purine seafood (sardines, anchovies, herring, shellfish)",
+      "Heavy red meat, beer/alcohol, and high-fructose sweetened drinks"
+    ],
+    "cookingTips": "Blanch meat or fish briefly and discard the first boiling water to wash away a significant portion of water-soluble purines.",
+    "disclaimer": "During an acute painful gout flare, always follow your rheumatologist's prescribed anti-inflammatory and uric-acid plan."
+  },
+  {
+    "id": "stomach",
+    "name": "Stomach & Acid Reflux",
+    "shortName": "Stomach Care",
+    "icon": "assets/images/icon-reminder.webp",
+    "badgeColor": "#7A4E2E",
+    "badgeBg": "#F6EEDD",
+    "summary": "Soothe the stomach lining with soft, warm, mild meals low in acid and oil, split into 4–5 small meals.",
+    "eatMore": [
+      "Acid-absorbing staples: warm rice porridge, pumpkin, potatoes, soft bread, oats",
+      "Soft cooked veggies: white cabbage (rich in Vitamin U), carrots, bottle gourd",
+      "Gentle proteins: steamed snakehead fish, minced lean pork, silky steamed eggs"
+    ],
+    "limit": [
+      "Harsh acids (vinegar, pickles, sour green mango) and hot chilies/satay",
+      "Deep-fried foods, icy/raw dishes, carbonated drinks, and coffee on an empty stomach",
+      "Heavy late dinners or lying down within 2–3 hours after eating"
+    ],
+    "cookingTips": "Favor steaming, boiling, and gentle simmering; serve food warm (40–50°C) rather than piping hot or refrigerator-cold.",
+    "disclaimer": "If upper abdominal pain or nighttime heartburn persists, see a gastroenterologist to screen for H. pylori."
+  },
+  {
+    "id": "cholesterol",
+    "name": "Heart & Cholesterol",
+    "shortName": "Heart Health",
+    "icon": "assets/images/icon-budget.webp",
+    "badgeColor": "#176BBD",
+    "badgeBg": "#E3F0FC",
+    "summary": "Trim saturated fats while boosting soluble fiber and healthy Omega-3 fats to keep arteries clean.",
+    "eatMore": [
+      "Fatty Omega-3 fish (salmon, mackerel, herring) steamed or lightly pan-seared",
+      "Soluble fiber stars: rolled oats, lentils, shiitake, wood-ear mushrooms, okra",
+      "Colorful veggies, fresh garlic, and warm unsweetened green tea"
+    ],
+    "limit": [
+      "Animal lard, poultry skin, fatty pork belly, organ meats, and pork brain",
+      "Fast food, reused frying oils, and pastries containing trans fats",
+      "Thick coconut cream and heavily refined sugary desserts"
+    ],
+    "cookingTips": "Swap deep-frying for steaming, air-frying, or quick sautéing with just 1 teaspoon of olive or sesame oil.",
+    "disclaimer": "Pair heart-healthy cooking with 30 minutes of daily walking and regular lipid panel checkups."
+  },
+  {
+    "id": "allergy_healthy",
+    "name": "Allergies & Clean Eating",
+    "shortName": "Clean Eating",
+    "icon": "assets/images/icon-allergy.webp",
+    "badgeColor": "#2F8F62",
+    "badgeBg": "#E8F5E9",
+    "summary": "Proactively avoid food allergens and build balanced 4-group family meals that are easy to cook every day.",
+    "eatMore": [
+      "Fresh seasonal whole ingredients with minimal industrial processing",
+      "Rotating protein sources (fish – poultry – beans) to avoid over-reliance",
+      "A rainbow of vegetables for natural vitamins, minerals, and gut health"
+    ],
+    "limit": [
+      "Ultra-processed canned foods with long additive and artificial flavor lists",
+      "Known family allergens (shellfish, peanuts, dairy, gluten, etc.)",
+      "Skipping breakfast or eating heavy meals past 9 PM"
+    ],
+    "cookingTips": "Always check bottled sauces and spice packets — many satays and dips hide dried shrimp or ground peanuts.",
+    "disclaimer": "For individuals with a history of severe anaphylaxis, strictly prevent cross-contamination on cutting boards and pans."
+  }
+]

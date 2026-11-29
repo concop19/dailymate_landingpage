@@ -1,0 +1,212 @@
+{
+  "slug": "duong-huyet",
+  "pageTitle": "Blood Sugar & Diabetes Nutrition Guide",
+  "quickPills": [
+    "🥦 Eat Veggies → Protein → Slow Carbs",
+    "🌾 Favor brown rice & rolled oats",
+    "⏱ Steady meal times, never skip"
+  ],
+  "mascotQuotes": [
+    "Golden trick: Eat your boiled greens FIRST before rice to flatten post-meal blood sugar spikes! 🥦",
+    "Don't ban all carbs — simply trim white rice and swap in brown rice, rolled oats, or modest sweet potato!",
+    "Enjoy whole fruit slices as a snack instead of strained juice so natural fiber slows sugar absorption~ 🍎",
+    "A gentle 15-minute walk after dinner is nature's best blood-sugar stabilizer!",
+    "Build rich stew flavor with roasted shallots and garlic instead of caramelized white sugar! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "What is High Blood Sugar (Diabetes)?",
+      "answer": "Diabetes occurs when blood glucose stays elevated because the body produces too little insulin or doesn't respond to insulin effectively. Over time, high glucose silently affects blood vessels, heart, kidneys, and eyes."
+    },
+    {
+      "question": "Why does Glycemic Index (GI) matter?",
+      "answer": "GI measures how quickly a carb food raises blood sugar. Low-GI foods (≤ 55) like brown rice, greens, and legumes release energy smoothly, while High-GI foods (≥ 70) like soda and white bread trigger sharp spikes."
+    },
+    {
+      "question": "How does eating order lower glucose peaks?",
+      "answer": "Eating fiber-rich vegetables first forms a gentle natural buffer in your digestive tract that slows down how fast starches eaten afterward enter your bloodstream — reducing spikes and post-meal fatigue."
+    },
+    {
+      "question": "Who benefits from a steady-glucose meal plan?",
+      "answer": "Anyone managing prediabetes, Type 2 diabetes, gestational diabetes, abdominal weight gain, or a family history of diabetes."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/diabetes-hero-meal.jpg",
+    "imageAlt": "Balanced 1/2 veggies plate for blood sugar control",
+    "chip": "🍽️ The Healthy Plate & Eating Order Rule",
+    "title": "3 Meal Steps to Keep Post-Meal Blood Sugar Smooth",
+    "steps": [
+      {
+        "step": "Step 1",
+        "title": "1/2 Plate Non-Starchy Greens (Eat First)",
+        "desc": "Broccoli, bok choy, water spinach, bitter melon, or okra eaten first loads up soluble fiber."
+      },
+      {
+        "step": "Step 2",
+        "title": "1/4 Plate Lean Protein (Eat Second)",
+        "desc": "Steamed fish, skinless chicken breast, tofu, eggs, or lean pork keeps you full without raising glucose."
+      },
+      {
+        "step": "Step 3",
+        "title": "1/4 Plate Slow Carbs (Eat Last)",
+        "desc": "2/3 bowl brown rice (or 50/50 brown + white blend), rolled oats, or gently boiled sweet potato."
+      }
+    ]
+  },
+  "actionSteps": [
+    { "icon": "assets/images/icon-diet.webp", "title": "Choose Low-GI Carbs in Neat Portions", "desc": "Cut heavy white rice and refined noodles; gradually switch to brown rice, whole-grain bread, rolled oats, and beans." },
+    { "icon": "assets/images/icon-metrics.webp", "title": "Eat on Schedule — Never Skip Breakfast", "desc": "3 neat main meals + 1–2 light snacks keep glucose steady and prevent sudden lows." },
+    { "icon": "assets/images/icon-allergy.webp", "title": "Cut Sodas, Milk Tea & Sweet Glazes", "desc": "Avoid liquid sugars, strained fruit juices, sweet caramelized sauces, and packaged pastries." },
+    { "icon": "assets/images/icon-taste.webp", "title": "Pick Whole Low-Sugar Fruits", "desc": "Enjoy guava, pomelo, green apple, dragon fruit, or berries (100–150g) as snacks; limit durian, ripe mango, and lychee." },
+    { "icon": "assets/images/icon-timer.webp", "title": "Walk Lightly 15–20 Minutes After Meals", "desc": "Gentle movement helps muscles pull glucose directly from the bloodstream and boosts insulin sensitivity." },
+    { "icon": "assets/images/icon-reminder.webp", "title": "Track Fasting & 2-Hour Post-Meal Readings", "desc": "Keep a quick meal log alongside blood sugar and HbA1c checks to discover which dishes work best for your body." }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ High-GI / Fast-Spiking Foods (Limit)",
+      "note": "Foods with GI ≥ 70 or concentrated free sugars cause rapid glucose surges.",
+      "items": [
+        { "name": "Soda, Milk Tea & Energy Drinks", "metric": "GI ~85–95 · Liquid Sugar", "tag": "Instant Spike", "tip": "Zero fiber — hits your bloodstream within minutes." },
+        { "name": "White Bread / Heavy Sticky Rice", "metric": "GI ~75–85", "tag": "Fast Starch", "tip": "Swap for whole-grain toast or pair smaller portions with lots of greens." },
+        { "name": "Overcooked White Rice / Plain Congee", "metric": "GI ~73–88", "tag": "Fast Digestion", "tip": "Softer cooking raises GI; cook rice al dente or blend with brown rice." },
+        { "name": "French Fries / Heavily Baked Potato", "metric": "GI ~75–85", "tag": "High GI + Oil", "tip": "Choose gently boiled sweet potato instead." },
+        { "name": "Strained Fruit Juice", "metric": "Zero Fiber Left", "tag": "Concentrated Fructose", "tip": "Always eat fresh whole fruit pieces instead." },
+        { "name": "Durian, Lychee, Longan, Very Ripe Mango", "metric": "Very High Sugar", "tag": "Strict Portion", "tip": "If craving, taste only 1 tiny bite after a high-fiber meal." },
+        { "name": "Caramelized Sweet Braised Dishes", "metric": "Hidden Added Sugar", "tag": "Easy to Overlook", "tip": "Favor steaming, boiling, or herb pan-searing." },
+        { "name": "Cookies, Snacks & Deep-Fried Pastries", "metric": "Refined Flour + Trans Fat", "tag": "Harms Vessels Too", "tip": "Swap snacks for unsalted nuts or unsweetened yogurt." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Low-GI & Fiber-Rich Foods (Prioritize Daily)",
+      "note": "Low-GI foods (≤ 55) support calm post-meal glucose, lasting fullness, and vessel protection.",
+      "items": [
+        { "name": "Broccoli / Spinach / Bitter Melon", "metric": "GI ~15 · High Fiber", "tag": "Eat First", "tip": "Bitter melon contains natural Charantin loved for glucose support." },
+        { "name": "Boiled Okra", "metric": "GI ~20 · Soluble Fiber", "tag": "Slows Sugar Absorption", "tip": "Natural mucilage keeps post-meal glucose super smooth." },
+        { "name": "Brown Rice / Rolled Oats", "metric": "GI ~50–55", "tag": "Slow Carbs", "tip": "Whole bran layers provide B vitamins and steady energy." },
+        { "name": "Fresh Guava / Pomelo / Green Apple", "metric": "GI ~25–38", "tag": "Low-GI Fruits", "tip": "100–150g mid-afternoon curbs sweet cravings gently." },
+        { "name": "Skinless Chicken Breast / Steamed Fish", "metric": "GI = 0 · Lean Protein", "tag": "Zero Glucose Spike", "tip": "Preserves muscle mass and prevents between-meal hunger." },
+        { "name": "Tofu & Fresh Mushrooms", "metric": "GI ~15 · Plant Protein", "tag": "Light & Low Fat", "tip": "Versatile for daily soups, steaming, or light stir-fries." },
+        { "name": "Unsweetened Plain Yogurt", "metric": "GI ~35 · Probiotics", "tag": "Ideal Snack", "tip": "Top with 5–6 raw walnuts or almonds for crunch." },
+        { "name": "Warm Green Tea / Plain Water", "metric": "0 kcal · 0 Sugar", "tag": "Best Hydration", "tip": "Keeps metabolism running smoothly all day." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "1-Day Steady Blood Sugar Sample Menu (~1600 kcal)",
+    "meta": "Balanced 50% slow carbs · 20% lean protein · 30% healthy fats & rich fiber · Reference for 55–60kg adults",
+    "rows": [
+      { "meal": "Breakfast: Savory Rolled Oats with Egg & Leafy Greens", "items": [{ "food": "Rolled oats: 45g · 1 Egg · Leafy greens: 100g", "unit": "1 warm nourishing bowl" }] },
+      { "meal": "Mid-Morning Snack: Fresh Guava", "items": [{ "food": "Seedless fresh guava: 120g", "unit": "1/2 medium guava" }] },
+      {
+        "meal": "Lunch: Brown Rice, Seared Chicken Breast, Boiled Broccoli & Bitter Melon Soup",
+        "items": [
+          { "food": "Boiled broccoli & okra (eat first): 180g", "unit": "1 generous plate" },
+          { "food": "Lemon-pepper seared chicken breast: 100g", "unit": "1 palm-sized fillet" },
+          { "food": "Stuffed bitter melon soup", "unit": "1 small bowl" },
+          { "food": "Brown rice (eat last): 60g dry", "unit": "2/3 rice bowl" }
+        ]
+      },
+      { "meal": "Afternoon Snack: Unsweetened Yogurt & Raw Nuts", "items": [{ "food": "Plain unsweetened yogurt: 100g · Almonds/Walnuts: 10g", "unit": "1 small cup + 6–7 nuts" }] },
+      {
+        "meal": "Dinner: Brown Rice, Ginger-Steamed Snakehead Fish & Spinach Tofu Soup",
+        "items": [
+          { "food": "Spinach & silken tofu soup: 150g greens + 60g tofu", "unit": "1 medium bowl" },
+          { "food": "Ginger-steamed snakehead fish & bottle gourd: 100g fish + 150g gourd", "unit": "1 medium fillet" },
+          { "food": "Brown rice: 55g dry", "unit": "2/3 rice bowl" }
+        ]
+      }
+    ],
+    "stageNote": "Safety reminder: If you take Insulin or glucose-lowering medication, eat on schedule, never eliminate carbs abruptly (which can trigger dangerous hypoglycemia), and adjust portions with your doctor."
+  },
+  "dishes": [
+    {
+      "id": "dm-yen-mach-trung-rau",
+      "title": "10-Minute Savory Oat, Egg & Greens Porridge",
+      "regionLabel": "All Regions",
+      "typeLabel": "Breakfast",
+      "cookTime": 10,
+      "costLabel": "~$0.9",
+      "calories": 285,
+      "protein": "16g",
+      "thirdVal": "GI ~52",
+      "thirdLabel": "GI Index",
+      "badges": ["4-Hour Fullness", "Beta-Glucan Rich", "Ready in 10m"],
+      "summary": "Cozy savory oat bowl packed with soluble Beta-glucan fiber for calm morning blood sugar.",
+      "ingredientsMain": ["45g rolled oats", "1 egg", "100g chopped bok choy or spinach"],
+      "ingredientsSide": ["350ml water, 1 ginger slice, 1/2 tsp olive oil, scallions, black pepper"],
+      "steps": [
+        "Boil 350ml water with ginger, simmer rolled oats 4 minutes.",
+        "Poach or gently stir in 1 egg, then add chopped greens for 1.5 minutes.",
+        "Season lightly, drizzle 1/2 tsp olive oil, and enjoy warm."
+      ],
+      "catNote": "Savory oats taste like cozy Vietnamese cháo and keep morning energy super steady until lunch!"
+    },
+    {
+      "id": "dm-uc-ga-bong-cai",
+      "title": "Lemon-Pepper Seared Chicken Breast & Broccoli",
+      "regionLabel": "All Regions",
+      "typeLabel": "Main Dish",
+      "cookTime": 20,
+      "costLabel": "~$2.0",
+      "calories": 310,
+      "protein": "36g",
+      "thirdVal": "Low GI",
+      "thirdLabel": "GI Index",
+      "badges": ["Zero Sugar", "Lean Protein", "Veggies First"],
+      "summary": "A textbook 1/2 veggies + 1/4 lean protein plate for steady glucose and lasting satiety.",
+      "ingredientsMain": ["200g skinless chicken breast sliced", "200g broccoli florets, 100g fresh okra", "2 minced garlic cloves, 1/2 lemon"],
+      "ingredientsSide": ["1 tsp olive oil, 1 tsp reduced-sodium soy sauce, black pepper"],
+      "steps": [
+        "Marinate chicken with garlic, pepper, and light soy sauce 10 minutes.",
+        "Boil broccoli and okra 3–4 minutes until crisp-tender.",
+        "Pan-sear chicken in 1 tsp olive oil 3 minutes per side, finish with fresh lemon."
+      ],
+      "catNote": "Eat the okra and broccoli 5 minutes before rice — a tiny habit with a huge glucose payoff!"
+    },
+    {
+      "id": "dm-canh-muop-dang-moc-nhi",
+      "title": "Stuffed Bitter Melon & Wood-Ear Mushroom Soup",
+      "regionLabel": "Central",
+      "typeLabel": "Soup",
+      "cookTime": 25,
+      "costLabel": "~$1.9",
+      "calories": 215,
+      "protein": "20g",
+      "thirdVal": "GI ~15",
+      "thirdLabel": "GI Index",
+      "badges": ["Glucose Support", "High Fiber", "Cooling"],
+      "summary": "Classic stuffed bitter melon with wood-ear mushrooms to gently support glucose and lipid balance.",
+      "ingredientsMain": ["2 bitter melons cut in rings, white pith scraped clean", "120g lean minced pork (or chicken)", "15g finely chopped wood-ear mushrooms"],
+      "ingredientsSide": ["Minced shallot, herbs, pinch of pepper, 1/2 tsp low-sodium salt"],
+      "steps": [
+        "Mix lean meat, wood-ear mushrooms, shallot, and pepper; stuff into bitter melon rings.",
+        "Simmer gently in 800ml water for 18–20 minutes until tender.",
+        "Season lightly, top with herbs, and serve warm."
+      ],
+      "catNote": "Scraping away the inner white membrane mellows the bitterness so everyone at the table loves it!"
+    },
+    {
+      "id": "dm-goi-cuon-gao-lut",
+      "title": "Brown-Rice Chicken Summer Rolls & Yogurt-Sesame Dip",
+      "regionLabel": "Southern",
+      "typeLabel": "Light Meal",
+      "cookTime": 18,
+      "costLabel": "~$1.6",
+      "calories": 230,
+      "protein": "22g",
+      "thirdVal": "GI ~45",
+      "thirdLabel": "GI Index",
+      "badges": ["Loaded Greens", "Sugar-Free Dip", "Refreshing"],
+      "summary": "Brown rice paper rolled tight with crunchy greens and poached chicken, dipped in creamy unsweetened yogurt-sesame sauce.",
+      "ingredientsMain": ["Brown rice paper, 150g sliced poached chicken breast", "Plenty of lettuce, cucumber, carrot, herbs", "40g brown rice vermicelli"],
+      "ingredientsSide": ["Dip: 2 tbsp unsweetened yogurt + 1 tbsp roasted ground sesame + lime + light soy"],
+      "steps": [
+        "Poach chicken breast with ginger, cool, and slice thinly.",
+        "Moisten brown rice paper, pile generously with greens, add chicken & vermicelli, and roll tightly.",
+        "Whisk yogurt-sesame dip to replace sugary bottled sauces."
+      ],
+      "catNote": "Swapping sweet peanut sauce for tangy yogurt-sesame dip keeps flavor rich with zero sugar spike!"
+    }
+  ]
+}
