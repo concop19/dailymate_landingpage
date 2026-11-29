@@ -2069,3 +2069,247 @@ input:focus-visible,
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   BMI & Calorie Calculator (tinh-bmi-calo.html), App Page & Privacy Page
+   ========================================================================== */
+.bmi-layout {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.bmi-form-card,
+.bmi-result-card {
+  padding: 26px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field.full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-mid);
+}
+
+.form-field input[type="number"],
+.form-field select {
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--paper-stroke);
+  background: #FFFDF7;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.gender-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.gender-opt {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1.5px solid var(--chip-border);
+  background: var(--chip-bg);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.gender-opt:has(input:checked) {
+  background: var(--sky-bg);
+  border-color: var(--sky-border);
+  color: var(--sky-text);
+}
+
+.gender-opt input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bmi-big-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 4px;
+}
+
+.bmi-big-num {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--primary);
+}
+
+.bmi-badge {
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+}
+
+.tag-sky { background: var(--sky-bg); color: var(--sky-text); }
+.tag-warn { background: var(--season-bg); color: var(--season-text); }
+
+.bmi-ideal-note {
+  margin: 0 0 16px;
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+
+.bmi-bar-wrap {
+  margin-bottom: 20px;
+}
+
+.bmi-bar-track {
+  position: relative;
+  display: flex;
+  height: 14px;
+  border-radius: 999px;
+  overflow: visible;
+  background: #EAD8B8;
+}
+
+.bmi-seg { height: 100%; }
+.seg-under { width: 24%; background: #8DB8D6; border-radius: 999px 0 0 999px; }
+.seg-normal { width: 30%; background: #38B07A; }
+.seg-over { width: 20%; background: #F59E0B; }
+.seg-obese { width: 26%; background: #E74C3C; border-radius: 0 999px 999px 0; }
+
+.bmi-marker {
+  position: absolute;
+  top: -5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFDF7;
+  border: 4px solid var(--text);
+  transform: translateX(-50%);
+  box-shadow: var(--shadow-soft);
+  transition: left 0.25s ease;
+}
+
+.bmi-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--text-soft);
+  margin-top: 8px;
+}
+
+.tdee-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tdee-card {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255, 253, 247, 0.9);
+  border: 1.5px solid rgba(200, 169, 110, 0.55);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tdee-card-main {
+  background: var(--fresh-bg);
+  border-color: rgba(56, 176, 122, 0.5);
+}
+
+.tdee-lbl { font-size: 0.78rem; font-weight: 700; color: var(--text-soft); }
+.tdee-val { font-family: var(--font-display); font-size: 1.25rem; color: var(--text); }
+.tdee-sub { font-size: 0.74rem; color: var(--text-light); }
+
+/* App Showcase & Legal Document */
+.app-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.app-feature-card {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legal-sheet {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 34px 36px;
+}
+
+.legal-sheet h2 {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  color: var(--primary);
+  margin: 26px 0 10px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(200, 169, 110, 0.6);
+}
+
+.legal-sheet h2:first-of-type {
+  margin-top: 12px;
+  border-top: none;
+}
+
+.legal-sheet p,
+.legal-sheet li {
+  font-size: 0.94rem;
+  color: var(--text-mid);
+}
+
+.legal-sheet ul {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+@media (max-width: 980px) {
+  .bmi-layout,
+  .app-feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .form-grid,
+  .tdee-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-sheet {
+    padding: 22px 18px;
+  }
+}

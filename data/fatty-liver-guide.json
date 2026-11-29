@@ -1,0 +1,277 @@
+{
+  "slug": "gan-nhiem-mo",
+  "pageTitle": "Chế Độ Dinh Dưỡng Gan Nhiễm Mỡ & Giảm Cân Lành Mạnh",
+  "eyebrow": "Cẩm nang Thanh Lọc Gan & Giữ Dáng · Nấu Ăn Cùng Mèo",
+  "heroHeadline": "Giảm <span class=\"title-accent\">Gan Nhiễm Mỡ</span> bền vững từ bếp nhà",
+  "heroLead": "Gan nhiễm mỡ hoàn toàn có thể cải thiện rõ rệt khi bạn <strong>giảm 5–10% cân nặng bền vững</strong>, cắt <strong>đường Fructose &amp; rượu bia</strong>, tăng rau xanh đậm, đạm nạc và chất béo tốt Omega-3.",
+  "heroImage": "assets/images/liver-hero-meal.jpg",
+  "heroImageAlt": "Bữa cơm giảm gan nhiễm mỡ với gạo lứt, đậu phụ hấp nấm, đậu bắp luộc, bưởi và trà xanh",
+  "heroTagLeft": { "icon": "assets/images/icon-metrics.webp", "text": "Giảm 5–10% cân nặng" },
+  "heroTagRight": { "icon": "assets/images/icon-diet.webp", "text": "Cắt đường & cồn" },
+  "quickPills": [
+    "🚫 Cắt nước ngọt & rượu bia",
+    "🥦 Tăng rau xanh & đạm thực vật",
+    "🏃 Giảm cân chậm 0.5kg/tuần"
+  ],
+  "mascotQuotes": [
+    "Nhiều người tưởng gan nhiễm mỡ chỉ do ăn mỡ — thật ra đường ngọt, trà sữa và rượu bia mới là thủ phạm số 1 đó! 🧋",
+    "Giảm được 5–7% cân nặng thôi là lượng mỡ tích trong gan đã tụt giảm cực kỳ ấn tượng rồi sen ơi~ ✨",
+    "Nhớ giảm cân từ từ (0.5kg/tuần), đừng nhịn ăn cực đoan vì ép cân quá nhanh lại làm gan tổn thương hơn đó!",
+    "Trà xanh ấm không đường, cà phê đen nhạt (nếu không đau dạ dày) và cá béo Omega-3 rất thân thiện với lá gan! 🍵",
+    "Đi bộ nhanh 30 phút mỗi ngày + bữa tối ăn gọn trước 19h30 là bí kíp vàng cho lá gan sạch mỡ! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "Gan nhiễm mỡ là gì và vì sao dân văn phòng hay mắc?",
+      "answer": "Gan nhiễm mỡ là tình trạng mỡ tích tụ vượt quá 5% trọng lượng lá gan. Ngoài rượu bia, nguyên nhân cực phổ biến ở người trẻ và dân văn phòng là thừa năng lượng từ đường tinh luyện, trà sữa, tinh bột trắng và ngồi nhiều ít vận động."
+    },
+    {
+      "question": "Vì sao đường Fructose lại gây gan nhiễm mỡ nhanh hơn cả dầu ăn?",
+      "answer": "Khác với Glucose, đường Fructose (nhiều trong nước ngọt, trà sữa, bánh kẹo, siro) gần như chỉ được chuyển hóa trực tiếp tại gan. Khi nạp dư thừa, gan buộc phải biến đổi Fructose thành giọt mỡ (Triglyceride) tích tụ ngay trong tế bào gan."
+    },
+    {
+      "question": "Giảm bao nhiêu cân là đủ để cải thiện gan nhiễm mỡ?",
+      "answer": "Các nghiên cứu lâm sàng cho thấy giảm 5% trọng lượng cơ thể giúp giảm rõ rệt mỡ trong gan; giảm 7–10% cân nặng còn giúp cải thiện tình trạng viêm gan nhiễm mỡ. Quan trọng là giảm bền vững 0.5–1kg/tuần."
+    },
+    {
+      "question": "Người gầy có bị gan nhiễm mỡ không?",
+      "answer": "Có! Khoảng 10–20% người gầy vẫn bị gan nhiễm mỡ do mỡ nội tạng cao, thói quen ăn nhiều đồ ngọt – tinh bột tinh chế, ít vận động hoặc yếu tố di truyền chuyển hóa."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/liver-hero-meal.jpg",
+    "imageAlt": "Minh họa bữa cơm thanh đạm giúp giảm gan nhiễm mỡ",
+    "chip": "🌿 Công thức 3 Giảm – 3 Tăng cho lá gan khỏe",
+    "title": "3 bước xoay chuyển lá gan nhiễm mỡ ngay tại nhà",
+    "steps": [
+      {
+        "step": "Bước 1",
+        "title": "Cắt triệt để 'calo lỏng' (nước ngọt, trà sữa, rượu bia)",
+        "desc": "Chỉ riêng việc thay nước ngọt/trà sữa/bia bằng nước lọc và trà xanh không đường đã cắt giảm 250–400 kcal rỗng mỗi ngày."
+      },
+      {
+        "step": "Bước 2",
+        "title": "Tạo thâm hụt 300–500 kcal/ngày một cách nhẹ nhàng",
+        "desc": "Đổi 1/2 cơm trắng sang gạo lứt, ăn gấp đôi rau luộc/hấp, chọn đạm nạc (cá, ức gà, đậu phụ) để no lâu mà vẫn giảm mỡ đều."
+      },
+      {
+        "step": "Bước 3",
+        "title": "Kết hợp vận động 150 phút/tuần",
+        "desc": "Đi bộ nhanh, bơi lội, đạp xe hoặc tập kháng lực nhẹ giúp đốt mỡ nội tạng trực tiếp ngay cả khi cân nặng giảm chậm."
+      }
+    ]
+  },
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Ngừng rượu bia & nước ngọt có đường",
+      "desc": "Loại bỏ rượu bia và đồ uống chứa siro Fructose là bước hiệu quả nhất để ngừng tích thêm mỡ mới vào gan."
+    },
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Giảm cân bền vững (0.5–1kg/tuần)",
+      "desc": "Dùng công cụ tính Calo (TDEE) và ăn thâm hụt nhẹ 300–500 kcal/ngày, tuyệt đối không nhịn đói cực đoan."
+    },
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Tăng rau xanh đậm & chất xơ hòa tan",
+      "desc": "Bông cải xanh, cải bó xôi, đậu bắp, mướp đắng, yến mạch giúp giảm hấp thu mỡ và hỗ trợ chức năng giải độc gan."
+    },
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Ưu tiên cá béo, đậu phụ & ức gà",
+      "desc": "Omega-3 từ cá hồi, cá thu và đạm thực vật từ đậu phụ giúp giảm viêm gan và hạ Triglyceride."
+    },
+    {
+      "icon": "assets/images/icon-budget.webp",
+      "title": "Không ăn khuya sau 20h00",
+      "desc": "Ăn tối gọn nhẹ trước 19h30 giúp gan có đủ thời gian nghỉ ngơi và xử lý năng lượng trọn vẹn trong đêm."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Siêu âm gan & xét nghiệm men gan định kỳ",
+      "desc": "Theo dõi men gan (AST, ALT, GGT) và mỡ máu mỗi 3–6 tháng để thấy rõ thành quả sau khi đổi lối sống."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Thủ phạm làm tăng Mỡ Gan nhanh nhất (Cần tránh)",
+      "note": "Loại bỏ nhóm này giúp giảm tải tức thì cho tế bào gan và thu gọn vòng bụng.",
+      "items": [
+        { "name": "Rượu bia các loại", "metric": "Độc trực tiếp tế bào gan", "tag": "Cấm kỵ số 1", "tip": "Cồn làm ngừng quá trình đốt mỡ của gan và gây viêm xơ gan." },
+        { "name": "Trà sữa, nước ngọt, nước tăng lực", "metric": "Siro Fructose cao", "tag": "Tạo mỡ gan siêu nhanh", "tip": "1 ly trà sữa full topping có thể chứa tới 450–550 kcal." },
+        { "name": "Đồ chiên rán, gà rán, khoai tây chiên", "metric": "Trans fat + Calo cực cao", "tag": "Tăng mỡ nội tạng", "tip": "Chuyển sang áp chảo chống dính hoặc nồi chiên không dầu." },
+        { "name": "Bánh ngọt, bánh mì trắng, bún phở nhiều", "metric": "Tinh bột tinh chế GI cao", "tag": "Dư thừa Insulin", "tip": "Insulin tăng cao kích thích gan tổng hợp thêm axit béo." },
+        { "name": "Nội tạng, thịt ba chỉ mỡ, da gia cầm", "metric": "Chất béo bão hòa cao", "tag": "Tăng cả LDL & mỡ gan", "tip": "Ưu tiên thịt thăn nạc, ức gà bỏ da, cá và đậu phụ." },
+        { "name": "Trái cây sấy dẻo & Nước ép đóng hộp", "metric": "Đường cô đặc rất cao", "tag": "Ẩn nhiều Fructose", "tip": "Ăn trái cây tươi ít ngọt (bưởi, ổi, táo xanh) nguyên miếng." },
+        { "name": "Ăn khuya & Đồ ăn nhanh công nghiệp", "metric": "Tích mỡ ban đêm", "tag": "Rối loạn nhịp gan", "tip": "Nếu đói tối chỉ uống nước ấm hoặc 1/2 hũ sữa chua không đường." },
+        { "name": "Thuốc giảm cân cấp tốc không rõ nguồn", "metric": "Nguy cơ viêm gan do thuốc", "tag": "Rất nguy hiểm", "tip": "Chỉ giảm cân bằng dinh dưỡng khoa học và vận động." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Nhóm thực phẩm 'Sạch gan & Giữ dáng' (Nên ăn mỗi ngày)",
+      "note": "Giàu chất chống oxy hóa, Omega-3, chất xơ hòa tan và đạm nạc giúp no lâu mà ít calo.",
+      "items": [
+        { "name": "Bông cải xanh & Rau lá xanh đậm", "metric": "Giàu Sulforaphane & Xơ", "tag": "Hỗ trợ giảm mỡ gan", "tip": "Luộc hoặc hấp ăn đầu bữa giúp no nhanh và cắt bớt calo." },
+        { "name": "Đậu bắp & Nấm đông cô", "metric": "Chất xơ hòa tan cao", "tag": "Giảm hấp thu mỡ", "tip": "Rất ít calo nhưng giàu vị ngọt tự nhiên." },
+        { "name": "Cá hồi, cá thu, cá basa hấp", "metric": "Giàu Omega-3", "tag": "Giảm mỡ trong gan", "tip": "Ăn 2–3 bữa cá mỗi tuần thay thế thịt đỏ nhiều mỡ." },
+        { "name": "Đậu phụ & Đạm thực vật", "metric": "Ít calo · 0 Cholesterol", "tag": "Nhẹ gánh cho gan", "tip": "Giúp duy trì khối cơ trong quá trình giảm cân." },
+        { "name": "Gạo lứt & Yến mạch nguyên hạt", "metric": "Tinh bột chậm · No lâu", "tag": "Ổn định Insulin", "tip": "Kiểm soát cơn thèm ăn vặt cực hiệu quả." },
+        { "name": "Bưởi tươi & Táo xanh", "metric": "Giàu Naringenin & Pectin", "tag": "Chống oxy hóa gan", "tip": "Tráng miệng lý tưởng ít đường, giàu chất xơ." },
+        { "name": "Trà xanh ấm không đường", "metric": "Giàu Catechin (EGCG)", "tag": "Hỗ trợ đốt mỡ", "tip": "Uống 1–2 tách sáng/chiều (tránh uống lúc quá đói)." },
+        { "name": "Hạt óc chó / Hạnh nhân mộc", "metric": "Vitamin E + Omega-3", "tag": "Giảm viêm gan", "tip": "Ăn đúng lượng 10–15g/ngày vào bữa phụ." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "Thực đơn tham khảo 1 ngày Giảm Gan Nhiễm Mỡ (~1450–1500 kcal)",
+    "meta": "Thâm hụt nhẹ bền vững · Cắt hoàn toàn đường tinh luyện · Giàu rau xanh, đạm nạc và Omega-3",
+    "rows": [
+      {
+        "meal": "Bữa sáng: Yến mạch nấu trứng rau cải & trà xanh ấm",
+        "items": [
+          { "food": "Yến mạch: 40g · Trứng gà: 1 quả · Rau cải xanh: 100g", "unit": "1 bát nóng (~280 kcal)" },
+          { "food": "Trà xanh ấm không đường", "unit": "1 tách" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ sáng: Bưởi tươi",
+        "items": [
+          { "food": "Bưởi tươi: 150g", "unit": "2–3 múi" }
+        ]
+      },
+      {
+        "meal": "Bữa trưa: Cơm gạo lứt, ức gà áp chảo, đậu bắp luộc, canh bí đao",
+        "items": [
+          { "food": "Đậu bắp & bông cải xanh luộc (ăn trước): 200g", "unit": "1 đĩa đầy" },
+          { "food": "Ức gà áp chảo chanh tiêu: 120g", "unit": "1 miếng vừa" },
+          { "food": "Canh bí đao nấm rơm thanh mát", "unit": "1 bát con" },
+          { "food": "Cơm gạo lứt: 55g gạo", "unit": "1/2–2/3 bát cơm" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ chiều: Sữa chua không đường & hạt óc chó",
+        "items": [
+          { "food": "Sữa chua không đường: 100g · Hạt óc chó: 10g", "unit": "1 hũ nhỏ + 3–4 nửa hạt" }
+        ]
+      },
+      {
+        "meal": "Bữa tối (trước 19h30): Đậu phụ hấp nấm đông cô, cải thìa luộc, 1/2 bát cơm lứt",
+        "items": [
+          { "food": "Đậu phụ hấp nấm đông cô & mộc nhĩ: 150g đậu + 60g nấm", "unit": "1 đĩa vừa" },
+          { "food": "Cải thìa luộc chấm nước tương tỏi nhạt: 200g", "unit": "1 đĩa đầy" },
+          { "food": "Cơm gạo lứt: 45g gạo", "unit": "1/2 bát cơm gọn" }
+        ]
+      }
+    ],
+    "stageNote": "Mẹo từ Mèo Cam: Bạn có thể dùng ngay trang Tính BMI & Calo (/tinh-bmi-calo) để biết chính xác mức Calo giảm cân an toàn theo chiều cao và cân nặng hiện tại của mình nhé!"
+  },
+  "dishes": [
+    {
+      "id": "gan-uc-ga-sot-chanh-bong-cai",
+      "title": "Ức Gà Áp Chảo Chanh Tiêu & Bông Cải Hấp",
+      "regionLabel": "3 miền",
+      "typeLabel": "Món mặn",
+      "cookTime": 20,
+      "costLabel": "~48k",
+      "calories": 295,
+      "protein": "36g",
+      "thirdVal": "Ít béo",
+      "thirdLabel": "Chất béo",
+      "badges": ["Giữ cơ đốt mỡ", "0 đường", "No lâu"],
+      "summary": "Bộ đôi kinh điển giúp giảm mỡ nội tạng mà vẫn đủ đạm khỏe khoắn, không hề bị nhạt nhẽo.",
+      "ingredientsMain": [
+        "180g ức gà bỏ da cắt lát vừa",
+        "200g bông cải xanh, 100g đậu bắp tươi"
+      ],
+      "ingredientsSide": [
+        "1 thìa cà phê dầu ô-liu, tỏi băm, tiêu đen, 1/2 quả chanh"
+      ],
+      "steps": [
+        "Ướp ức gà với tỏi băm, tiêu và xíu nước tương nhạt 10 phút.",
+        "Hấp bông cải xanh và đậu bắp 4 phút giữ độ giòn.",
+        "Áp chảo ức gà lửa vừa mỗi mặt 3 phút, vắt chanh tươi trước khi ăn."
+      ],
+      "catNote": "Bông cải xanh chứa Sulforaphane cực nổi tiếng trong việc hỗ trợ lá gan giảm tích tụ mỡ!"
+    },
+    {
+      "id": "gan-canh-bi-dao-nam-rom",
+      "title": "Canh Bí Đao Nấm Rơm Thanh Nhẹ Ít Calo",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Món canh",
+      "cookTime": 15,
+      "costLabel": "~28k",
+      "calories": 110,
+      "protein": "7g",
+      "thirdVal": "95% nước",
+      "thirdLabel": "Thanh lọc",
+      "badges": ["Siêu ít calo", "0 dầu mỡ", "Thanh mát"],
+      "summary": "Bát canh thanh ngọt tự nhiên giúp no bụng nhanh mà nạp cực ít năng lượng, cực hợp cho bữa trưa/tối giảm cân.",
+      "ingredientsMain": [
+        "350g bí đao gọt vỏ cắt miếng",
+        "120g nấm rơm tươi cắt đôi",
+        "1 lát gừng đập dập, hành ngò"
+      ],
+      "ingredientsSide": [
+        "750ml nước lọc, 1/2 thìa cà phê muối nhạt"
+      ],
+      "steps": [
+        "Đun sôi nước với gừng, thả nấm rơm nấu 4 phút cho ngọt nước.",
+        "Cho bí đao vào nấu thêm 5 phút vừa chín tới, nêm nhạt rắc hành ngò."
+      ],
+      "catNote": "Ăn 1 bát canh bí đao trước khi ăn cơm giúp bạn tự nhiên ăn ít tinh bột đi mà vẫn thấy no trọn vẹn!"
+    },
+    {
+      "id": "gan-dau-phu-nam-dong-co",
+      "title": "Đậu Phụ Hấp Nấm Đông Cô & Mộc Nhĩ",
+      "regionLabel": "Miền Trung",
+      "typeLabel": "Chay / Nhẹ",
+      "cookTime": 20,
+      "costLabel": "~30k",
+      "calories": 185,
+      "protein": "15g",
+      "thirdVal": "0 Cholesterol",
+      "thirdLabel": "Mỡ xấu",
+      "badges": ["Đạm thực vật", "Giàu Beta-glucan", "Nhẹ bụng tối"],
+      "summary": "Bữa tối nhẹ nhàng không mỡ động vật, giúp gan nghỉ ngơi trọn vẹn suốt đêm.",
+      "ingredientsMain": [
+        "2 bìa đậu phụ trắng mềm",
+        "80g nấm đông cô tươi, 15g mộc nhĩ ngâm nở thái sợi"
+      ],
+      "ingredientsSide": [
+        "1 thìa canh nước tương giảm muối, gừng băm, 1/2 thìa cà phê dầu mè"
+      ],
+      "steps": [
+        "Hấp đậu phụ 8 phút; xào nhanh nấm đông cô và mộc nhĩ với gừng và nước tương nhạt.",
+        "Rưới hỗn hợp nấm nóng lên đậu phụ, rắc hành lá dùng nóng."
+      ],
+      "catNote": "Mộc nhĩ và nấm đông cô đều giàu chất xơ hòa tan hỗ trợ hạ cả mỡ máu lẫn mỡ gan!"
+    },
+    {
+      "id": "gan-goi-cuon-uc-ga-rau",
+      "title": "Gỏi Cuốn Gạo Lứt Ức Gà & Rau Xanh Tươi",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Bữa nhẹ",
+      "cookTime": 15,
+      "costLabel": "~38k",
+      "calories": 220,
+      "protein": "21g",
+      "thirdVal": "Rất giàu xơ",
+      "thirdLabel": "No lâu",
+      "badges": ["Không chiên", "Ít calo", "Đổi vị cực cuốn"],
+      "summary": "Món cuốn ngập rau xanh tươi giòn cho những ngày chán cơm, chấm sốt sữa chua mè rang ít béo.",
+      "ingredientsMain": [
+        "Bánh tráng gạo lứt, 150g ức gà luộc xé",
+        "Xà lách, dưa leo, cà rốt, rau thơm thật nhiều"
+      ],
+      "ingredientsSide": [
+        "Sốt: 2 thìa sữa chua không đường + mè rang + chanh + chút nước tương nhạt"
+      ],
+      "steps": [
+        "Cuốn thật nhiều rau xanh cùng ức gà trong bánh tráng gạo lứt.",
+        "Chấm cùng sốt sữa chua mè rang béo nhẹ thay cho nước chấm nhiều đường."
+      ],
+      "catNote": "Món này vừa ngon mắt, ít calo lại siêu nhiều chất xơ — ăn tối cực kỳ nhẹ bụng luôn!"
+    }
+  ]
+}

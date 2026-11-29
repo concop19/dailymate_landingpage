@@ -1,0 +1,285 @@
+{
+  "slug": "da-day",
+  "pageTitle": "Chế Độ Dinh Dưỡng Đau Dạ Dày & Trào Ngược",
+  "eyebrow": "Cẩm nang Êm Bụng & Bảo Vệ Niêm Mạc · Nấu Ăn Cùng Mèo",
+  "heroHeadline": "Dịu êm <span class=\"title-accent\">Dạ Dày &amp; Trào Ngược</span> từ bữa cơm ấm",
+  "heroLead": "Người đau dạ dày, viêm loét hay trào ngược GERD chỉ cần tuân thủ nguyên tắc <strong>mềm – ấm – ít chua cay – chia nhỏ bữa</strong> và ưu tiên <strong>bắp cải, bí đỏ, cháo ấm, gừng nghệ</strong> để niêm mạc phục hồi nhanh chóng.",
+  "heroImage": "assets/images/stomach-hero-meal.jpg",
+  "heroImageAlt": "Bữa cơm ấm dịu bụng gồm cháo bí đỏ, cá hấp gừng và bắp cải luộc mềm",
+  "heroTagLeft": { "icon": "assets/images/icon-reminder.webp", "text": "Mềm · Ấm · Dễ tiêu" },
+  "heroTagRight": { "icon": "assets/images/icon-diet.webp", "text": "Chia 5 bữa nhỏ" },
+  "quickPills": [
+    "🥣 Ăn ấm (40–50°C), nhai kỹ",
+    "🥬 Bắp cải & bí đỏ êm niêm mạc",
+    "⏰ Không nằm sau ăn 2–3 giờ"
+  ],
+  "mascotQuotes": [
+    "Đừng để bụng quá đói rồi lại ăn quá no nhé sen ơi — chia nhỏ 4–5 bữa là dạ dày thích nhất luôn! 🥣",
+    "Bắp cải giàu Vitamin U và bí đỏ giàu Pectin là 'đôi bạn thân' giúp bọc dịu niêm mạc dạ dày đó meo~ 🥬",
+    "Tránh uống cà phê đặc hay ăn xoài chua lúc bụng rỗng buổi sáng nha, axit dạ dày dễ nổi giận lắm!",
+    "Ăn tối xong nhớ ngồi nghỉ hoặc đi bộ nhẹ, đợi ít nhất 2–3 tiếng rồi hãy đi ngủ để tránh trào ngược nhé! 🌙",
+    "Ưu tiên hấp, luộc, hầm nhừ và dùng món khi còn ấm (40–50°C) để chiếc bụng luôn êm ru! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "Đau dạ dày & Trào ngược (GERD) xảy ra như thế nào?",
+      "answer": "Viêm loét dạ dày xảy ra khi lớp màng nhầy bảo vệ bị tổn thương bởi axit dịch vị hoặc vi khuẩn HP. Còn trào ngược (GERD) là khi van tâm vị đóng không kín khiến axit trào ngược lên thực quản gây ợ nóng, ợ chua, tức ngực."
+    },
+    {
+      "question": "Vì sao thói quen ăn uống lại ảnh hưởng trực tiếp từng ngày?",
+      "answer": "Bỏ bữa làm axit dư ăn mòn niêm mạc; ăn quá no hoặc ăn khuya tạo áp lực đẩy axit trào ngược lên; còn đồ quá chua, cay, chiên ngập dầu và cà phê đặc kích thích dạ dày tiết thêm axit mạnh."
+    },
+    {
+      "question": "Thực phẩm nào giúp thấm hút axit & làm dịu dạ dày tự nhiên?",
+      "answer": "Nhóm tinh bột mềm dễ tiêu (cháo gạo, cơm mềm, bánh mì lạt, khoai tây, yến mạch), rau củ nấu chín mềm (bắp cải giàu Vitamin U, bí đỏ giàu Pectin, mướp, bầu) và đạm nạc hấp mềm (cá lóc, trứng hấp, thịt thăn)."
+    },
+    {
+      "question": "Khi nào người đau dạ dày cần đi khám chuyên khoa ngay?",
+      "answer": "Nếu đau vùng thượng vị kéo dài trên 2 tuần, ợ nóng thường xuyên vào ban đêm, sụt cân không rõ nguyên nhân, buồn nôn kéo dài hoặc đi ngoài phân đen — cần đi khám tiêu hóa sớm để kiểm tra vi khuẩn HP và nội soi khi cần."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/stomach-hero-meal.jpg",
+    "imageAlt": "Minh họa bữa ăn mềm ấm dễ tiêu cho người đau dạ dày",
+    "chip": "🥣 Quy tắc 3 Ấm – Nhẹ từ Bếp Mèo",
+    "title": "3 thói quen vàng giúp cắt cơn ợ chua & đau thượng vị",
+    "steps": [
+      {
+        "step": "Bước 1",
+        "title": "Chế biến mềm nhừ, ăn ở nhiệt độ ấm 40–50°C",
+        "desc": "Ưu tiên nấu cháo, súp, hấp, luộc mềm. Tránh ăn đồ quá nóng bỏng hoặc đồ lạnh buốt từ tủ lạnh gây co thắt dạ dày."
+      },
+      {
+        "step": "Bước 2",
+        "title": "Chia 4–5 bữa nhỏ, ăn chậm nhai kỹ",
+        "desc": "Mỗi bữa chỉ ăn no khoảng 70–80% để giảm áp lực lên cơ vòng thực quản. Nhai kỹ giúp enzyme nước bọt tiêu hóa trước một phần tinh bột."
+      },
+      {
+        "step": "Bước 3",
+        "title": "Không nằm ngay sau ăn & nâng cao đầu giường",
+        "desc": "Giữ khoảng cách ít nhất 2–3 giờ giữa bữa tối và giờ đi ngủ. Người hay trào ngược đêm có thể kê đầu giường cao thêm 10–15cm."
+      }
+    ]
+  },
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Ăn đúng giờ, không bỏ bữa sáng",
+      "desc": "Giữ nhịp sinh học ăn uống đều đặn giúp dạ dày tiết axit đúng lúc, tránh axit dư bào mòn niêm mạc."
+    },
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Ưu tiên bắp cải, bí đỏ, cháo & yến mạch",
+      "desc": "Các thực phẩm mềm giàu chất nhầy Pectin và Vitamin U giúp bao bọc và hỗ trợ phục hồi niêm mạc."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Tránh đồ quá chua, cay & nước có gas",
+      "desc": "Hạn chế ớt, tiêu nhiều, sa tế, dưa cà muối chua, chanh giấm lúc đói và nước ngọt có gas gây đầy hơi."
+    },
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Giảm đồ chiên rán nhiều dầu mỡ",
+      "desc": "Chất béo khó tiêu làm thức ăn lưu lại lâu trong dạ dày, tăng nguy cơ đầy chướng và trào ngược."
+    },
+    {
+      "icon": "assets/images/icon-reminder.webp",
+      "title": "Hạn chế cà phê đặc, rượu bia & thuốc lá",
+      "desc": "Caffein đặc, cồn và nicotine làm giãn van thực quản dưới và kích thích tăng tiết axit dịch vị."
+    },
+    {
+      "icon": "assets/images/icon-personal.webp",
+      "title": "Giảm stress & ngủ đủ giấc",
+      "desc": "Căng thẳng thần kinh là nguyên nhân hàng đầu khiến cơn đau dạ dày tái phát dù đã ăn uống cẩn thận."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Thực phẩm dễ kích ứng Dạ dày & Gây trào ngược (Tránh)",
+      "note": "Đặc biệt cần tránh trong giai đoạn đang đau thượng vị, ợ nóng hoặc viêm loét dạ dày cấp.",
+      "items": [
+        { "name": "Ớt cay, tiêu đậm, sa tế, mù tạt", "metric": "Kích thích niêm mạc", "tag": "Gây rát thượng vị", "tip": "Thay bằng lượng nhỏ gừng tươi ấm giúp tiêu hóa tốt hơn." },
+        { "name": "Dưa muối, cà muối, xoài xanh, cóc, me", "metric": "Axit hữu cơ cao", "tag": "Tăng axit dịch vị", "tip": "Tuyệt đối không ăn chua khi bụng đang đói." },
+        { "name": "Cà phê đặc & Trà đặc lúc đói", "metric": "Caffein cao", "tag": "Giãn van trào ngược", "tip": "Đổi sang nước ấm, trà hoa cúc hoặc nước gừng mật ong loãng." },
+        { "name": "Nước ngọt có gas & Bia rượu", "metric": "Gây chướng hơi", "tag": "Đẩy axit trào ngược", "tip": "Khí gas làm tăng áp lực trong dạ dày rất nhanh." },
+        { "name": "Đồ chiên ngập dầu / Thịt mỡ nhiều", "metric": "Chậm làm rỗng dạ dày", "tag": "Gây đầy bụng lâu", "tip": "Chuyển sang hấp, luộc, hầm mềm hoặc áp chảo ít dầu." },
+        { "name": "Sô-cô-la & Bạc hà đậm", "metric": "Làm giãn cơ vòng thực quản", "tag": "Dễ ợ nóng (GERD)", "tip": "Người bị trào ngược nên tránh ăn sô-cô-la vào buổi tối." },
+        { "name": "Thực phẩm sống lạnh / Gỏi sống", "metric": "Dễ gây co thắt & rối loạn", "tag": "Khó tiêu hóa", "tip": "Luôn ăn chín, uống sôi, ấm bụng." },
+        { "name": "Thuốc giảm đau NSAIDs tự ý", "metric": "Bào mòn lớp nhầy bảo vệ", "tag": "Nguy cơ loét chảy máu", "tip": "Luôn báo với bác sĩ tiền sử dạ dày trước khi dùng thuốc." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Thực phẩm 'Êm bụng' hỗ trợ phục hồi niêm mạc (Nên ưu tiên)",
+      "note": "Nhóm thực phẩm mềm, ít axit, giàu chất xơ hòa tan và dễ tiêu hóa cho bữa cơm hàng ngày.",
+      "items": [
+        { "name": "Bắp cải trắng nấu chín mềm", "metric": "Giàu Vitamin U (S-Methylmethionine)", "tag": "Vua dịu dạ dày", "tip": "Nấu súp gà bắp cải hoặc luộc mềm ăn rất êm bụng." },
+        { "name": "Bí đỏ & Khoai tây hầm mềm", "metric": "Giàu Pectin bảo vệ", "tag": "Bọc niêm mạc", "tip": "Cháo bí đỏ thịt băm là bữa sáng/tối lý tưởng khi đau bụng." },
+        { "name": "Yến mạch & Cháo gạo trắng", "metric": "Tinh bột mềm thấm axit", "tag": "Trung hòa dịch vị", "tip": "Dùng ấm vào buổi sáng giúp nhẹ nhàng khởi động tiêu hóa." },
+        { "name": "Bánh mì mềm / Bánh quy lạt", "metric": "Thấm hút axit dư nhanh", "tag": "Bữa phụ chống đói", "tip": "Ăn 1–2 miếng nhỏ lúc 10h sáng hoặc 4h chiều nếu thấy cồn cào." },
+        { "name": "Chuối chín kỹ & Đu đủ chín", "metric": "Ít axit · Mềm dễ tiêu", "tag": "Trái cây an toàn", "tip": "Ăn sau bữa chính (không ăn chuối tiêu lúc quá đói)." },
+        { "name": "Cá lóc / Ức gà / Thịt thăn hấp", "metric": "Đạm nạc mềm dễ tiêu", "tag": "Phục hồi mô", "tip": "Băm nhỏ hoặc hấp mềm giúp dạ dày không phải co bóp nặng." },
+        { "name": "Trứng gà hấp mềm", "metric": "Đạm chuẩn · Mềm mịn", "tag": "Dễ hấp thu", "tip": "Trứng hấp nước ấm dễ tiêu hơn nhiều so với trứng chiên dầu." },
+        { "name": "Nghệ tươi & Gừng ấm (lượng vừa)", "metric": "Curcumin hỗ trợ chống viêm", "tag": "Gia vị dịu bụng", "tip": "Thêm 1–2 lát gừng khi nấu canh cá hoặc cháo giúp giảm đầy hơi." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "Thực đơn tham khảo 1 ngày chia 5 bữa cho người Đau Dạ Dày (~1600 kcal)",
+    "meta": "Chia nhỏ 5 bữa ăn đúng giờ · Ưu tiên món mềm, ấm, không chua cay, không chiên ngập dầu",
+    "rows": [
+      {
+        "meal": "Bữa sáng (7h00): Cháo bí đỏ thịt nạc băm ấm bụng",
+        "items": [
+          { "food": "Gạo tẻ: 50g · Bí đỏ: 120g · Thịt thăn băm: 40g", "unit": "1 bát cháo ấm (~45°C)" },
+          { "food": "Nước lọc ấm", "unit": "1 cốc nhỏ" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ sáng (10h00): Bánh mì mềm & sữa ấm ít béo",
+        "items": [
+          { "food": "Bánh mì mềm: 1 lát · Sữa ấm ít béo (hoặc sữa hạt): 150ml", "unit": "Chống đói cồn cào" }
+        ]
+      },
+      {
+        "meal": "Bữa trưa (12h00): Cơm mềm, cá lóc hấp bầu gừng, súp bắp cải cà rốt",
+        "items": [
+          { "food": "Cơm nấu hơi mềm: 75g gạo", "unit": "1 miệng bát cơm" },
+          { "food": "Cá lóc hấp bầu & gừng sợi: 90g cá + 120g bầu", "unit": "1 khúc vừa không dầu mỡ" },
+          { "food": "Canh bắp cải cà rốt nấu mềm: 150g rau củ", "unit": "1 bát con" },
+          { "food": "Đu đủ chín mềm: 100g", "unit": "2 miếng vừa" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ chiều (15h30): Khoai lang hấp mềm / Chuối chín",
+        "items": [
+          { "food": "Khoai lang hấp chín mềm: 120g (hoặc 1 quả chuối chín)", "unit": "1 củ nhỏ" }
+        ]
+      },
+      {
+        "meal": "Bữa tối (18h30 — trước ngủ ít nhất 3h): Cơm mềm, trứng hấp, canh mướp bầu",
+        "items": [
+          { "food": "Cơm mềm: 65g gạo", "unit": "2/3 bát cơm" },
+          { "food": "Trứng hấp thịt nạc băm: 1 quả trứng + 30g thịt nạc", "unit": "1 chén mềm mịn" },
+          { "food": "Canh mướp hương nấu mềm: 150g", "unit": "1 bát con" }
+        ]
+      }
+    ],
+    "stageNote": "Lưu ý: Người bị trào ngược dạ dày thực quản (GERD) nên kết thúc bữa tối trước 19h00, không uống quá nhiều nước canh ngay trong bữa ăn và tránh nằm ngay sau ăn tối thiểu 2–3 giờ."
+  },
+  "dishes": [
+    {
+      "id": "dd-chao-bi-do-thit-bam",
+      "title": "Cháo Bí Đỏ Thịt Nạc Băm Ấm Bụng",
+      "regionLabel": "Miền Bắc",
+      "typeLabel": "Cháo / Sáng",
+      "cookTime": 30,
+      "costLabel": "~35k",
+      "calories": 265,
+      "protein": "18g",
+      "thirdVal": "Giàu Pectin",
+      "thirdLabel": "Bảo vệ niêm mạc",
+      "badges": ["Mềm mịn", "Ấm bụng", "Không dầu chiên"],
+      "summary": "Hạt cháo nở mịn hòa quyện vị ngọt tự nhiên của bí đỏ giàu Pectin giúp bao bọc nhẹ nhàng niêm mạc dạ dày.",
+      "ingredientsMain": [
+        "80g gạo tẻ thơm",
+        "200g bí đỏ gọt vỏ cắt hạt lựu",
+        "100g thịt thăn heo nạc băm nhuyễn"
+      ],
+      "ingredientsSide": [
+        "2 lát gừng tươi, hành lá thái nhỏ",
+        "1/2 thìa cà phê muối nhạt, 1 thìa cà phê dầu ô-liu"
+      ],
+      "steps": [
+        "Vo gạo sạch, ninh cùng bí đỏ và 1 lít nước lửa nhỏ 25 phút cho nhừ mịn.",
+        "Đảo chín thịt nạc băm với chút nước lọc và hành tím (không dùng dầu chiên).",
+        "Cho thịt vào nồi cháo khuấy đều 5 phút, nêm nhạt, múc ra bát dùng khi ấm 45°C."
+      ],
+      "catNote": "Nhớ để cháo nguội bớt về mức ấm ~45°C rồi mới ăn để không làm bỏng niêm mạc dạ dày đang nhạy cảm nha!"
+    },
+    {
+      "id": "dd-sup-ga-bap-cai",
+      "title": "Súp Gà Xé Bắp Cải & Cà Rốt Giàu Vitamin U",
+      "regionLabel": "Miền Bắc",
+      "typeLabel": "Món canh / Súp",
+      "cookTime": 25,
+      "costLabel": "~45k",
+      "calories": 210,
+      "protein": "22g",
+      "thirdVal": "Giàu Vit U",
+      "thirdLabel": "Dưỡng chất",
+      "badges": ["Êm niêm mạc", "Dễ tiêu hóa", "Ấm áp"],
+      "summary": "Bắp cải nấu mềm chứa Vitamin U tự nhiên kết hợp ức gà xé sợi dễ tiêu — món cứu cánh cho ngày dạ dày khó ở.",
+      "ingredientsMain": [
+        "180g ức gà luộc chín xé sợi nhỏ",
+        "200g bắp cải trắng thái sợi mảnh",
+        "1 củ cà rốt nhỏ cắt hạt lựu"
+      ],
+      "ingredientsSide": [
+        "1 thìa canh bột năng hoặc yến mạch xay tạo độ sánh",
+        "1 lát gừng, rau mùi, 1/2 thìa cà phê muối nhạt"
+      ],
+      "steps": [
+        "Nấu mềm cà rốt và bắp cải trong 700ml nước luộc gà khoảng 10 phút.",
+        "Thả thịt gà xé vào, chế từ từ bột năng pha loãng tạo độ sánh mịn.",
+        "Nêm nhạt, rắc rau mùi và thưởng thức ấm."
+      ],
+      "catNote": "Bắp cải nấu chín mềm vừa dịu bụng lại cực dễ tiêu — đặc biệt hợp cho bữa tối nhẹ của dân văn phòng!"
+    },
+    {
+      "id": "dd-ca-loc-hap-bau",
+      "title": "Cá Lóc Hấp Bầu Non & Gừng Sợi",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Món mặn",
+      "cookTime": 25,
+      "costLabel": "~70k",
+      "calories": 270,
+      "protein": "30g",
+      "thirdVal": "0 dầu chiên",
+      "thirdLabel": "Chế biến",
+      "badges": ["Đạm trắng dễ tiêu", "Ấm gừng", "Ngọt tự nhiên"],
+      "summary": "Thịt cá lóc mềm thấm vị ngọt mát của bầu non và chút gừng ấm chống đầy hơi, hoàn toàn không dùng dầu mỡ.",
+      "ingredientsMain": [
+        "400g cá lóc đồng làm sạch",
+        "300g bầu non cắt khúc",
+        "1 củ gừng nhỏ thái sợi, hành lá"
+      ],
+      "ingredientsSide": [
+        "1 thìa canh nước mắm nhạt (không dùng ớt tiêu cay)"
+      ],
+      "steps": [
+        "Ướp cá nhẹ với gừng sợi và nước mắm nhạt 10 phút.",
+        "Xếp bầu xuống đáy đĩa sâu lòng, đặt cá lên trên hấp cách thủy 18 phút.",
+        "Rắc hành lá và dùng nóng với cơm mềm."
+      ],
+      "catNote": "Bỏ ớt và tiêu cay khi ướp cá giúp món ăn vừa thơm nức mùi gừng vừa tuyệt đối an toàn cho dạ dày!"
+    },
+    {
+      "id": "dd-trung-hap-thit-bam",
+      "title": "Trứng Hấp Thịt Nạc Băm Mềm Mịn",
+      "regionLabel": "3 miền",
+      "typeLabel": "Món mặn",
+      "cookTime": 18,
+      "costLabel": "~28k",
+      "calories": 225,
+      "protein": "19g",
+      "thirdVal": "Siêu mềm",
+      "thirdLabel": "Kết cấu",
+      "badges": ["Dễ tiêu", "18 phút xong", "Hợp cả bé nhỏ"],
+      "summary": "Trứng hấp kiểu mềm mượt như đậu hũ non kết hợp thịt nạc băm nhuyễn giúp bổ sung đạm nhẹ nhàng không nặng bụng.",
+      "ingredientsMain": [
+        "2 quả trứng gà đánh tan cùng 100ml nước ấm",
+        "60g thịt thăn nạc băm thật nhuyễn",
+        "1 nhánh hành lá thái nhỏ"
+      ],
+      "ingredientsSide": [
+        "1/2 thìa cà phê nước mắm nhạt, vài giọt dầu mè"
+      ],
+      "steps": [
+        "Trộn đều trứng, nước ấm, thịt băm và nước mắm nhạt rồi lọc qua rây cho mịn.",
+        "Hấp cách thủy lửa nhỏ 15 phút (đậy đĩa lên chén tránh nước nhỏ xuống).",
+        "Thêm hành lá và vài giọt dầu mè, ăn ấm cùng cơm mềm."
+      ],
+      "catNote": "Trứng hấp mềm giúp dạ dày tiêu hóa nhanh gấp đôi so với trứng chiên dầu mỡ!"
+    }
+  ]
+}
