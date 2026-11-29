@@ -1,0 +1,289 @@
+{
+  "slug": "duong-huyet",
+  "pageTitle": "Chế Độ Dinh Dưỡng Kiểm Soát Đường Trong Máu",
+  "eyebrow": "Cẩm nang Đường huyết & Đái tháo đường · Nấu Ăn Cùng Mèo",
+  "heroHeadline": "Ổn định <span class=\"title-accent\">Đường Trong Máu</span> từ mâm cơm nhà",
+  "heroLead": "Tiểu đường không đồng nghĩa với ăn uống khắc khổ! Chỉ cần nắm vững <strong>chỉ số GI thấp</strong>, quy tắc <strong>Đĩa Ăn 1/2 Rau</strong> và đúng thứ tự ăn uống là đường huyết sau ăn sẽ êm dịu bất ngờ.",
+  "heroImage": "assets/images/diabetes-hero-meal.jpg",
+  "heroImageAlt": "Mâm cơm gạo lứt, bông cải xanh và ức gà tốt cho người cần kiểm soát đường huyết",
+  "heroTagLeft": { "icon": "assets/images/icon-metrics.webp", "text": "Chỉ số GI thấp" },
+  "heroTagRight": { "icon": "assets/images/icon-diet.webp", "text": "Đĩa ăn 1/2 Rau xanh" },
+  "quickPills": [
+    "🥦 Ăn rau trước → Đạm → Tinh bột",
+    "🌾 Ưu tiên gạo lứt, yến mạch",
+    "⏱ Chia đều bữa, không bỏ bữa"
+  ],
+  "mascotQuotes": [
+    "Bí kíp vàng: Ăn đĩa rau luộc TRƯỚC khi ăn cơm giúp đường huyết sau bữa tăng chậm hơn rõ rệt đó! 🥦",
+    "Đừng bỏ hoàn toàn tinh bột nha sen ơi — chỉ cần giảm cơm trắng và đổi sang gạo lứt, khoai lang vừa phần thôi!",
+    "Trái cây nên ăn nguyên múi vào bữa phụ, tránh ép nước bỏ bã để giữ lại lớp chất xơ cản đường nhé~ 🍎",
+    "Đi bộ nhẹ 15 phút sau bữa tối là cách 'đốt' đường huyết tự nhiên siêu hiệu quả luôn!",
+    "Nêm món kho bằng chút hành tỏi nướng thơm thay vì cho nhiều đường thắng nha meo~ 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "Đường huyết cao (Đái tháo đường) là gì?",
+      "answer": "Là tình trạng lượng đường (Glucose) trong máu tăng cao kéo dài do cơ thể thiếu hụt Insulin hoặc sử dụng Insulin không hiệu quả. Nếu không kiểm soát tốt, đường huyết cao âm thầm ảnh hưởng đến mạch máu, tim, thận và mắt."
+    },
+    {
+      "question": "Chỉ số đường huyết (GI) của thực phẩm quan trọng thế nào?",
+      "answer": "GI đo tốc độ làm tăng đường máu sau khi ăn thực phẩm chứa tinh bột. Thực phẩm GI thấp (≤ 55) như gạo lứt, rau xanh, đậu đỗ giúp đường máu lên từ từ; ngược lại thực phẩm GI cao (≥ 70) như nước ngọt, bánh mì trắng làm đường tăng vọt."
+    },
+    {
+      "question": "Vì sao thứ tự ăn trong bữa lại giúp hạ đỉnh đường huyết?",
+      "answer": "Khi bạn ăn rau xanh giàu chất xơ trước, chất xơ tạo thành một 'lớp lưới' dịu nhẹ trong ruột giúp làm chậm quá trình hấp thu tinh bột ăn sau đó, hạn chế tình trạng tăng đường huyết đột ngột và buồn ngủ sau ăn."
+    },
+    {
+      "question": "Những ai cần chủ động áp dụng thực đơn ổn định đường máu?",
+      "answer": "Người được chẩn đoán tiền đái tháo đường, đái tháo đường type 2, đái tháo đường thai kỳ, người thừa cân béo bụng hoặc có tiền sử gia đình mắc tiểu đường."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/diabetes-hero-meal.jpg",
+    "imageAlt": "Minh họa quy tắc đĩa ăn và thứ tự ăn ổn định đường huyết",
+    "chip": "🍽️ Quy tắc Đĩa Ăn & Thứ Tự Ăn chuẩn",
+    "title": "3 bước ăn cơm nhà giúp đường huyết không tăng vọt",
+    "steps": [
+      {
+        "step": "Bước 1",
+        "title": "1/2 đĩa là Rau xanh không tinh bột (Ăn trước)",
+        "desc": "Bông cải xanh, cải thìa, rau muống, mướp đắng, đậu bắp luộc/hấp ăn trước tiên để nạp chất xơ hòa tan."
+      },
+      {
+        "step": "Bước 2",
+        "title": "1/4 đĩa là Đạm nạc lành mạnh (Ăn tiếp theo)",
+        "desc": "Cá hấp, ức gà, đậu phụ, trứng luộc, thịt nạc giúp no lâu, giữ khối cơ và không làm tăng đường máu."
+      },
+      {
+        "step": "Bước 3",
+        "title": "1/4 đĩa là Tinh bột hấp thu chậm (Ăn sau cùng)",
+        "desc": "1 miệng bát cơm gạo lứt (hoặc trộn 50% gạo lứt + 50% gạo tẻ), yến mạch cán dẹt, khoai lang luộc vừa chín tới."
+      }
+    ]
+  },
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Chọn tinh bột GI thấp & ăn đúng lượng",
+      "desc": "Giảm cơm trắng, bún phở nhiều sợi; chuyển dần sang gạo lứt, bánh mì nguyên cám, yến mạch và đậu hạt."
+    },
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Ăn đúng giờ, không bỏ bữa sáng",
+      "desc": "Chia 3 bữa chính gọn + 1–2 bữa phụ nhẹ giúp đường máu ổn định suốt ngày, tránh hạ đường huyết đột ngột."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Cắt nước ngọt, trà sữa & sốt nhiều đường",
+      "desc": "Tránh đường tinh luyện, nước ép trái cây bỏ bã, món kho rim quá ngọt và bánh kẹo đóng gói."
+    },
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Ăn trái cây nguyên múi, chọn quả ít ngọt",
+      "desc": "Ưu tiên ổi, bưởi, táo, thanh long, dâu tây vào bữa phụ (100–150g/lần); hạn chế sầu riêng, xoài chín kỹ, vải, nhãn."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Đi bộ nhẹ 15–20 phút sau ăn",
+      "desc": "Vận động nhẹ sau bữa ăn giúp cơ bắp tiêu thụ trực tiếp lượng đường trong máu, cải thiện độ nhạy Insulin."
+    },
+    {
+      "icon": "assets/images/icon-reminder.webp",
+      "title": "Theo dõi đường huyết & HbA1c định kỳ",
+      "desc": "Ghi chép nhật ký món ăn kèm chỉ số đường huyết lúc đói và sau ăn 2 giờ để nhận biết cơ thể hợp món nào nhất."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Nhóm GI cao / Dễ làm tăng vọt đường máu (Cần hạn chế)",
+      "note": "Thực phẩm có chỉ số đường huyết GI ≥ 70 hoặc chứa nhiều đường đơn tinh chế cần hạn chế tối đa.",
+      "items": [
+        { "name": "Nước ngọt, trà sữa, nước tăng lực", "metric": "GI ~85–95 · Đường lỏng", "tag": "Tăng đường siêu nhanh", "tip": "Hấp thu trực tiếp không qua chất xơ, gây đỉnh đường huyết đột ngột." },
+        { "name": "Bánh mì trắng / Xôi nếp nhiều", "metric": "GI ~75–85", "tag": "Tinh bột nhanh", "tip": "Đổi sang bánh mì nguyên cám hoặc giảm lượng và ăn kèm nhiều rau." },
+        { "name": "Cơm trắng nấu quá nhão / Cháo trắng", "metric": "GI ~73–88", "tag": "Hấp thu nhanh", "tip": "Nấu càng nhừ GI càng tăng; nên nấu cơm vừa hạt hoặc trộn gạo lứt." },
+        { "name": "Khoai tây chiên / Khoai nướng kỹ", "metric": "GI ~75–85", "tag": "GI cao + Nhiều dầu", "tip": "Thay bằng khoai lang luộc vừa chín (GI thấp hơn nhiều)." },
+        { "name": "Nước ép trái cây lọc bã", "metric": "Mất hết chất xơ", "tag": "Đường Fructose tập trung", "tip": "Luôn ưu tiên ăn trái cây tươi nguyên miếng." },
+        { "name": "Sầu riêng, vải, nhãn, xoài chín kỹ", "metric": "Lượng đường rất cao", "tag": "Hạn chế khẩu phần", "tip": "Nếu thèm chỉ thử 1 miếng rất nhỏ sau bữa ăn giàu rau." },
+        { "name": "Món kho rim nhiều đường thắng", "metric": "Đường ẩn cao", "tag": "Dễ quên tính calo", "tip": "Ưu tiên món hấp, luộc, áp chảo ít dầu và gia vị tự nhiên." },
+        { "name": "Bánh quy, snack, đồ chiên công nghiệp", "metric": "Tinh bột tinh chế + Trans fat", "tag": "Hại cả tim mạch", "tip": "Thay bữa phụ bằng hạt không muối hoặc sữa chua không đường." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Nhóm GI thấp & Giàu chất xơ (Nên ưu tiên mỗi ngày)",
+      "note": "Thực phẩm có chỉ số GI ≤ 55 giúp đường huyết sau ăn ổn định, no lâu và bảo vệ mạch máu.",
+      "items": [
+        { "name": "Bông cải xanh / Cải bó xôi / Mướp đắng", "metric": "GI ~15 · Siêu giàu xơ", "tag": "Ăn trước mỗi bữa", "tip": "Mướp đắng chứa Charantin tự nhiên rất thân thiện với đường huyết." },
+        { "name": "Đậu bắp luộc", "metric": "GI ~20 · Chất xơ hòa tan", "tag": "Cản hấp thu đường", "tip": "Chất nhầy tự nhiên trong đậu bắp giúp đường máu lên rất êm." },
+        { "name": "Gạo lứt / Yến mạch cán dẹt", "metric": "GI ~50–55", "tag": "Tinh bột chậm", "tip": "Giữ nguyên lớp cám giàu vitamin nhóm B và chất xơ." },
+        { "name": "Ổi tươi / Bưởi / Táo xanh", "metric": "GI ~25–38", "tag": "Trái cây GI thấp", "tip": "Ăn 100–150g vào bữa phụ giúp giảm cơn thèm ngọt." },
+        { "name": "Ức gà bỏ da / Cá hấp", "metric": "GI = 0 · Đạm nạc", "tag": "Không tăng đường máu", "tip": "Giúp duy trì khối cơ và giảm cảm giác đói vặt." },
+        { "name": "Đậu phụ & Nấm các loại", "metric": "GI ~15 · Đạm thực vật", "tag": "Nhẹ bụng, ít béo", "tip": "Dễ kết hợp nấu canh, hấp hoặc áp chảo mỗi ngày." },
+        { "name": "Sữa chua không đường", "metric": "GI ~35 · Lợi khuẩn", "tag": "Bữa phụ lý tưởng", "tip": "Kết hợp vài hạt óc chó hoặc hạnh nhân không muối rất ngon." },
+        { "name": "Trà xanh ấm / Nước lọc", "metric": "0 calo · 0 đường", "tag": "Thức uống chuẩn", "tip": "Uống đủ nước giúp cơ thể chuyển hóa năng lượng trơn tru." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "Thực đơn tham khảo 1 ngày ổn định Đường Huyết (~1600 kcal)",
+    "meta": "Cân bằng 50% tinh bột chậm · 20% đạm nạc · 30% chất béo tốt & giàu chất xơ · Tham khảo cho người trưởng thành 55–60kg",
+    "rows": [
+      {
+        "meal": "Bữa sáng: Yến mạch nấu trứng & rau cải xanh",
+        "items": [
+          { "food": "Yến mạch cán dẹt: 45g", "unit": "4 thìa canh đầy" },
+          { "food": "Trứng gà luộc/chần: 1 quả · Cải xanh: 100g", "unit": "1 bát nóng đủ chất" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ sáng: Ổi tươi ít ngọt",
+        "items": [
+          { "food": "Ổi tươi bỏ hạt: 120g", "unit": "1/2 quả ổi vừa" }
+        ]
+      },
+      {
+        "meal": "Bữa trưa: Cơm gạo lứt, ức gà áp chảo, bông cải luộc, canh mướp đắng",
+        "items": [
+          { "food": "Bông cải xanh + đậu bắp luộc (ăn trước): 180g", "unit": "1 đĩa đầy" },
+          { "food": "Ức gà áp chảo chanh tiêu: 100g", "unit": "1 miếng vừa lòng bàn tay" },
+          { "food": "Canh mướp đắng nhồi thịt nạc nấm mèo", "unit": "1 bát con" },
+          { "food": "Cơm gạo lứt (ăn sau cùng): 60g gạo", "unit": "2/3 bát cơm" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ chiều: Sữa chua không đường & hạt",
+        "items": [
+          { "food": "Sữa chua không đường: 100g · Hạnh nhân/óc chó: 10g", "unit": "1 hũ nhỏ + 6–7 hạt" }
+        ]
+      },
+      {
+        "meal": "Bữa tối: Cơm gạo lứt, cá lóc hấp bầu gừng, canh cải bó xôi đậu phụ",
+        "items": [
+          { "food": "Canh cải bó xôi đậu phụ non: 150g rau + 60g đậu", "unit": "1 bát vừa" },
+          { "food": "Cá lóc hấp bầu & gừng sợi: 100g cá + 150g bầu", "unit": "1 khúc vừa" },
+          { "food": "Cơm gạo lứt: 55g gạo", "unit": "2/3 bát cơm" }
+        ]
+      }
+    ],
+    "stageNote": "Lưu ý an toàn: Người đang tiêm Insulin hoặc uống thuốc hạ đường huyết cần ăn đúng giờ, không tự ý cắt sạch tinh bột gây hạ đường huyết nguy hiểm (run tay, vã mồ hôi, chóng mặt) và luôn theo dõi chỉ số theo hướng dẫn bác sĩ."
+  },
+  "dishes": [
+    {
+      "id": "dm-yen-mach-trung-rau",
+      "title": "Cháo Yến Mạch Trứng Gà & Rau Cải Xanh",
+      "regionLabel": "3 miền",
+      "typeLabel": "Bữa sáng",
+      "cookTime": 10,
+      "costLabel": "~22k",
+      "calories": 285,
+      "protein": "16g",
+      "thirdVal": "GI ~52",
+      "thirdLabel": "Chỉ số GI",
+      "badges": ["No lâu 4 tiếng", "Giàu Beta-glucan", "10 phút xong"],
+      "summary": "Bữa sáng mặn ấm bụng nấu trong 10 phút, cực giàu chất xơ hòa tan Beta-glucan giúp đường huyết buổi sáng ổn định tuyệt đối.",
+      "ingredientsMain": [
+        "45g yến mạch cán dẹt (nguyên hạt)",
+        "1 quả trứng gà ta",
+        "100g cải ngọt hoặc cải bó xôi thái nhỏ"
+      ],
+      "ingredientsSide": [
+        "350ml nước lọc, 1 lát gừng đập dập",
+        "1/2 thìa cà phê dầu ô-liu, hành lá, chút tiêu"
+      ],
+      "steps": [
+        "Đun sôi 350ml nước với lát gừng, thả yến mạch vào nấu nhỏ lửa 4 phút.",
+        "Đập trứng gà vào khuấy nhẹ hoặc chần nguyên quả tùy thích.",
+        "Cho rau cải thái nhỏ vào nấu thêm 1.5 phút cho rau chín xanh.",
+        "Tắt bếp, nêm nhạt, thêm 1/2 thìa dầu ô-liu và tiêu thơm."
+      ],
+      "catNote": "Cháo yến mạch mặn dễ ăn hơn nhiều so với yến mạch ngọt và giúp bạn no êm tới tận trưa mà không hề tụt năng lượng!"
+    },
+    {
+      "id": "dm-uc-ga-bong-cai",
+      "title": "Ức Gà Áp Chảo Chanh Tiêu & Bông Cải Xanh",
+      "regionLabel": "3 miền",
+      "typeLabel": "Món mặn",
+      "cookTime": 20,
+      "costLabel": "~50k",
+      "calories": 310,
+      "protein": "36g",
+      "thirdVal": "GI Thấp",
+      "thirdLabel": "Chỉ số GI",
+      "badges": ["Không đường", "Giàu đạm nạc", "Ăn rau trước"],
+      "summary": "Đĩa ăn chuẩn quy tắc 1/2 rau xanh + 1/4 đạm nạc giúp no bền, bảo vệ cơ bắp và ổn định đường huyết sau ăn.",
+      "ingredientsMain": [
+        "200g ức gà bỏ da cắt lát vừa",
+        "200g bông cải xanh, 100g đậu bắp tươi",
+        "2 tép tỏi băm, 1/2 quả chanh"
+      ],
+      "ingredientsSide": [
+        "1 thìa cà phê dầu ô-liu",
+        "1 thìa cà phê nước tương giảm muối, tiêu đen"
+      ],
+      "steps": [
+        "Ướp ức gà với tỏi băm, tiêu đen và nước tương nhạt 10 phút.",
+        "Luộc bông cải xanh và đậu bắp 3–4 phút cho chín giòn.",
+        "Áp chảo ức gà với 1 thìa cà phê dầu ô-liu mỗi mặt 3 phút lửa vừa.",
+        "Vắt chanh tươi lên gà, ăn bông cải và đậu bắp trước rồi mới ăn gà và cơm gạo lứt."
+      ],
+      "catNote": "Đừng quên ăn đĩa đậu bắp và bông cải xanh trước 5 phút — mẹo nhỏ nhưng giúp chỉ số đường sau ăn đẹp hơn hẳn!"
+    },
+    {
+      "id": "dm-canh-muop-dang-moc-nhi",
+      "title": "Canh Mướp Đắng Nhồi Thịt Nạc & Nấm Mèo",
+      "regionLabel": "Miền Trung",
+      "typeLabel": "Món canh",
+      "cookTime": 25,
+      "costLabel": "~48k",
+      "calories": 215,
+      "protein": "20g",
+      "thirdVal": "GI ~15",
+      "thirdLabel": "Chỉ số GI",
+      "badges": ["Hỗ trợ đường huyết", "Giàu chất xơ", "Thanh mát"],
+      "summary": "Món canh truyền thống có mướp đắng và mộc nhĩ giúp làm chậm hấp thu đường và hỗ trợ giảm mỡ máu đi kèm.",
+      "ingredientsMain": [
+        "2 trái mướp đắng cắt khúc, cạo sạch màng trắng bên trong",
+        "120g thịt nạc vai xay (hoặc ức gà xay)",
+        "15g mộc nhĩ ngâm nở băm nhỏ"
+      ],
+      "ingredientsSide": [
+        "Hành tím băm, hành ngò, chút tiêu",
+        "1/2 thìa cà phê muối nhạt"
+      ],
+      "steps": [
+        "Trộn thịt xay với mộc nhĩ, hành tím và chút tiêu nhạt.",
+        "Nhồi nhân vừa tay vào từng khúc mướp đắng.",
+        "Hầm nhỏ lửa với 800ml nước khoảng 18–20 phút cho mướp mềm dịu đắng.",
+        "Nêm nhạt, rắc hành ngò và dùng nóng."
+      ],
+      "catNote": "Cạo sạch lớp màng trắng bên trong ruột mướp đắng sẽ giúp canh dịu đắng rất nhiều, cả nhà ai cũng ăn được!"
+    },
+    {
+      "id": "dm-goi-cuon-gao-lut",
+      "title": "Gỏi Cuốn Gạo Lứt Ức Gà & Sốt Mè Sữa Chua",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Bữa nhẹ",
+      "cookTime": 18,
+      "costLabel": "~40k",
+      "calories": 230,
+      "protein": "22g",
+      "thirdVal": "GI ~45",
+      "thirdLabel": "Chỉ số GI",
+      "badges": ["Ngập rau xanh", "Không đường chấm", "Mát lành"],
+      "summary": "Bánh tráng gạo lứt cuốn ngập xà lách, dưa leo, ức gà luộc và chấm sốt sữa chua không đường mè rang siêu cuốn.",
+      "ingredientsMain": [
+        "Bánh tráng gạo lứt, 150g ức gà luộc thái lát",
+        "Xà lách, dưa leo, cà rốt, rau thơm thật nhiều",
+        "40g bún gạo lứt (giảm 1/2 so với bình thường)"
+      ],
+      "ingredientsSide": [
+        "Sốt: 2 thìa sữa chua không đường + 1 thìa mè rang xay + chanh + xíu nước tương nhạt"
+      ],
+      "steps": [
+        "Luộc ức gà với gừng, để nguội thái lát mỏng.",
+        "Nhúng nhẹ bánh tráng gạo lứt, xếp lớp rau xanh thật dày, thêm ức gà và ít bún rồi cuốn chặt.",
+        "Khuấy đều hỗn hợp sốt sữa chua mè rang thay cho nước chấm ngọt nhiều đường."
+      ],
+      "catNote": "Đổi nước chấm ngọt sang sốt sữa chua không đường mè rang vừa béo bùi thơm lừng lại không làm nhảy đường huyết!"
+    }
+  ]
+}

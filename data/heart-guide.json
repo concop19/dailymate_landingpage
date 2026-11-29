@@ -1,0 +1,286 @@
+{
+  "slug": "tim-mach",
+  "pageTitle": "Chế Độ Dinh Dưỡng Tim Mạch & Mỡ Máu",
+  "eyebrow": "Cẩm nang Bảo vệ Tim Mạch & Giảm LDL · Nấu Ăn Cùng Mèo",
+  "heroHeadline": "Nuôi dưỡng <span class=\"title-accent\">Trái Tim Khỏe</span> & mạch máu sạch",
+  "heroLead": "Giảm mỡ máu xấu (LDL & Triglyceride) không cần cắt hết chất béo — bí quyết nằm ở việc đổi sang <strong>Omega-3 từ cá béo</strong>, <strong>dầu thực vật tốt</strong> và thật nhiều <strong>chất xơ hòa tan</strong> giúp quét sạch Cholesterol.",
+  "heroImage": "assets/images/heart-hero-meal.jpg",
+  "heroImageAlt": "Mâm cơm tốt cho tim mạch gồm cá hồi áp chảo măng tây, súp yến mạch nấm và trà xanh",
+  "heroTagLeft": { "icon": "assets/images/icon-budget.webp", "text": "Giàu Omega-3 & Xơ" },
+  "heroTagRight": { "icon": "assets/images/icon-diet.webp", "text": "Giảm mỡ bão hòa" },
+  "quickPills": [
+    "🐟 2–3 bữa cá béo/tuần",
+    "🍄 Tăng nấm, mộc nhĩ, yến mạch",
+    "🚫 Nói không với Trans fat & da mỡ"
+  ],
+  "mascotQuotes": [
+    "Chất xơ hòa tan trong yến mạch, đậu bắp và nấm hương giống như 'chiếc chổi nhỏ' quét mỡ xấu ra khỏi cơ thể đó! 🧹",
+    "Mỗi tuần 2 bữa cá hồi, cá thu hoặc cá trích hấp là món quà tuyệt vời nhất cho trái tim nha sen ơi~ 🐟",
+    "Khi ăn thịt gà, nhớ bỏ lớp da và đổi từ chiên ngập dầu sang áp chảo 1 thìa dầu ô-liu nhé!",
+    "Tỏi đập dập để ngoài không khí 10 phút trước khi nấu giúp kích hoạt tối đa hoạt chất Allicin tốt cho mạch máu!",
+    "Bụng gọn hơn một chút, đi bộ đều 30 phút/ngày là chỉ số mỡ máu cải thiện rõ rệt luôn! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "Rối loạn mỡ máu liên quan gì đến bệnh tim mạch?",
+      "answer": "Khi Cholesterol xấu (LDL) và Triglyceride tăng cao kéo dài, chúng bám vào thành động mạch tạo thành mảng xơ vữa làm hẹp lòng mạch — nguyên nhân hàng đầu gây bệnh mạch vành, nhồi máu cơ tim và đột quỵ."
+    },
+    {
+      "question": "Phân biệt nhanh Chất béo Tốt và Chất béo Xấu?",
+      "answer": "Chất béo tốt (Omega-3 trong cá béo, dầu ô-liu, quả bơ, hạt óc chó) giúp tăng Cholesterol tốt (HDL) và bảo vệ tim. Chất béo xấu (mỡ động vật, da gà vịt, nội tạng, đồ chiên đi chiên lại chứa Trans fat) làm tăng mạnh LDL."
+    },
+    {
+      "question": "Vì sao chất xơ hòa tan lại giúp hạ Cholesterol tự nhiên?",
+      "answer": "Chất xơ hòa tan (có nhiều trong yến mạch, đậu bắp, nấm đông cô, mộc nhĩ, táo, đậu lăng) liên kết với axit mật và cholesterol trong đường ruột, giúp đào thải chúng ra ngoài trước khi ngấm vào máu."
+    },
+    {
+      "question": "Những ai cần đặc biệt quan tâm thực đơn tim mạch?",
+      "answer": "Người có chỉ số LDL-C hoặc Triglyceride cao, gan nhiễm mỡ, người trung niên và cao tuổi, người hút thuốc lá, ít vận động hoặc có kèm cao huyết áp – tiểu đường."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/heart-hero-meal.jpg",
+    "imageAlt": "Minh họa bữa ăn giàu Omega-3 và ít dầu mỡ bảo vệ tim mạch",
+    "chip": "❤️ 3 bước nấu ăn 'Sạch mạch máu' từ Bếp Mèo",
+    "title": "Thay đổi nhỏ trong cách chế biến giúp giảm 50% chất béo xấu",
+    "steps": [
+      {
+        "step": "Bước 1",
+        "title": "Lọc bỏ mỡ nhìn thấy & da gia cầm",
+        "desc": "Loại bỏ da gà vịt, mỡ ba chỉ, óc, nội tạng trước khi nấu; chuyển sang thịt nạc, cá và đậu phụ."
+      },
+      {
+        "step": "Bước 2",
+        "title": "Đổi chiên ngập dầu sang hấp, luộc, áp chảo",
+        "desc": "Sử dụng chảo chống dính hoặc nồi chiên không dầu, chỉ dùng 1 thìa cà phê dầu ô-liu/dầu đậu nành thay vì dùng lại dầu chiên cũ."
+      },
+      {
+        "step": "Bước 3",
+        "title": "Thêm 1 món giàu chất xơ hòa tan mỗi ngày",
+        "desc": "Yến mạch buổi sáng, mộc nhĩ/nấm đông cô trong món mặn, hoặc đậu bắp luộc giúp 'khóa' và thải bớt mỡ xấu."
+      }
+    ]
+  },
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Ăn cá béo giàu Omega-3 2–3 bữa/tuần",
+      "desc": "Cá hồi, cá thu, cá trích, cá basa giúp hạ Triglyceride và giảm nguy cơ tạo cục máu đông."
+    },
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Tăng mạnh chất xơ hòa tan",
+      "desc": "Ưu tiên yến mạch, gạo lứt, đậu phụ, nấm đông cô, mộc nhĩ, đậu bắp, táo và các loại đậu hạt."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Nói không với Trans fat & nội tạng",
+      "desc": "Tránh đồ ăn nhanh, bánh quy kem công nghiệp, đồ chiên rán ngoài hàng, óc heo, gan và lòng."
+    },
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Giảm đường ngọt để hạ Triglyceride",
+      "desc": "Ít người biết đường tinh luyện và nước ngọt làm tăng Triglyceride (mỡ trung tính) rất mạnh."
+    },
+    {
+      "icon": "assets/images/icon-budget.webp",
+      "title": "Dùng dầu thực vật lành mạnh đúng cách",
+      "desc": "Ưu tiên dầu ô-liu, dầu hạt cải, dầu đậu nành, dầu mè; không đun dầu bốc khói cháy."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Tập Cardio nhẹ 150 phút/tuần",
+      "desc": "Đi bộ nhanh, đạp xe hoặc bơi 30 phút × 5 ngày/tuần giúp tăng rõ rệt Cholesterol tốt (HDL)."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Thực phẩm dễ làm tăng Mỡ máu xấu (Cần hạn chế)",
+      "note": "Hạn chế các thực phẩm giàu chất béo bão hòa, Trans fat và đường tinh luyện để bảo vệ động mạch vành.",
+      "items": [
+        { "name": "Nội tạng, óc heo, lòng đỏ ăn nhiều", "metric": "Cholesterol rất cao", "tag": "Tăng LDL mạnh", "tip": "Tránh óc, gan, lòng; trứng nên giới hạn 2–3 lòng đỏ/tuần." },
+        { "name": "Thịt ba chỉ mỡ / Da gà vịt / Mỡ heo", "metric": "Chất béo bão hòa cao", "tag": "Dễ gây xơ vữa", "tip": "Đổi sang thịt thăn nạc, ức gà bỏ da và cá." },
+        { "name": "Đồ chiên ngập dầu / Quẩy / Gà rán", "metric": "Dầu chiên đi chiên lại", "tag": "Chứa Trans fat", "tip": "Trans fat vừa tăng LDL xấu vừa làm tụt HDL tốt." },
+        { "name": "Bánh ngọt kem bơ / Bánh quy công nghiệp", "metric": "Bơ thực vật + Đường", "tag": "Hại mạch máu", "tip": "Thay bằng trái cây tươi hoặc hạt óc chó rang mộc." },
+        { "name": "Nước cốt dừa đặc / Chè ngọt béo", "metric": "Chất béo bão hòa + Đường", "tag": "Tăng Triglyceride", "tip": "Hạn chế các món cà ri béo đặc và chè nước cốt dừa." },
+        { "name": "Xúc xích / Thịt xông khói / Pate", "metric": "Mỡ ẩn + Muối cao", "tag": "Gánh nặng cho tim", "tip": "Chọn thực phẩm tươi tự nấu tại nhà." },
+        { "name": "Trà sữa / Nước ngọt có gas", "metric": "Đường tinh luyện cao", "tag": "Tăng mỡ máu & gan", "tip": "Đổi sang trà xanh ấm không đường hoặc nước lọc." },
+        { "name": "Rượu bia thường xuyên", "metric": "Tăng mạnh Triglyceride", "tag": "Hại cơ tim", "tip": "Hạn chế tối đa đồ uống có cồn." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Thực phẩm 'Vàng' bảo vệ Tim Mạch (Nên ưu tiên)",
+      "note": "Giàu Omega-3, chất xơ hòa tan Beta-glucan và chất chống oxy hóa giúp mạch máu thông thoáng.",
+      "items": [
+        { "name": "Cá hồi / Cá thu / Cá trích", "metric": "Giàu EPA & DHA (Omega-3)", "tag": "Hạ Triglyceride", "tip": "Áp chảo ít dầu hoặc hấp giữ trọn Omega-3 quý giá." },
+        { "name": "Yến mạch nguyên hạt", "metric": "Giàu Beta-glucan", "tag": "Quét Cholesterol", "tip": "1 bát yến mạch mỗi sáng hỗ trợ giảm LDL-C rõ rệt." },
+        { "name": "Nấm đông cô & Mộc nhĩ", "metric": "Beta-glucan + Chất xơ", "tag": "Sạch mạch máu", "tip": "Thêm vào món hấp, canh hoặc xào thanh đạm cực ngon." },
+        { "name": "Đậu phụ & Đậu nành", "metric": "Đạm thực vật · 0 Cholesterol", "tag": "Thay thế thịt đỏ", "tip": "Ăn 2–3 bữa đậu phụ mỗi tuần giúp giảm mỡ bão hòa đáng kể." },
+        { "name": "Hạt óc chó / Hạnh nhân / Hạt chia", "metric": "Omega-3 thực vật (ALA)", "tag": "Tăng HDL tốt", "tip": "15g hạt rang mộc không muối cho bữa phụ chiều." },
+        { "name": "Dầu ô-liu nguyên chất / Quả bơ", "metric": "Chất béo đơn không bão hòa", "tag": "Bảo vệ động mạch", "tip": "Dùng trộn salad hoặc rưới nhẹ lên món hấp/luộc." },
+        { "name": "Măng tây / Bông cải xanh / Đậu bắp", "metric": "Folate + Chất xơ hòa tan", "tag": "Chống viêm mạch", "tip": "Luộc hoặc áp chảo nhanh để giữ trọn vitamin." },
+        { "name": "Trà xanh nguyên lá không đường", "metric": "Giàu Catechin (EGCG)", "tag": "Chống oxy hóa", "tip": "Uống 1–2 tách ấm buổi sáng/đầu chiều rất tốt cho tim." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "Thực đơn tham khảo 1 ngày bảo vệ Tim Mạch & Mỡ Máu (~1600 kcal)",
+    "meta": "Giàu Omega-3, chất xơ hòa tan & đạm thực vật · Giảm tối đa chất béo bão hòa và đường tinh luyện",
+    "rows": [
+      {
+        "meal": "Bữa sáng: Cháo yến mạch nấm đông cô & trà xanh ấm",
+        "items": [
+          { "food": "Yến mạch cán dẹt: 50g · Nấm đông cô tươi: 50g · Thịt gà xé: 30g", "unit": "1 bát nóng thơm ngon" },
+          { "food": "Trà xanh ấm không đường", "unit": "1 tách nhỏ" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ sáng: Táo tươi nguyên vỏ",
+        "items": [
+          { "food": "Táo tươi rửa sạch ăn cả vỏ (giàu Pectin): 150g", "unit": "1 quả nhỏ" }
+        ]
+      },
+      {
+        "meal": "Bữa trưa: Cơm gạo lứt, cá hồi áp chảo măng tây, canh cải bó xôi",
+        "items": [
+          { "food": "Gạo lứt: 65g gạo", "unit": "2/3 bát cơm" },
+          { "food": "Cá hồi áp chảo măng tây cà chua bi: 120g cá + 120g măng tây", "unit": "1 phần đầy đủ" },
+          { "food": "Canh cải bó xôi nấu nấm: 120g rau", "unit": "1 bát con" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ chiều: Hạt óc chó & sữa đậu nành không đường",
+        "items": [
+          { "food": "Hạt óc chó rang mộc: 15g · Sữa đậu nành không đường: 180ml", "unit": "4–5 nửa hạt + 1 cốc" }
+        ]
+      },
+      {
+        "meal": "Bữa tối: Cơm, đậu phụ hấp nấm đông cô, cải thìa luộc, bưởi tươi",
+        "items": [
+          { "food": "Gạo tẻ trộn lứt: 60g", "unit": "2/3 bát cơm" },
+          { "food": "Đậu phụ hấp nấm đông cô & mộc nhĩ: 150g đậu + 60g nấm", "unit": "1 đĩa vừa" },
+          { "food": "Cải thìa luộc rưới dầu ô-liu: 180g", "unit": "1 đĩa đầy" },
+          { "food": "Bưởi tươi: 120g", "unit": "2 múi" }
+        ]
+      }
+    ],
+    "stageNote": "Lưu ý y khoa: Nếu đang dùng thuốc hạ mỡ máu (Statin) hoặc thuốc chống đông máu (Warfarin), hãy hỏi bác sĩ trước khi ăn nhiều bưởi chùm (grapefruit) hoặc thay đổi đột ngột lượng rau xanh giàu Vitamin K."
+  },
+  "dishes": [
+    {
+      "id": "tm-ca-hoi-mang-tay",
+      "title": "Cá Hồi Áp Chảo Măng Tây & Cà Chua Bi",
+      "regionLabel": "3 miền",
+      "typeLabel": "Món mặn",
+      "cookTime": 18,
+      "costLabel": "~105k",
+      "calories": 350,
+      "protein": "31g",
+      "thirdVal": "Giàu Omega-3",
+      "thirdLabel": "Chất béo tốt",
+      "badges": ["Tốt tim mạch", "Ít dầu mỡ", "18 phút xong"],
+      "summary": "Phi lê cá hồi áp chảo mặt da giòn tự tiết mỡ tốt, ăn kèm măng tây và cà chua bi giàu Folate giúp sạch mạch máu.",
+      "ingredientsMain": [
+        "180g phi lê cá hồi tươi thấm khô",
+        "150g măng tây non, 100g cà chua bi cắt đôi",
+        "2 tép tỏi đập dập, 1 lát chanh"
+      ],
+      "ingredientsSide": [
+        "1/2 thìa cà phê dầu ô-liu",
+        "Chút muối nhạt, tiêu đen, thì là"
+      ],
+      "steps": [
+        "Thấm khô cá hồi, rắc nhẹ tiêu đen và chút muối nhạt 2 mặt.",
+        "Áp chảo mặt da trước 3 phút cho vàng giòn, lật áp thêm 2 phút.",
+        "Cho măng tây và cà chua bi vào chảo đảo nhanh 2 phút cùng tỏi.",
+        "Vắt chanh tươi và dùng nóng cùng cơm gạo lứt."
+      ],
+      "catNote": "Bản thân cá hồi đã giàu dầu cá Omega-3 tự nhiên nên bạn gần như không cần thêm dầu ăn khi áp chảo đâu nha!"
+    },
+    {
+      "id": "tm-dau-phu-nam-dong-co",
+      "title": "Đậu Phụ Hấp Nấm Đông Cô & Cải Thìa",
+      "regionLabel": "Miền Trung",
+      "typeLabel": "Chay / Nhẹ",
+      "cookTime": 20,
+      "costLabel": "~32k",
+      "calories": 195,
+      "protein": "15g",
+      "thirdVal": "0 Cholesterol",
+      "thirdLabel": "Cholesterol",
+      "badges": ["Đạm thực vật", "Giàu Beta-glucan", "Thanh đạm"],
+      "summary": "Đậu phụ mềm mịn phủ sốt nấm đông cô thơm dịu, hoàn toàn không Cholesterol và hỗ trợ hạ LDL tự nhiên.",
+      "ingredientsMain": [
+        "2 bìa đậu phụ trắng mềm",
+        "100g nấm đông cô tươi cắt lát, 200g cải thìa"
+      ],
+      "ingredientsSide": [
+        "1 thìa canh nước tương giảm muối, 1 thìa cà phê dầu mè",
+        "1 lát gừng băm, 1/2 thìa cà phê bột năng pha loãng"
+      ],
+      "steps": [
+        "Hấp cách thủy đậu phụ 8 phút; luộc cải thìa 2 phút xếp quanh đĩa.",
+        "Xào nhanh nấm đông cô với gừng, thêm nước tương nhạt, 50ml nước lọc và chút bột năng sánh nhẹ.",
+        "Rưới sốt nấm nóng lên đậu phụ, thêm vài giọt dầu mè và dùng ngay."
+      ],
+      "catNote": "Thay 2–3 bữa thịt đỏ mỗi tuần bằng đậu phụ và nấm đông cô là bước tiến lớn giúp chỉ số mỡ máu đẹp hẳn lên!"
+    },
+    {
+      "id": "tm-chao-yen-mach-nam",
+      "title": "Súp Yến Mạch Nấm Đông Cô & Ức Gà Xé",
+      "regionLabel": "3 miền",
+      "typeLabel": "Bữa sáng",
+      "cookTime": 15,
+      "costLabel": "~28k",
+      "calories": 265,
+      "protein": "19g",
+      "thirdVal": "Giàu Xơ hòa tan",
+      "thirdLabel": "Beta-glucan",
+      "badges": ["Quét mỡ xấu", "Ấm bụng", "No lâu"],
+      "summary": "Sự kết hợp hoàn hảo giữa hai nguồn Beta-glucan hàng đầu là yến mạch và nấm đông cô cho bữa sáng khỏe tim.",
+      "ingredientsMain": [
+        "50g yến mạch cán dẹt",
+        "50g nấm đông cô tươi thái mỏng",
+        "50g ức gà luộc xé sợi"
+      ],
+      "ingredientsSide": [
+        "400ml nước lọc, 1 lát gừng",
+        "Hành ngò, 1/2 thìa cà phê dầu ô-liu, chút tiêu"
+      ],
+      "steps": [
+        "Đun sôi nước với gừng và nấm đông cô khoảng 4 phút.",
+        "Cho yến mạch vào khuấy nhẹ nấu thêm 4 phút cho sánh mịn.",
+        "Thả ức gà xé vào đảo đều, nêm nhạt, tắt bếp rắc hành ngò và dầu ô-liu."
+      ],
+      "catNote": "Bắt đầu ngày mới với một bát yến mạch nấm nóng ấm vừa nhẹ dạ dày vừa bảo vệ mạch máu suốt cả ngày!"
+    },
+    {
+      "id": "tm-dau-bap-luoc-sot-me",
+      "title": "Đậu Bắp Luộc Giòn Sốt Mè Rang Dầu Ô-liu",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Rau củ",
+      "cookTime": 10,
+      "costLabel": "~18k",
+      "calories": 115,
+      "protein": "4g",
+      "thirdVal": "Rất giàu xơ",
+      "thirdLabel": "Chất xơ hòa tan",
+      "badges": ["10 phút xong", "0 Cholesterol", "Chất béo tốt"],
+      "summary": "Đậu bắp luộc vừa chín tới giữ nguyên độ giòn ngọt và chất nhầy xơ hòa tan, chấm sốt mè rang thơm bùi.",
+      "ingredientsMain": [
+        "250g đậu bắp non rửa sạch, giữ nguyên cuống khi luộc",
+        "1 thìa canh mè trắng rang thơm"
+      ],
+      "ingredientsSide": [
+        "1 thìa cà phê dầu ô-liu, 1 thìa cà phê nước tương giảm muối",
+        "1 thìa cà phê nước cốt chanh, 1 tép tỏi băm"
+      ],
+      "steps": [
+        "Đun sôi nước, thả đậu bắp nguyên trái vào luộc 3 phút rồi vớt ra ngâm nhanh nước mát cho xanh giòn.",
+        "Cắt bỏ cuống, xếp ra đĩa.",
+        "Khuấy đều mè rang, dầu ô-liu, nước tương nhạt, chanh và tỏi làm sốt rưới."
+      ],
+      "catNote": "Mẹo giữ đậu bắp không bị nhớt quá nhiều là để nguyên cuống khi luộc, ăn xong mới cắt nhé!"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "slug": "cao-huyet-ap",
+  "pageTitle": "Chế Độ Dinh Dưỡng Người Cao Huyết Áp",
+  "eyebrow": "Cẩm nang DASH Việt hóa · Nấu Ăn Cùng Mèo",
+  "heroHeadline": "Giữ <span class=\"title-accent\">Huyết Áp Êm Ru</span> từ căn bếp ít muối",
+  "heroLead": "Áp dụng tinh thần chế độ ăn <strong>DASH</strong> vào mâm cơm Việt: giảm muối xuống <strong>dưới 5g/ngày</strong>, tăng rau củ giàu Kali – Magie tự nhiên và đánh thức vị ngon bằng gừng, sả, chanh, tỏi.",
+  "heroImage": "assets/images/hypertension-hero-meal.jpg",
+  "heroImageAlt": "Mâm cơm Việt ít muối theo chế độ ăn DASH với cá hấp gừng chanh và canh cải bó xôi",
+  "heroTagLeft": { "icon": "assets/images/icon-diet.webp", "text": "Chuẩn DASH Việt hóa" },
+  "heroTagRight": { "icon": "assets/images/icon-taste.webp", "text": "Muối < 5g/ngày" },
+  "quickPills": [
+    "🧂 Dưới 1 thìa cà phê muối/ngày",
+    "🥬 Tăng Kali từ rau xanh & cá",
+    "🍋 Dùng chanh, gừng, tỏi thay muối"
+  ],
+  "mascotQuotes": [
+    "Chỉ cần giảm 1/2 thìa nước mắm mỗi bữa, mạch máu đã cảm ơn bạn rối rít rồi đó! 💛",
+    "Bí kíp ăn nhạt không ngán: vắt thêm lát chanh tươi, thêm gừng sợi, sả băm và rau thơm nha sen ơi~ 🍋",
+    "Cải bó xôi, bí đỏ, cà chua, chuối và cá hấp cực giàu Kali giúp cân bằng lại lượng Natri trong cơ thể!",
+    "Cẩn thận 'muối ẩn' trong dưa cà muối, cá khô, mì gói và nước dùng phở quán nhé meo!",
+    "Đo huyết áp đều đặn vào cùng khung giờ sáng – tối và đi bộ 30 phút mỗi ngày nha! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "Tăng huyết áp là gì và vì sao gọi là 'kẻ giết người thầm lặng'?",
+      "answer": "Tăng huyết áp là khi áp lực máu tác động lên thành động mạch thường xuyên ở mức cao (≥ 140/90 mmHg). Nhiều người không hề có triệu chứng rõ ràng cho đến khi xảy ra biến chứng ở tim, não (đột quỵ) hoặc thận."
+    },
+    {
+      "question": "Vì sao ăn mặn lại làm huyết áp tăng vọt?",
+      "answer": "Natri trong muối có tính hút và giữ nước trong lòng mạch. Khi ăn quá mặn, thể tích máu tăng lên khiến tim phải bơm mạnh hơn và áp lực lên thành mạch tăng cao liên tục."
+    },
+    {
+      "question": "Chế độ ăn DASH là gì mà được bác sĩ tim mạch khuyên dùng?",
+      "answer": "DASH (Dietary Approaches to Stop Hypertension) là chế độ ăn giảm Natri, giàu rau xanh, trái cây, ngũ cốc nguyên hạt, cá, thịt gia cầm nạc và các loại hạt — giàu Kali, Canxi, Magie giúp thư giãn thành mạch máu tự nhiên."
+    },
+    {
+      "question": "Bao nhiêu muối mỗi ngày là an toàn cho người cao huyết áp?",
+      "answer": "Tổ chức Y tế Thế giới (WHO) khuyến nghị dưới 5g muối/ngày (tương đương chưa tới 1 thìa cà phê gạt) — bao gồm cả muối trong nước mắm, hạt nêm, nước tương và đồ ăn chế biến sẵn."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/hypertension-hero-meal.jpg",
+    "imageAlt": "Minh họa món ăn ít muối dùng gia vị tự nhiên tốt cho huyết áp",
+    "chip": "🍋 Nghệ thuật nêm nhạt mà vẫn cực ngon",
+    "title": "3 bước 'cai mặn' nhẹ nhàng trong 2 tuần từ Bếp Mèo",
+    "steps": [
+      {
+        "step": "Bước 1",
+        "title": "Đánh thức vị giác bằng gia vị thơm tự nhiên",
+        "desc": "Tăng gừng, tỏi, sả, hành tím nướng, tiêu, thì là, húng quế và vị chua dịu từ chanh/me để món ăn dậy hương mà không cần mặn."
+      },
+      {
+        "step": "Bước 2",
+        "title": "Cất lọ nước mắm chấm trên bàn ăn",
+        "desc": "Thói quen chấm ngập nước mắm mặn khiến lượng muối tăng gấp đôi. Nếu chấm, hãy pha loãng với nước ấm, chanh và tỏi ớt nhẹ."
+      },
+      {
+        "step": "Bước 3",
+        "title": "Giảm mặn từ từ 20–30% mỗi tuần",
+        "desc": "Vị giác con người thích nghi rất nhanh: chỉ sau 14 ngày nêm nhạt dần, bạn sẽ cảm nhận rõ vị ngọt tự nhiên của rau củ và cá tươi."
+      }
+    ]
+  },
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Giảm tổng muối < 5g/ngày",
+      "desc": "Ưu tiên nấu cơm nhà để kiểm soát chính xác lượng nước mắm, muối, hạt nêm thay vì ăn đồ quán quá đậm."
+    },
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Tăng rau củ giàu Kali & Magie",
+      "desc": "Ăn 400–500g rau quả mỗi ngày (cải bó xôi, rau ngót, bí đỏ, cà chua, chuối, bơ) giúp đào thải bớt Natri dư."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Tránh dưa cà muối & đồ đóng hộp",
+      "desc": "Dưa muối, cá khô, mắm tôm, thịt nguội, xúc xích và mì gói chứa lượng Natri ẩn cao gấp nhiều lần nhu cầu."
+    },
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Ăn cá giàu Omega-3 2–3 bữa/tuần",
+      "desc": "Cá thu, cá hồi, cá basa hấp giúp mềm dẻo mạch máu và giảm viêm thành mạch."
+    },
+    {
+      "icon": "assets/images/icon-reminder.webp",
+      "title": "Hạn chế rượu bia & cà phê đặc",
+      "desc": "Uống nhiều rượu bia và caffein mạnh dễ làm co mạch và gây dao động huyết áp đột ngột."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Ngủ đủ giấc & vận động 30 phút/ngày",
+      "desc": "Đi bộ nhanh, yoga, thở sâu giảm căng thẳng kết hợp uống thuốc huyết áp đều đặn đúng giờ."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Thực phẩm chứa nhiều 'Muối ẩn' (Cần hạn chế)",
+      "note": "Chỉ cần 1 bữa ăn chứa các món dưới đây có thể vượt quá định mức 2000mg Natri (5g muối) của cả ngày.",
+      "items": [
+        { "name": "Mắm tôm / Nước mắm mặn / Mắm nêm", "metric": "Natri ~7.000–9.000 mg/100g", "tag": "Siêu mặn", "tip": "Chỉ dùng lượng thật nhỏ để nêm, tránh chấm trực tiếp quá nhiều." },
+        { "name": "Mì ăn liền (1 gói kèm súp)", "metric": "Natri ~1.500–2.000 mg/gói", "tag": "Bằng cả ngày muối", "tip": "Nếu bất đắc dĩ phải ăn, chỉ dùng 1/3 gói gia vị và thêm nhiều rau." },
+        { "name": "Dưa cải muối / Cà pháo muối", "metric": "Natri ~1.200–1.800 mg/100g", "tag": "Giữ nước mạnh", "tip": "Thay bằng rau luộc tươi hoặc salad trộn dầu giấm nhẹ." },
+        { "name": "Cá khô / Tôm khô / Mắm chưng", "metric": "Natri ~1.500–3.000 mg/100g", "tag": "Huyết áp dễ vọt", "tip": "Ưu tiên cá tươi hấp gừng hoặc kho nhạt với thơm." },
+        { "name": "Xúc xích / Giò chả / Thịt nguội", "metric": "Natri ~900–1.400 mg/100g", "tag": "Muối + Chất béo xấu", "tip": "Thay bằng thịt nạc luộc, ức gà hoặc trứng." },
+        { "name": "Nước dùng bún phở ngoài quán", "metric": "Natri ~1.200–1.800 mg/tô", "tag": "Muối ẩn từ hạt nêm", "tip": "Ăn bún phở quán nên hạn chế húp hết nước dùng." },
+        { "name": "Rượu bia & đồ uống có cồn", "metric": "Gây tăng nhịp tim & huyết áp", "tag": "Giảm hiệu quả thuốc", "tip": "Thay bằng nước lọc, trà hoa cúc hoặc nước vối ấm." },
+        { "name": "Đồ chiên ngập dầu / Mỡ động vật", "metric": "Tăng xơ vữa mạch máu", "tag": "Hại tim & mạch", "tip": "Dùng nồi chiên không dầu hoặc hấp/luộc thanh nhẹ." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Thực phẩm giàu Kali – Magie hỗ trợ hạ áp (Nên ưu tiên)",
+      "note": "Lưu ý: Người cao huyết áp CÓ KÈM suy thận giai đoạn muộn cần hỏi bác sĩ về mức Kali phù hợp.",
+      "items": [
+        { "name": "Cải bó xôi (Rau chân vịt)", "metric": "Kali ~558 mg · Magie ~79 mg", "tag": "Vua giãn mạch", "tip": "Nấu canh với đậu phụ non siêu ngon và nhanh chỉ 10 phút." },
+        { "name": "Chuối chín / Quả bơ", "metric": "Kali ~358–485 mg/100g", "tag": "Cân bằng Natri", "tip": "1 quả chuối bữa phụ giúp bổ sung Kali tự nhiên cực tiện." },
+        { "name": "Cà chua chín / Bí đỏ", "metric": "Lycopene + Kali cao", "tag": "Bảo vệ thành mạch", "tip": "Nấu canh cà chua đậu phụ hoặc súp bí đỏ nhạt rất dễ ăn." },
+        { "name": "Cá thu / Cá hồi / Cá basa", "metric": "Giàu Omega-3", "tag": "Mềm dẻo mạch máu", "tip": "Hấp gừng sả chanh vừa thơm vừa không cần nêm nhiều muối." },
+        { "name": "Yến mạch & Gạo lứt", "metric": "Giàu chất xơ hòa tan", "tag": "Chuẩn DASH", "tip": "Giúp ổn định cả huyết áp lẫn mỡ máu." },
+        { "name": "Sữa chua ít béo không đường", "metric": "Giàu Canxi tự nhiên", "tag": "Hỗ trợ điều hòa áp", "tip": "1 hũ mỗi ngày giúp đủ Canxi cho thành mạch khỏe." },
+        { "name": "Tỏi tươi & Gừng", "metric": "Allicin tự nhiên", "tag": "Gia vị vàng", "tip": "Vừa tạo hương thơm hấp dẫn vừa hỗ trợ tuần hoàn máu." },
+        { "name": "Đậu nành / Đậu phụ / Hạt không muối", "metric": "Đạm thực vật + Magie", "tag": "Không Cholesterol", "tip": "Chọn hạt rang mộc hoàn toàn không tẩm muối." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "Thực đơn tham khảo 1 ngày chuẩn DASH Việt Nam (~1600 kcal)",
+    "meta": "Tổng muối < 4g/ngày · Giàu Kali, Magie, Canxi tự nhiên từ rau xanh, cá và sữa chua ít béo",
+    "rows": [
+      {
+        "meal": "Bữa sáng: Cháo yến mạch bí đỏ & sữa chua không đường",
+        "items": [
+          { "food": "Yến mạch: 45g · Bí đỏ: 100g · Thịt nạc băm: 30g", "unit": "1 bát nóng nêm nhạt" },
+          { "food": "Sữa chua ít béo không đường: 100g", "unit": "1 hũ nhỏ" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ sáng: Chuối chín tươi",
+        "items": [
+          { "food": "Chuối tiêu/chuối sứ chín: 100g", "unit": "1 quả vừa" }
+        ]
+      },
+      {
+        "meal": "Bữa trưa: Cơm gạo lứt trộn, cá basa hấp gừng sả chanh, canh cải bó xôi đậu phụ",
+        "items": [
+          { "food": "Gạo tẻ trộn gạo lứt: 70g", "unit": "1 miệng bát cơm" },
+          { "food": "Cá basa hấp gừng sả vắt chanh: 100g", "unit": "1 khúc vừa (nêm nhạt)" },
+          { "food": "Canh cải bó xôi đậu phụ non: 150g rau + 80g đậu", "unit": "1 bát lớn" },
+          { "food": "Cà chua bi & dưa leo ăn kèm: 100g", "unit": "1 đĩa nhỏ không chấm muối" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ chiều: Hạt rang mộc không muối & trà xanh ấm",
+        "items": [
+          { "food": "Hạt hạnh nhân / hạt điều rang mộc không muối: 15g", "unit": "1 nắm nhỏ" }
+        ]
+      },
+      {
+        "meal": "Bữa tối: Cơm, đậu phụ hấp nấm đông cô, cải thìa luộc, cam tươi",
+        "items": [
+          { "food": "Gạo tẻ: 65g", "unit": "2/3 bát cơm" },
+          { "food": "Đậu phụ hấp nấm đông cô sốt gừng nhạt: 120g đậu + 50g nấm", "unit": "1 đĩa vừa" },
+          { "food": "Cải thìa luộc: 180g", "unit": "1 đĩa đầy" },
+          { "food": "Cam tươi: 150g", "unit": "1 quả vừa" }
+        ]
+      }
+    ],
+    "stageNote": "Lưu ý quan trọng: Chế độ ăn DASH giúp hạ huyết áp rất bền vững nhưng KHÔNG thay thế thuốc huyết áp bác sĩ kê. Không tự ý ngừng thuốc khi thấy chỉ số đẹp hơn."
+  },
+  "dishes": [
+    {
+      "id": "ha-ca-basa-hap-gung-sa",
+      "title": "Cá Basa Hấp Gừng Sả & Chanh Tươi Ít Muối",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Món mặn",
+      "cookTime": 22,
+      "costLabel": "~55k",
+      "calories": 260,
+      "protein": "26g",
+      "thirdVal": "Giảm 50% muối",
+      "thirdLabel": "Độ mặn",
+      "badges": ["Giàu Omega-3", "Thơm sả chanh", "Không dầu chiên"],
+      "summary": "Hương sả đập dập, gừng sợi và chanh tươi khử tanh cá tuyệt đối, tạo vị ngon đậm đà mà gần như không cần nước mắm.",
+      "ingredientsMain": [
+        "300g cá basa cắt khoanh (bỏ bớt mỡ bụng)",
+        "2 cây sả đập dập, 1 củ gừng thái sợi",
+        "1/2 quả chanh tươi, thì là, hành lá"
+      ],
+      "ingredientsSide": [
+        "1/2 thìa canh nước mắm nhạt",
+        "1/2 thìa cà phê tiêu xay"
+      ],
+      "steps": [
+        "Lót sả đập dập và một nửa gừng sợi xuống đáy đĩa hấp.",
+        "Đặt cá lên trên, rưới 1/2 thìa nước mắm nhạt và tiêu xay.",
+        "Hấp cách thủy 15–18 phút cho cá chín mềm thơm lừng.",
+        "Rắc hành lá thì là, vắt nhẹ chanh tươi ngay trước khi thưởng thức."
+      ],
+      "catNote": "Chanh tươi vắt lên cá hấp tạo hiệu ứng vị giác đậm đà hơn hẳn — bí quyết cắt nửa lượng muối mà cả nhà vẫn khen ngon!"
+    },
+    {
+      "id": "ha-canh-cai-bo-xoi-dau-phu",
+      "title": "Canh Cải Bó Xôi Đậu Phụ Non Giàu Kali",
+      "regionLabel": "Miền Bắc",
+      "typeLabel": "Món canh",
+      "cookTime": 12,
+      "costLabel": "~28k",
+      "calories": 125,
+      "protein": "11g",
+      "thirdVal": "Giàu Kali",
+      "thirdLabel": "Khoáng chất",
+      "badges": ["Chuẩn DASH", "12 phút xong", "Thanh ngọt"],
+      "summary": "Canh rau chân vịt nấu nấm hương và đậu phụ non thanh nhẹ, bổ sung dồi dào Kali và Magie hỗ trợ giãn mạch.",
+      "ingredientsMain": [
+        "250g cải bó xôi rửa sạch cắt khúc",
+        "1 bìa đậu phụ non cắt vuông",
+        "4 tai nấm hương tươi thái lát"
+      ],
+      "ingredientsSide": [
+        "1 thìa cà phê dầu mè thơm",
+        "1/3 thìa cà phê muối nhạt"
+      ],
+      "steps": [
+        "Đun sôi 700ml nước cùng nấm hương tươi 5 phút để tạo nước dùng ngọt tự nhiên.",
+        "Thả đậu phụ non vào nấu nhẹ tay 2 phút.",
+        "Cho cải bó xôi vào đảo nhanh 1.5 phút cho rau vừa chín tới.",
+        "Nêm nhạt, thêm vài giọt dầu mè rồi tắt bếp."
+      ],
+      "catNote": "Nấm hương tươi là 'bột ngọt tự nhiên' 0% Natri giúp bát canh nhạt vẫn ngọt sâu cực kỳ dễ ăn!"
+    },
+    {
+      "id": "ha-ca-thu-kho-thom-nhat",
+      "title": "Cá Thu Kho Thơm (Dứa) Kiểu Trung Giảm Muối",
+      "regionLabel": "Miền Trung",
+      "typeLabel": "Món mặn",
+      "cookTime": 30,
+      "costLabel": "~80k",
+      "calories": 305,
+      "protein": "29g",
+      "thirdVal": "Giảm 40% muối",
+      "thirdLabel": "Độ mặn",
+      "badges": ["Giàu Omega-3", "Chua ngọt tự nhiên", "Đưa cơm"],
+      "summary": "Vị chua ngọt từ thơm chín và cà chua giúp cá thu kho miền Trung mềm thơm mà không cần kho mặn chát.",
+      "ingredientsMain": [
+        "300g cá thu cắt khoanh",
+        "1/4 quả thơm chín thái lát, 2 quả cà chua",
+        "1 củ nghệ tươi đập dập"
+      ],
+      "ingredientsSide": [
+        "1 thìa canh nước mắm nhạt",
+        "Hành tím, tỏi, 200ml nước lọc"
+      ],
+      "steps": [
+        "Áp chảo sơ cá thu trên chảo chống dính cho săn 2 mặt.",
+        "Xếp thơm, cà chua và nghệ dưới đáy nồi, đặt cá lên trên.",
+        "Pha 1 thìa nước mắm nhạt với 200ml nước lọc rưới đều, kho lửa nhỏ 20 phút.",
+        "Rắc hành lá và dùng kèm rau luộc."
+      ],
+      "catNote": "Thay một phần nước mắm bằng vị chua thanh của thơm và cà chua giúp người miền Trung vẫn có nồi cá kho đúng điệu mà an toàn huyết áp!"
+    },
+    {
+      "id": "ha-salad-ca-chua-bo",
+      "title": "Salad Cà Chua Bi, Quả Bơ & Dầu Ô-liu Chanh",
+      "regionLabel": "3 miền",
+      "typeLabel": "Món nhẹ",
+      "cookTime": 10,
+      "costLabel": "~35k",
+      "calories": 185,
+      "protein": "4g",
+      "thirdVal": "Siêu giàu Kali",
+      "thirdLabel": "Khoáng chất",
+      "badges": ["0 muối", "Giàu chất béo tốt", "Chống oxy hóa"],
+      "summary": "Đĩa salad tươi mát kết hợp quả bơ béo ngậy, cà chua bi giàu Lycopene và sốt chanh dầu ô-liu hoàn toàn không muối.",
+      "ingredientsMain": [
+        "1/2 quả bơ chín cắt hạt lựu",
+        "120g cà chua bi cắt đôi, 1/2 trái dưa leo",
+        "1 nắm xà lách giòn"
+      ],
+      "ingredientsSide": [
+        "1 thìa cà phê dầu ô-liu nguyên chất",
+        "Nước cốt 1/2 quả chanh, chút tiêu đen và rau mùi"
+      ],
+      "steps": [
+        "Rửa sạch rau quả, để ráo nước và cắt miếng vừa ăn.",
+        "Khuấy đều dầu ô-liu, nước cốt chanh và tiêu đen làm sốt.",
+        "Trộn nhẹ tay ngay trước khi ăn để giữ độ tươi giòn."
+      ],
+      "catNote": "Bơ và cà chua đều là bộ đôi giàu Kali và chất chống oxy hóa cực tốt cho độ đàn hồi của thành mạch máu!"
+    }
+  ]
+}

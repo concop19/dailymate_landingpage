@@ -1,0 +1,226 @@
+{
+  "pageTitle": "Thực Đơn Các Bữa Ăn Trong Ngày",
+  "mascotQuotes": [
+    "Không cần đau đầu nghĩ 'hôm nay ăn gì' nữa — Mèo ghép sẵn từng mâm cơm tròn vị cho bạn rồi nè! 🍱",
+    "Bấm chọn Bữa Sáng, Trưa, Tối hoặc lọc theo bệnh lý để lấy ngay danh sách đi chợ siêu gọn nha~ 🛒",
+    "Một mâm cơm khỏe luôn có đủ 4 màu sắc: Rau xanh · Đạm lành · Tinh bột chậm · Tráng miệng ít ngọt!",
+    "Bấm vào từng mâm cơm để mở danh sách nguyên liệu — đi chợ tick từng món khỏi sợ quên luôn! 🐾"
+  ],
+  "mealTrays": [
+    {
+      "id": "sang-mien-dong-than",
+      "mealTime": "breakfast",
+      "mealTimeLabel": "🌅 Bữa Sáng",
+      "title": "Bữa Sáng Nhẹ Thận: Miến Dong Thịt Băm & Trà Ấm",
+      "healthTags": ["kidney", "gout"],
+      "healthLabels": ["Bệnh Thận", "Bệnh Gout"],
+      "totalKcal": 365,
+      "prepTime": 15,
+      "cost": "~28k",
+      "courses": [
+        { "role": "Món chính", "name": "Miến dong (60g) nấu thịt thăn băm (25g) & giá đỗ nêm nhạt" },
+        { "role": "Thức uống", "name": "1 cốc nước lọc ấm hoặc trà thảo mộc nhẹ" }
+      ],
+      "whyGood": "Miến dong cung cấp năng lượng tốt nhưng hàm lượng đạm và Kali cực thấp, giúp khởi đầu ngày mới nhẹ bụng mà không tăng tải lọc cho thận.",
+      "shoppingList": ["60g miến dong nguyên chất", "25g thịt thăn heo nạc", "50g giá đỗ tươi", "Hành lá, hành tím", "1 thìa cà phê dầu ăn"]
+    },
+    {
+      "id": "sang-yen-mach-duong-huyet",
+      "mealTime": "breakfast",
+      "mealTimeLabel": "🌅 Bữa Sáng",
+      "title": "Bữa Sáng Ổn Định Đường & Tim: Cháo Yến Mạch Trứng Rau",
+      "healthTags": ["diabetes", "heart", "hypertension"],
+      "healthLabels": ["Đường huyết", "Tim mạch", "Cao huyết áp"],
+      "totalKcal": 310,
+      "prepTime": 12,
+      "cost": "~25k",
+      "courses": [
+        { "role": "Món chính", "name": "Cháo yến mạch cán dẹt (45g) nấu 1 trứng gà & cải xanh (100g)" },
+        { "role": "Thức uống", "name": "1 tách trà xanh ấm không đường" }
+      ],
+      "whyGood": "Chất xơ hòa tan Beta-glucan trong yến mạch giúp đường huyết buổi sáng lên êm và hỗ trợ quét bớt Cholesterol LDL.",
+      "shoppingList": ["45g yến mạch cán dẹt", "1 quả trứng gà", "100g cải ngọt hoặc cải bó xôi", "Gừng tươi, hành lá", "Dầu ô-liu"]
+    },
+    {
+      "id": "sang-xoi-lac-gout",
+      "mealTime": "breakfast",
+      "mealTimeLabel": "🌅 Bữa Sáng",
+      "title": "Bữa Sáng Chuẩn Viện Dinh Dưỡng (Gout): Xôi Lạc & Sữa Tươi",
+      "healthTags": ["gout", "family"],
+      "healthLabels": ["Bệnh Gout", "Cả gia đình"],
+      "totalKcal": 390,
+      "prepTime": 10,
+      "cost": "~25k",
+      "courses": [
+        { "role": "Món chính", "name": "Xôi lạc gọn phần (40g gạo nếp + 10g lạc hạt)" },
+        { "role": "Phụ sáng", "name": "200ml sữa tươi ít béo không đường" }
+      ],
+      "whyGood": "Trích đúng thực đơn mẫu 1600 kcal của Viện Dinh Dưỡng (TR-VDD-0013): hầu như không chứa nhân Purin, còn sữa tươi giúp hỗ trợ hạ Acid Uric.",
+      "shoppingList": ["40g gạo nếp", "10g lạc hạt", "1 hộp sữa tươi không đường 200ml"]
+    },
+    {
+      "id": "trua-mam-gout-chuan",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Bữa Trưa",
+      "title": "Mâm Trưa Cơm Bắc Cho Người Gout: Gà Rang · Cải Bắp · Canh Rau Ngót",
+      "healthTags": ["gout", "family"],
+      "healthLabels": ["Bệnh Gout", "Cả gia đình"],
+      "totalKcal": 560,
+      "prepTime": 30,
+      "cost": "~65k",
+      "courses": [
+        { "role": "Tinh bột", "name": "1 miệng bát cơm trắng (75g gạo tẻ)" },
+        { "role": "Món mặn", "name": "Thịt gà bỏ da rang gừng nhẹ (50g thịt)" },
+        { "role": "Món xào", "name": "Cải bắp xào tỏi ít dầu (150g)" },
+        { "role": "Canh & Quả", "name": "Canh rau ngót nấu thanh + 2 múi bưởi tươi" }
+      ],
+      "whyGood": "Chuẩn tỷ lệ đạm trắng gọn nhẹ kết hợp rau ngót (185mg Vit C) và bưởi (95mg Vit C) giúp tăng đào thải Acid Uric cực tốt.",
+      "shoppingList": ["75g gạo tẻ", "50g thịt gà ta bỏ da", "150g cải bắp", "50g rau ngót", "2 múi bưởi tươi", "Gừng, tỏi, dầu ăn"]
+    },
+    {
+      "id": "trua-mam-dash-huyet-ap",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Bữa Trưa",
+      "title": "Mâm Trưa DASH Hạ Áp: Cá Basa Hấp Sả Chanh & Canh Cải Bó Xôi",
+      "healthTags": ["hypertension", "heart", "diabetes"],
+      "healthLabels": ["Cao huyết áp", "Tim mạch", "Đường huyết"],
+      "totalKcal": 540,
+      "prepTime": 25,
+      "cost": "~75k",
+      "courses": [
+        { "role": "Tinh bột", "name": "2/3 bát cơm gạo lứt trộn gạo tẻ" },
+        { "role": "Món mặn", "name": "Cá basa hấp gừng sả vắt chanh tươi (100g)" },
+        { "role": "Món canh", "name": "Canh cải bó xôi đậu phụ non nấu nấm hương" },
+        { "role": "Rau ăn kèm", "name": "Cà chua bi & dưa leo tươi không chấm muối" }
+      ],
+      "whyGood": "Cắt giảm hơn 40% lượng muối nhờ hương sả chanh, đồng thời nạp dồi dào Kali và Omega-3 giúp thành mạch mềm dẻo.",
+      "shoppingList": ["100g cá basa", "150g cải bó xôi", "1 bìa đậu phụ non", "4 tai nấm hương", "Sả, gừng, chanh, cà chua bi"]
+    },
+    {
+      "id": "trua-mam-than-1600",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Bữa Trưa",
+      "title": "Mâm Trưa Nhạt Cho Người Bệnh Thận: Cá Lóc Hấp Gừng & Bí Đao",
+      "healthTags": ["kidney"],
+      "healthLabels": ["Bệnh Thận"],
+      "totalKcal": 520,
+      "prepTime": 28,
+      "cost": "~60k",
+      "courses": [
+        { "role": "Tinh bột", "name": "1 miệng bát cơm trắng (75g gạo)" },
+        { "role": "Món mặn", "name": "Cá lóc đồng hấp gừng sợi (45g thịt cá nêm nhạt)" },
+        { "role": "Rau luộc", "name": "Bắp cải luộc bỏ nước đầu rưới 1 thìa dầu ô-liu" },
+        { "role": "Canh & Quả", "name": "Canh bí đao thanh (80ml nước) + 1/2 quả táo gọt vỏ" }
+      ],
+      "whyGood": "Kiểm soát chặt 3 yếu tố: đạm gọn đúng định lượng, muối cực thấp và toàn bộ rau quả thuộc nhóm ít Kali an toàn.",
+      "shoppingList": ["75g gạo tẻ", "45g thịt cá lóc", "120g bắp cải trắng", "80g bí đao", "1/2 quả táo tây", "Gừng tươi, dầu ô-liu"]
+    },
+    {
+      "id": "trua-mam-tim-mach",
+      "mealTime": "lunch",
+      "mealTimeLabel": "☀️ Bữa Trưa",
+      "title": "Mâm Trưa Khỏe Tim: Cá Hồi Áp Chảo Măng Tây & Cơm Gạo Lứt",
+      "healthTags": ["heart", "diabetes", "hypertension"],
+      "healthLabels": ["Tim mạch", "Đường huyết", "Cao huyết áp"],
+      "totalKcal": 570,
+      "prepTime": 20,
+      "cost": "~110k",
+      "courses": [
+        { "role": "Tinh bột", "name": "2/3 bát cơm gạo lứt dẻo" },
+        { "role": "Món chính", "name": "Cá hồi áp chảo mặt da giòn (120g) kèm măng tây & cà chua bi" },
+        { "role": "Món canh", "name": "Canh nấm đông cô rau cải thanh mát" }
+      ],
+      "whyGood": "Bộ đôi Omega-3 (EPA/DHA) từ cá hồi cùng chất xơ hòa tan từ gạo lứt và nấm giúp hạ Triglyceride và nuôi dưỡng tim mạch.",
+      "shoppingList": ["120g phi lê cá hồi", "120g măng tây non", "80g cà chua bi", "65g gạo lứt", "Nấm đông cô, chanh tươi"]
+    },
+    {
+      "id": "toi-mam-duong-huyet",
+      "mealTime": "dinner",
+      "mealTimeLabel": "🌙 Bữa Tối",
+      "title": "Mâm Tối Êm Đường Huyết: Ức Gà Áp Chảo · Đậu Bắp · Canh Mướp Đắng",
+      "healthTags": ["diabetes", "heart"],
+      "healthLabels": ["Đường huyết", "Tim mạch"],
+      "totalKcal": 490,
+      "prepTime": 25,
+      "cost": "~65k",
+      "courses": [
+        { "role": "Ăn trước", "name": "Đậu bắp & bông cải xanh luộc giòn (180g)" },
+        { "role": "Món mặn", "name": "Ức gà áp chảo sốt chanh tiêu (100g)" },
+        { "role": "Món canh", "name": "Canh mướp đắng nhồi thịt nạc nấm mèo" },
+        { "role": "Ăn sau cùng", "name": "1/2–2/3 bát cơm gạo lứt" }
+      ],
+      "whyGood": "Ăn tối nhẹ tinh bột, giàu chất xơ hòa tan từ đậu bắp và mướp đắng giúp đường huyết lúc đói sáng hôm sau ổn định.",
+      "shoppingList": ["100g ức gà bỏ da", "180g đậu bắp & bông cải", "1 trái mướp đắng", "50g thịt nạc xay + mộc nhĩ", "Gạo lứt"]
+    },
+    {
+      "id": "toi-mam-thanh-dam-chay",
+      "mealTime": "dinner",
+      "mealTimeLabel": "🌙 Bữa Tối",
+      "title": "Mâm Tối Nhẹ Bụng: Đậu Phụ Hấp Nấm Đông Cô & Cải Thìa",
+      "healthTags": ["heart", "hypertension", "gout", "family"],
+      "healthLabels": ["Tim mạch", "Cao huyết áp", "Bệnh Gout", "Cả gia đình"],
+      "totalKcal": 430,
+      "prepTime": 20,
+      "cost": "~45k",
+      "courses": [
+        { "role": "Tinh bột", "name": "2/3 bát cơm gạo tẻ trộn lứt" },
+        { "role": "Món chính", "name": "Đậu phụ mềm hấp sốt nấm đông cô gừng nhạt" },
+        { "role": "Rau xanh", "name": "Cải thìa luộc rưới vài giọt dầu mè" },
+        { "role": "Tráng miệng", "name": "1 quả cam tươi ăn nguyên múi" }
+      ],
+      "whyGood": "100% đạm thực vật không Cholesterol, nhẹ tiêu hóa cho buổi tối ngủ ngon và rất thân thiện với tim mạch lẫn huyết áp.",
+      "shoppingList": ["2 bìa đậu phụ trắng", "80g nấm đông cô tươi", "180g cải thìa", "1 quả cam tươi", "Gừng, nước tương nhạt, dầu mè"]
+    },
+    {
+      "id": "toi-mam-than-mien-xao",
+      "mealTime": "dinner",
+      "mealTimeLabel": "🌙 Bữa Tối",
+      "title": "Mâm Tối Nhẹ Thận: Miến Xào Su Su & Lòng Trắng Trứng Hấp Gừng",
+      "healthTags": ["kidney"],
+      "healthLabels": ["Bệnh Thận"],
+      "totalKcal": 460,
+      "prepTime": 20,
+      "cost": "~38k",
+      "courses": [
+        { "role": "Món chính", "name": "Miến dong (55g) xào su su & cà rốt đã chần sơ bỏ nước đầu" },
+        { "role": "Món đạm", "name": "2 lòng trắng trứng gà hấp gừng mềm ấm" },
+        { "role": "Tráng miệng", "name": "1/2 quả lê tươi gọt vỏ" }
+      ],
+      "whyGood": "Lòng trắng trứng cung cấp đạm tinh khiết cực ít Phốt-pho; su su và cà rốt chần sơ giúp giảm tối đa lượng Kali.",
+      "shoppingList": ["55g miến dong", "2 quả trứng gà (lấy lòng trắng)", "120g su su + cà rốt", "1/2 quả lê tươi", "Gừng, dầu thực vật"]
+    },
+    {
+      "id": "phu-che-san-day-tao",
+      "mealTime": "snack",
+      "mealTimeLabel": "🍵 Bữa Phụ",
+      "title": "Bữa Phụ Nhẹ Thận: Chè Bột Sắn Dây Thanh Mát",
+      "healthTags": ["kidney", "gout"],
+      "healthLabels": ["Bệnh Thận", "Bệnh Gout"],
+      "totalKcal": 135,
+      "prepTime": 8,
+      "cost": "~10k",
+      "courses": [
+        { "role": "Món phụ", "name": "1 bát con chè bột sắn dây (25g bột sắn dây + chút gừng ấm)" }
+      ],
+      "whyGood": "Bù năng lượng sạch giúp người bệnh thận không bị sụt cân suy dinh dưỡng mà gần như không có đạm, Natri hay Kali.",
+      "shoppingList": ["25g bột sắn dây nguyên chất", "1 lát gừng nhỏ", "Chút đường (bỏ nếu kèm tiểu đường)"]
+    },
+    {
+      "id": "phu-sua-chua-hat",
+      "mealTime": "snack",
+      "mealTimeLabel": "🍵 Bữa Phụ",
+      "title": "Bữa Phụ Khỏe Tim & Đường Huyết: Sữa Chua Không Đường & Hạt Óc Chó",
+      "healthTags": ["diabetes", "heart", "hypertension", "family"],
+      "healthLabels": ["Đường huyết", "Tim mạch", "Cao huyết áp", "Cả gia đình"],
+      "totalKcal": 165,
+      "prepTime": 3,
+      "cost": "~18k",
+      "courses": [
+        { "role": "Món phụ", "name": "1 hũ sữa chua ít béo không đường (100g) + 15g hạt óc chó/hạnh nhân rang mộc" },
+        { "role": "Trái cây", "name": "1/2 quả ổi hoặc vài múi bưởi" }
+      ],
+      "whyGood": "Cắt cơn đói lúc 4 giờ chiều mà không gây nhảy đường huyết, đồng thời bổ sung Canxi và Omega-3 thực vật cho tim.",
+      "shoppingList": ["1 hũ sữa chua không đường", "15g hạt óc chó hoặc hạnh nhân không muối", "1/2 quả ổi tươi"]
+    }
+  ]
+}

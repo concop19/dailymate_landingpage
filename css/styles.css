@@ -1895,3 +1895,177 @@ input:focus-visible,
     padding: 18px 14px;
   }
 }
+
+/* ==========================================================================
+   Multi-Page Hub Grid, Related Guides & Meal Trays (bua-an.html)
+   ========================================================================== */
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  gap: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hub-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 26px rgba(92, 58, 33, 0.16);
+}
+
+.hub-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1.5px solid rgba(200, 169, 110, 0.65);
+  background: #FFFDF7;
+}
+
+.hub-title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  margin: 0;
+  color: var(--text);
+}
+
+.hub-desc {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+  flex: 1;
+}
+
+.hub-link-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--primary);
+  padding-top: 8px;
+  border-top: 1px dashed rgba(200, 169, 110, 0.55);
+}
+
+/* Related Guides Switcher Strip */
+.related-guides-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.related-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  background: var(--chip-bg);
+  border: 1.5px solid var(--chip-border);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-mid);
+  transition: all 0.15s ease;
+}
+
+.related-pill:hover {
+  border-color: var(--paper-stroke);
+  background: var(--season-bg);
+  color: var(--season-text);
+  transform: translateY(-1px);
+}
+
+.related-pill.current {
+  background: var(--sky-bg);
+  border-color: var(--sky-border);
+  color: var(--sky-text);
+}
+
+/* Meals Page Trays & Shopping Checklist */
+.trays-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tray-card {
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+}
+
+.tray-courses {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 253, 247, 0.88);
+  border: 1px solid rgba(200, 169, 110, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 0.88rem;
+}
+
+.course-role {
+  font-weight: 700;
+  color: var(--primary);
+  margin-right: 4px;
+}
+
+.tray-why {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  flex: 1;
+}
+
+.checklist-box {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 253, 247, 0.92);
+  border: 1px solid rgba(200, 169, 110, 0.55);
+  cursor: pointer;
+  font-size: 0.92rem;
+}
+
+.check-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.check-item input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  color: var(--text-light);
+}
+
+@media (max-width: 980px) {
+  .hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .hub-grid,
+  .trays-grid {
+    grid-template-columns: 1fr;
+  }
+}

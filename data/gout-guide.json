@@ -1,0 +1,292 @@
+{
+  "slug": "benh-gout",
+  "pageTitle": "Chế Độ Dinh Dưỡng Bệnh Gout",
+  "eyebrow": "Tài liệu chuẩn Viện Dinh Dưỡng Quốc Gia (TR-VDD-0013)",
+  "heroHeadline": "Chế độ dinh dưỡng cho người <span class=\"title-accent\">Bệnh Gout</span>",
+  "heroLead": "Kiểm soát <strong>Acid Uric</strong> khoa học bằng cách giảm thực phẩm giàu Purin, uống đủ <strong>8–10 cốc nước/ngày</strong> và tăng cường rau quả giàu Vitamin C — giữ trọn hương vị cơm nhà mà khớp luôn êm dịu.",
+  "heroImage": "assets/images/gout-hero-meal.jpg",
+  "heroImageAlt": "Mâm cơm Việt ít Purin giàu Vitamin C tốt cho người bệnh Gout",
+  "heroTagLeft": { "icon": "assets/images/icon-metrics.webp", "text": "Thực đơn 1600 kcal" },
+  "heroTagRight": { "icon": "assets/images/icon-taste.webp", "text": "Ít Purin · Giàu Vitamin C" },
+  "quickPills": [
+    "💧 Uống 8–10 cốc nước/ngày",
+    "🍊 Tăng rau ngót, bưởi, cam",
+    "🚫 Hạn chế nội tạng & rượu bia"
+  ],
+  "mascotQuotes": [
+    "Người bị Gout nhớ uống đủ 8–10 cốc nước mỗi ngày để thận đào thải Acid Uric thật mượt nha~ 💧",
+    "Gan lợn tới 515mg Purin, cá mòi 345mg — ăn ngon đến mấy cũng nhớ né trong đợt Gout nhé meo!",
+    "Rau ngót (185mg) và bưởi (95mg) cực giàu Vitamin C giúp hạ Acid Uric tự nhiên đó sen ơi! 🍊",
+    "Chần sơ thịt cá bỏ nước luộc đầu giúp giảm bớt Purin hòa tan cực hiệu quả luôn!",
+    "Đi bộ 30 phút mỗi ngày và giữ cân nặng hợp lý giúp cơn đau khớp ngón chân cái tránh xa nha! 🐾"
+  ],
+  "overviewQa": [
+    {
+      "question": "Bệnh Gout là gì?",
+      "answer": "Gout là một bệnh về rối loạn chuyển hóa chất dinh dưỡng trong cơ thể, gây nên những cơn đau ở các khớp — thường gặp nhất từ các khớp nhỏ ở gối, mắt cá chân, bàn chân, cổ tay và đặc biệt là ở đầu ngón chân cái."
+    },
+    {
+      "question": "Những nguyên nhân thường gặp nào gây nên Gout?",
+      "answer": "Ba cơ chế chính gồm: tăng sản xuất acid uric nội sinh, giảm đào thải acid uric ở thận, và ăn quá nhiều thực phẩm chứa nhiều nhân purin như thịt đỏ, nội tạng động vật và một số thủy hải sản."
+    },
+    {
+      "question": "Vậy Acid Uric là gì?",
+      "answer": "Acid uric là sản phẩm sinh ra tự nhiên khi các tế bào già của cơ thể tự chết đi hoặc khi cơ thể tiêu hóa một số loại thức ăn giàu purin. Khi nồng độ trong máu quá cao, tinh thể muối urat sẽ lắng đọng tại khớp gây sưng đau."
+    },
+    {
+      "question": "Những ai có nguy cơ cao mắc bệnh Gout?",
+      "answer": "Người có tiền sử gia đình mắc bệnh Gout, thường gặp ở nam giới, người thừa cân béo phì, hay uống rượu bia, ăn nhiều thực phẩm giàu purin, hoặc đang mắc các bệnh mạn tính như đái tháo đường, suy thận và rối loạn chuyển hóa."
+    }
+  ],
+  "prepHighlight": {
+    "image": "assets/images/kidney-habits-guide.jpg",
+    "imageAlt": "Minh họa sơ chế thực phẩm lành mạnh trong bếp Mèo Cam",
+    "chip": "🔥 Mẹo bếp giảm nhân Purin từ Bếp Mèo",
+    "title": "3 bước nấu ăn giúp hạ bớt lượng Purin & bảo vệ khớp",
+    "steps": [
+      {
+        "step": "Bước 1",
+        "title": "Chần sơ & bỏ nước luộc đầu",
+        "desc": "Nhân Purin tan tốt trong nước. Khi nấu thịt hoặc cá, hãy đun sôi chần sơ 2–3 phút rồi đổ bỏ nước luộc đầu, tuyệt đối tránh húp nước xương hầm đặc."
+      },
+      {
+        "step": "Bước 2",
+        "title": "Ưu tiên hấp, luộc, rang ít dầu",
+        "desc": "Chọn thịt nạc trắng (thịt gà bỏ da, thịt lợn nạc, trứng, đậu phụ vừa phải) với khẩu phần gọn 50g/bữa theo đúng chuẩn Viện Dinh Dưỡng."
+      },
+      {
+        "step": "Bước 3",
+        "title": "Kết hợp rau quả giàu Vitamin C mỗi bữa",
+        "desc": "Rau ngót, cải bắp, mồng tơi, bưởi, cam, đu đủ bổ sung Vitamin C giúp hỗ trợ thận tăng thải Acid Uric qua nước tiểu."
+      }
+    ]
+  },
+  "actionSteps": [
+    {
+      "icon": "assets/images/icon-metrics.webp",
+      "title": "Uống 8–10 cốc nước mỗi ngày",
+      "desc": "Uống đều nước lọc ấm trong ngày (khoảng 2–2.5 lít) giúp pha loãng và tăng đào thải acid uric qua đường tiểu, ngừa sỏi thận."
+    },
+    {
+      "icon": "assets/images/icon-diet.webp",
+      "title": "Ăn nhiều rau cải & quả giàu Vitamin C",
+      "desc": "Ưu tiên cam, quýt, bưởi, đu đủ, rau ngót, mồng tơi, cải bắp giúp kiềm hóa nước tiểu và bổ sung chất xơ lành mạnh."
+    },
+    {
+      "icon": "assets/images/icon-allergy.webp",
+      "title": "Giảm rượu bia, nước ngọt có gas",
+      "desc": "Rượu bia (đặc biệt là bia) và nước ngọt chứa siro Fructose làm cản trở thận thải acid uric và dễ kích phát cơn Gout cấp."
+    },
+    {
+      "icon": "assets/images/icon-taste.webp",
+      "title": "Hạn chế thực phẩm nhiều Purin",
+      "desc": "Tránh nội tạng động vật (gan, bầu dục), thịt đỏ ăn nhiều, và các loại cá biển giàu purin như cá mòi, cá trích, cá cơm, cá ngừ."
+    },
+    {
+      "icon": "assets/images/icon-personal.webp",
+      "title": "Giảm cân từ từ, giữ dáng hợp lý",
+      "desc": "Thừa cân làm tăng sản xuất acid uric. Hãy giảm cân bền vững, tránh nhịn ăn cực đoan vì nhịn đói đột ngột cũng làm tăng acid uric máu."
+    },
+    {
+      "icon": "assets/images/icon-timer.webp",
+      "title": "Tập thể dục ít nhất 30 phút/ngày",
+      "desc": "Đi bộ, đạp xe, bơi lội nhẹ nhàng giúp cải thiện chuyển hóa, giữ khớp linh hoạt và nâng cao sức khỏe tim mạch."
+    }
+  ],
+  "foodTables": {
+    "limit": {
+      "label": "⚠️ Hàm lượng Purin cao trong 100g thực phẩm (Cần hạn chế)",
+      "note": "Số liệu trích trực tiếp từ tài liệu TR-VDD-0013 (Viện Dinh Dưỡng Quốc Gia — Bảng thành phần thực phẩm Việt Nam 2007), tính trên 100g thực phẩm ăn được.",
+      "items": [
+        { "name": "Gan lợn", "metric": "Purin: 515 mg / 100g", "tag": "Siêu cao — Tránh", "tip": "Đứng đầu nhóm nội tạng giàu nhân purin, dễ gây bùng cơn Gout cấp." },
+        { "name": "Cá mòi", "metric": "Purin: 345 mg / 100g", "tag": "Rất cao — Tránh", "tip": "Nhóm cá biển nhỏ nhiều purin cùng cá cơm, cá trích." },
+        { "name": "Bầu dục (thận lợn)", "metric": "Purin: 334 mg / 100g", "tag": "Rất cao — Tránh", "tip": "Nội tạng động vật cần loại bỏ hoàn toàn khỏi thực đơn người Gout." },
+        { "name": "Cá hồi", "metric": "Purin: 170 mg / 100g", "tag": "Trung bình – Cao", "tip": "Chỉ ăn lượng nhỏ khi bệnh ổn định, tránh trong đợt cấp." },
+        { "name": "Cá chép", "metric": "Purin: 160 mg / 100g", "tag": "Trung bình – Cao", "tip": "Cần kiểm soát khẩu phần 50g/bữa và không húp nước ninh đặc." },
+        { "name": "Thịt bò", "metric": "Purin: 133 mg / 100g", "tag": "Thịt đỏ — Hạn chế", "tip": "Hạn chế thịt đỏ, ưu tiên thay bằng thịt gà bỏ da, trứng hoặc đậu phụ." },
+        { "name": "Rượu bia & đồ uống có gas", "metric": "Cản trở thải Acid Uric", "tag": "Kích phát cơn đau", "tip": "Bia chứa cả purin lẫn cồn làm tăng đột biến acid uric trong máu." },
+        { "name": "Nước dùng hầm xương đặc", "metric": "Purin hòa tan cao", "tag": "Hạn chế tối đa", "tip": "Nên nấu canh bằng rau củ tươi (rau ngót, mồng tơi, bí đao)." }
+      ]
+    },
+    "prefer": {
+      "label": "✓ Lượng Vitamin C trong 100g rau xanh, quả chín (Nên ăn)",
+      "note": "Số liệu trích trực tiếp từ tài liệu TR-VDD-0013 (Viện Dinh Dưỡng Quốc Gia — Bảng thành phần thực phẩm Việt Nam 2007).",
+      "items": [
+        { "name": "Rau ngót", "metric": "Vitamin C: 185 mg / 100g", "tag": "Siêu giàu Vitamin C", "tip": "Nấu canh rau ngót thanh mát, cực tốt cho bữa trưa người bệnh Gout." },
+        { "name": "Bưởi tươi", "metric": "Vitamin C: 95 mg / 100g", "tag": "Tráng miệng vàng", "tip": "Ăn 2 múi bưởi sau bữa trưa giúp tăng thải acid uric và nhẹ bụng." },
+        { "name": "Rau mồng tơi", "metric": "Vitamin C: 72 mg / 100g", "tag": "Giàu xơ & Vitamin C", "tip": "Nấu canh mồng tơi bữa tối vừa mát vừa dễ tiêu hóa." },
+        { "name": "Rau dền cơm", "metric": "Vitamin C: 63 mg / 100g", "tag": "Rau xanh thân thiện", "tip": "Luộc hoặc nấu canh thanh đạm rất phù hợp mâm cơm Việt." },
+        { "name": "Đu đủ chín", "metric": "Vitamin C: 54 mg / 100g", "tag": "Giàu enzym tiêu hóa", "tip": "Bổ sung chất chống oxy hóa và làm dịu đường tiêu hóa." },
+        { "name": "Cam tươi", "metric": "Vitamin C: 40 mg / 100g", "tag": "Dễ ăn mỗi ngày", "tip": "Ăn nguyên múi (150g) để tận dụng cả chất xơ thay vì ép bỏ bã." },
+        { "name": "Sữa tươi ít béo / không đường", "metric": "Hỗ trợ hạ Acid Uric", "tag": "Đạm an toàn", "tip": "200ml sữa tươi bữa phụ sáng giúp bổ sung đạm gần như không chứa purin." },
+        { "name": "Khoai lang luộc & Xôi lạc", "metric": "Tinh bột lành mạnh", "tag": "Ít Purin", "tip": "Giúp no lâu và đủ 1600 kcal/ngày theo thực đơn chuẩn Viện Dinh Dưỡng." }
+      ]
+    }
+  },
+  "sampleMenu1600": {
+    "title": "Thực đơn tham khảo 1 ngày cho người Bệnh Gout (1600 kcal)",
+    "meta": "Theo tài liệu Viện Dinh Dưỡng Quốc Gia (TR-VDD-0013) · Năng lượng: 1600 kcal · Áp dụng tham khảo cho người nặng 50–55kg",
+    "rows": [
+      {
+        "meal": "Bữa sáng: Xôi lạc",
+        "items": [
+          { "food": "Gạo nếp: 40g · Lạc hạt: 10g", "unit": "1 gói xôi nhỏ vừa ăn" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ sáng: Sữa tươi",
+        "items": [
+          { "food": "Sữa tươi ít béo / không đường: 200ml", "unit": "1 hộp / 1 cốc vừa" }
+        ]
+      },
+      {
+        "meal": "Bữa trưa: Cơm, thịt gà rang, cải bắp xào, canh rau ngót, bưởi",
+        "items": [
+          { "food": "Gạo tẻ: 75g", "unit": "1 miệng bát cơm" },
+          { "food": "Thịt gà rang (bỏ da): 50g", "unit": "2 miếng vừa" },
+          { "food": "Cải bắp xào: Cải bắp 150g · Dầu ăn: 1 thìa cà phê", "unit": "1 bát con" },
+          { "food": "Canh rau ngót: Rau ngót 50g · Dầu ăn: 1 thìa (5ml)", "unit": "Nước canh 50ml · 3 gắp nhỏ" },
+          { "food": "Bưởi tươi", "unit": "2 múi" }
+        ]
+      },
+      {
+        "meal": "Bữa phụ chiều: Khoai lang luộc",
+        "items": [
+          { "food": "Khoai lang: 200g", "unit": "1 củ vừa" }
+        ]
+      },
+      {
+        "meal": "Bữa tối: Cơm, thịt lợn rim, rau muống xào, canh mồng tơi, cam",
+        "items": [
+          { "food": "Gạo tẻ: 75g", "unit": "1 miệng bát cơm" },
+          { "food": "Thịt lợn rim (thịt nạc): 50g", "unit": "6–8 miếng mỏng" },
+          { "food": "Rau muống xào: Rau muống 150g · Dầu ăn: 2 thìa (10ml)", "unit": "1 lưng bát con" },
+          { "food": "Canh mồng tơi: Mồng tơi 50g", "unit": "Nước canh 50ml · 3 gắp" },
+          { "food": "Cam tươi: 150g", "unit": "1 quả vừa" }
+        ]
+      }
+    ],
+    "stageNote": "Lưu ý trong đợt Gout cấp: Khi khớp đang sưng nóng đỏ đau, cần tuân thủ thuốc giảm đau/hạ acid uric của bác sĩ chuyên khoa, kiêng tuyệt đối nội tạng – thịt đỏ – hải sản – rượu bia và uống thật nhiều nước ấm (2–2.5 lít/ngày)."
+  },
+  "dishes": [
+    {
+      "id": "gout-canh-rau-ngot-thanh",
+      "title": "Canh Rau Ngót Nấu Thanh Giàu Vitamin C",
+      "regionLabel": "Miền Bắc",
+      "typeLabel": "Món canh",
+      "cookTime": 15,
+      "costLabel": "~20k",
+      "calories": 95,
+      "protein": "4g",
+      "thirdVal": "185mg Vit C",
+      "thirdLabel": "Vitamin C/100g",
+      "badges": ["Siêu giàu Vit C", "Không xương hầm", "Thanh mát"],
+      "summary": "Món canh kinh điển trong thực đơn chuẩn Viện Dinh Dưỡng cho người Gout, vị ngọt mát tự nhiên từ lá rau ngót tươi.",
+      "ingredientsMain": [
+        "100g rau ngót tuốt lá, rửa sạch, vò nhẹ",
+        "1 thìa cà phê dầu ăn thực vật",
+        "1 củ hành tím đập dập"
+      ],
+      "ingredientsSide": [
+        "500ml nước lọc",
+        "1/2 thìa cà phê muối nhạt"
+      ],
+      "steps": [
+        "Vò nhẹ lá rau ngót cho hơi dập để khi nấu ra vị ngọt đậm hơn.",
+        "Phi thơm hành tím với 1 thìa cà phê dầu ăn, đảo nhanh rau ngót 1 phút.",
+        "Chế 500ml nước đun sôi nhẹ 4–5 phút cho rau chín mềm.",
+        "Nêm nhạt vừa miệng rồi tắt bếp, dùng nóng cùng cơm."
+      ],
+      "catNote": "Rau ngót chứa tới 185mg Vitamin C trong 100g — cao gấp hơn 4 lần quả cam! Không cần nấu với xương hầm vẫn ngọt lịm luôn!"
+    },
+    {
+      "id": "gout-thit-ga-rang-gung",
+      "title": "Thịt Gà Ta Bỏ Da Rang Gừng Nhẹ",
+      "regionLabel": "3 miền",
+      "typeLabel": "Món mặn",
+      "cookTime": 20,
+      "costLabel": "~45k",
+      "calories": 240,
+      "protein": "26g",
+      "thirdVal": "Thấp Purin",
+      "thirdLabel": "Nhóm Purin",
+      "badges": ["Đạm trắng", "Khẩu phần chuẩn", "Thơm gừng"],
+      "summary": "Thịt gà bỏ da chần sơ giảm purin, rang thơm với gừng và hành lá vừa đưa cơm vừa an toàn cho người cần kiểm soát acid uric.",
+      "ingredientsMain": [
+        "150g thịt ức hoặc đùi gà bỏ da, chặt miếng vừa ăn (cho 2–3 người)",
+        "1 nhánh gừng nhỏ thái sợi",
+        "2 củ hành tím băm"
+      ],
+      "ingredientsSide": [
+        "1 thìa cà phê dầu ăn",
+        "1 thìa canh nước mắm nhạt, chút tiêu xay",
+        "Hành lá thái khúc"
+      ],
+      "steps": [
+        "Chần sơ thịt gà qua nước sôi 2 phút rồi vớt ra rửa sạch (giúp giảm bớt purin hòa tan).",
+        "Phi thơm hành tím và gừng sợi với 1 thìa cà phê dầu ăn.",
+        "Cho gà vào đảo săn, nêm nước mắm nhạt cùng 2 thìa nước lọc, đậy vung rim nhỏ lửa 10 phút.",
+        "Rắc hành lá, tiêu rồi tắt bếp. Mỗi bữa ăn chuẩn 2 miếng (~50g)."
+      ],
+      "catNote": "Ăn đúng khẩu phần 50g thịt gà mỗi bữa giúp cơ thể đủ đạm khỏe khoắn mà không đẩy chỉ số Acid Uric lên cao!"
+    },
+    {
+      "id": "gout-cai-bap-xao-toi",
+      "title": "Cải Bắp Xào Tỏi Ít Dầu Giòn Ngọt",
+      "regionLabel": "Miền Bắc",
+      "typeLabel": "Rau củ",
+      "cookTime": 12,
+      "costLabel": "~18k",
+      "calories": 110,
+      "protein": "3g",
+      "thirdVal": "Gần như 0",
+      "thirdLabel": "Nhân Purin",
+      "badges": ["Ít Purin", "Giàu chất xơ", "12 phút xong"],
+      "summary": "Cải bắp thái sợi xào lửa lớn với tỏi và 1 thìa cà phê dầu ăn, giữ trọn độ giòn ngọt và vitamin C tự nhiên.",
+      "ingredientsMain": [
+        "300g cải bắp trắng thái sợi vừa",
+        "3 tép tỏi đập dập",
+        "1 lát gừng mỏng (tùy chọn cho ấm bụng)"
+      ],
+      "ingredientsSide": [
+        "1–2 thìa cà phê dầu thực vật",
+        "1/2 thìa cà phê muối nhạt, hành lá"
+      ],
+      "steps": [
+        "Rửa sạch cải bắp, để thật ráo nước để khi xào không bị ra nước.",
+        "Phi thơm tỏi với 1 thìa cà phê dầu trên lửa vừa.",
+        "Cho cải bắp vào đảo nhanh tay lửa lớn 3–4 phút cho vừa chín tới giòn ngọt.",
+        "Nêm nhạt, thêm hành lá và dùng ngay."
+      ],
+      "catNote": "Cải bắp thuộc nhóm rau họ cải siêu lành tính, ít purin và giàu chất xơ giúp no lâu, hỗ trợ duy trì cân nặng lý tưởng!"
+    },
+    {
+      "id": "gout-canh-mong-toi-bi-dao",
+      "title": "Canh Mồng Tơi Nấu Nhạt Thanh Mát",
+      "regionLabel": "Miền Nam",
+      "typeLabel": "Món canh",
+      "cookTime": 12,
+      "costLabel": "~15k",
+      "calories": 75,
+      "protein": "3g",
+      "thirdVal": "72mg Vit C",
+      "thirdLabel": "Vitamin C/100g",
+      "badges": ["Giàu Vitamin C", "Nhuận tràng", "Nhẹ bụng"],
+      "summary": "Bát canh mồng tơi xanh mướt cho bữa tối thanh đạm, giúp làm mát cơ thể và bổ sung Vitamin C theo đúng thực đơn mẫu.",
+      "ingredientsMain": [
+        "150g rau mồng tơi nhặt lá non, rửa sạch",
+        "1/2 trái mướp hương gọt vỏ thái vát (tăng vị ngọt tự nhiên)"
+      ],
+      "ingredientsSide": [
+        "500ml nước lọc",
+        "1/2 thìa cà phê muối nhạt, 1 thìa cà phê dầu thực vật"
+      ],
+      "steps": [
+        "Đun sôi 500ml nước lọc, thả mướp hương vào nấu trước 2 phút.",
+        "Cho rau mồng tơi vào đảo nhẹ nấu thêm 2 phút cho rau chín xanh.",
+        "Thêm 1 thìa cà phê dầu thực vật và nêm nhạt rồi tắt bếp ngay."
+      ],
+      "catNote": "Mồng tơi kết hợp mướp hương ngọt lịm mà hoàn toàn không cần cua, tôm hay xương hầm — chuẩn bài cho bữa tối người bệnh Gout!"
+    }
+  ]
+}

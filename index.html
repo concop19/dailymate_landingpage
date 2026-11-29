@@ -55,11 +55,13 @@
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
-        <a href="#dinh-duong" class="nav-link">Dinh dưỡng &amp; Bệnh lý</a>
-        <a href="benh-than.html" class="nav-link nav-link-accent">Chuyên đề Bệnh Thận</a>
-        <a href="#mon-an" class="nav-link">Kho món ăn</a>
-        <a href="#gia-dinh" class="nav-link">Thực đơn gia đình</a>
-        <a href="#di-ung" class="nav-link">Cẩm nang dị ứng</a>
+        <a href="#chuyen-de" class="nav-link nav-link-accent">Chuyên đề bệnh lý</a>
+        <a href="benh-gout.html" class="nav-link">Bệnh Gout</a>
+        <a href="benh-than.html" class="nav-link">Bệnh Thận</a>
+        <a href="duong-huyet.html" class="nav-link">Đường huyết</a>
+        <a href="cao-huyet-ap.html" class="nav-link">Huyết áp</a>
+        <a href="tim-mach.html" class="nav-link">Tim mạch</a>
+        <a href="bua-an.html" class="nav-link">Các bữa ăn</a>
       </nav>
 
       <div class="header-actions">
@@ -90,11 +92,14 @@
 
     <!-- Mobile Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#dinh-duong" class="drawer-link">Dinh dưỡng &amp; Bệnh lý</a>
-      <a href="benh-than.html" class="drawer-link">Chuyên đề Bệnh Thận (Mới)</a>
+      <a href="#chuyen-de" class="drawer-link">Thư viện 6 Chuyên đề</a>
+      <a href="benh-gout.html" class="drawer-link">Chuyên đề Bệnh Gout (TR-VDD-0013)</a>
+      <a href="benh-than.html" class="drawer-link">Chuyên đề Bệnh Thận</a>
+      <a href="duong-huyet.html" class="drawer-link">Đường trong máu (Tiểu đường)</a>
+      <a href="cao-huyet-ap.html" class="drawer-link">Cao huyết áp (DASH)</a>
+      <a href="tim-mach.html" class="drawer-link">Tim mạch &amp; Mỡ máu</a>
+      <a href="bua-an.html" class="drawer-link">Thực đơn Các Bữa Ăn</a>
       <a href="#mon-an" class="drawer-link">Kho món ăn chia sẻ</a>
-      <a href="#gia-dinh" class="drawer-link">Thực đơn cả gia đình</a>
-      <a href="#di-ung" class="drawer-link">Cẩm nang dị ứng</a>
       <a
         href="https://www.facebook.com/nauancungmeo"
         target="_blank"
@@ -229,13 +234,71 @@
         <div class="health-detail-panel parchment-card notebook-bg" id="healthDetailPanel" role="tabpanel" aria-live="polite">
           <!-- Populated by JS -->
         </div>
+      </div>
+    </section>
 
-        <!-- Link sang trang chuyên đề Bệnh Thận -->
-        <div class="kidney-spotlight-bar parchment-card">
-          <p class="kidney-spotlight-text">
-            <strong>📘 Chuyên đề đặc biệt:</strong> Bạn hoặc người thân đang quan tâm <strong>Chế độ dinh dưỡng Bệnh Thận</strong> (ăn nhạt, giảm đạm, kiểm soát Kali &amp; thực đơn mẫu 1600 kcal)?
+    <!-- SECTION 2B: THƯ VIỆN 6 TRANG CHUYÊN ĐỀ SÂU -->
+    <section class="section section-alt" id="chuyen-de">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-badge">
+            <div class="mini-lottie" data-lottie="assets/animations/cat-works.json" aria-hidden="true"></div>
+            <span>Thư viện chuyên đề chuyên sâu</span>
+          </div>
+          <h2 class="section-title">Khám phá 6 trang Cẩm nang Bệnh lý &amp; Thực đơn Bữa ăn</h2>
+          <p class="section-desc">
+            Mỗi trang chuyên đề đều có bảng định lượng thực phẩm, mẹo sơ chế, thực đơn mẫu 1600 kcal và công thức chi tiết từ Bếp Mèo.
           </p>
-          <a href="benh-than.html" class="btn btn-wood btn-sm">Xem Cẩm nang Bệnh Thận →</a>
+        </div>
+
+        <div class="hub-grid">
+          <a href="benh-gout.html" class="hub-card parchment-card">
+            <img src="assets/images/gout-hero-meal.jpg" alt="Chế độ dinh dưỡng Bệnh Gout" class="hub-thumb" width="400" height="250" />
+            <span class="wood-chip">Chuẩn TR-VDD-0013</span>
+            <h3 class="hub-title">Bệnh Gout &amp; Acid Uric</h3>
+            <p class="hub-desc">Bảng hàm lượng Purin (Gan lợn 515mg, Cá mòi 345mg...), lượng Vitamin C và thực đơn 1600 kcal Viện Dinh Dưỡng.</p>
+            <div class="hub-link-row"><span>Xem cẩm nang Gout</span><span>→</span></div>
+          </a>
+
+          <a href="benh-than.html" class="hub-card parchment-card">
+            <img src="assets/images/kidney-hero-meal.jpg" alt="Chế độ dinh dưỡng Bệnh Thận" class="hub-thumb" width="400" height="250" />
+            <span class="wood-chip">Nhạt muối · Giảm Kali</span>
+            <h3 class="hub-title">Chế Độ Dinh Dưỡng Bệnh Thận</h3>
+            <p class="hub-desc">Kỹ thuật 3 bước luộc giảm 30–50% Kali, cân chỉnh đạm theo giai đoạn và thực đơn 5 bữa nhẹ thận 1600 kcal.</p>
+            <div class="hub-link-row"><span>Xem cẩm nang Thận</span><span>→</span></div>
+          </a>
+
+          <a href="duong-huyet.html" class="hub-card parchment-card">
+            <img src="assets/images/diabetes-hero-meal.jpg" alt="Kiểm soát Đường Trong Máu" class="hub-thumb" width="400" height="250" />
+            <span class="wood-chip">Chỉ số GI thấp</span>
+            <h3 class="hub-title">Đường Trong Máu (Tiểu Đường)</h3>
+            <p class="hub-desc">Quy tắc Đĩa Ăn 1/2 Rau xanh, thứ tự ăn Rau → Đạm → Tinh bột chậm và bảng thực phẩm GI thấp dễ tra cứu.</p>
+            <div class="hub-link-row"><span>Xem cẩm nang Đường huyết</span><span>→</span></div>
+          </a>
+
+          <a href="cao-huyet-ap.html" class="hub-card parchment-card">
+            <img src="assets/images/hypertension-hero-meal.jpg" alt="Dinh dưỡng Cao Huyết Áp" class="hub-thumb" width="400" height="250" />
+            <span class="wood-chip">Chuẩn DASH Việt hóa</span>
+            <h3 class="hub-title">Cao Huyết Áp &amp; Ăn Nhạt</h3>
+            <p class="hub-desc">3 bước cai mặn bằng gừng sả chanh, bảng nhận diện 'muối ẩn' trong món quen và thực đơn giàu Kali – Magie.</p>
+            <div class="hub-link-row"><span>Xem cẩm nang Huyết áp</span><span>→</span></div>
+          </a>
+
+          <a href="tim-mach.html" class="hub-card parchment-card">
+            <img src="assets/images/heart-hero-meal.jpg" alt="Dinh dưỡng Tim Mạch và Mỡ Máu" class="hub-thumb" width="400" height="250" />
+            <span class="wood-chip">Omega-3 &amp; Beta-glucan</span>
+            <h3 class="hub-title">Tim Mạch &amp; Mỡ Máu</h3>
+            <p class="hub-desc">Phân biệt chất béo tốt – xấu, cách giảm 50% mỡ bão hòa khi nấu ăn và thực đơn sạch mạch máu.</p>
+            <div class="hub-link-row"><span>Xem cẩm nang Tim mạch</span><span>→</span></div>
+          </a>
+
+          <a href="bua-an.html" class="hub-card parchment-card">
+            <img src="assets/images/meals-hero-tray.jpg" alt="Thực đơn Các Bữa Ăn Trong Ngày" class="hub-thumb" width="400" height="250" />
+            <span class="wood-chip">Sáng · Trưa · Tối · Phụ</span>
+            <h3 class="hub-title">Thực Đơn Các Bữa Ăn &amp; Đi Chợ</h3>
+            <p class="hub-desc">12 mâm cơm phối sẵn trọn bộ theo từng khung giờ &amp; bệnh lý, kèm Checklist đi chợ tick ngay trên điện thoại.</p>
+            <div class="hub-link-row"><span>Chọn mâm cơm hôm nay</span><span>→</span></div>
+          </a>
         </div>
       </div>
     </section>
@@ -418,12 +481,13 @@
       </div>
 
       <div class="footer-links">
-        <h4>Khám phá nhanh</h4>
-        <a href="#dinh-duong">Dinh dưỡng &amp; 6 nhóm bệnh lý</a>
-        <a href="benh-than.html">Chuyên đề Bệnh Thận (1600 kcal)</a>
-        <a href="#mon-an">Kho món ăn chia sẻ</a>
-        <a href="#gia-dinh">Thực đơn cả gia đình</a>
-        <a href="#di-ung">Cẩm nang dị ứng thực phẩm</a>
+        <h4>Các chuyên đề</h4>
+        <a href="benh-gout.html">Bệnh Gout (TR-VDD-0013)</a>
+        <a href="benh-than.html">Bệnh Thận (1600 kcal)</a>
+        <a href="duong-huyet.html">Đường trong máu</a>
+        <a href="cao-huyet-ap.html">Cao huyết áp (DASH)</a>
+        <a href="tim-mach.html">Tim mạch &amp; Mỡ máu</a>
+        <a href="bua-an.html">Thực đơn Các Bữa Ăn</a>
       </div>
 
       <div class="footer-mascot">
