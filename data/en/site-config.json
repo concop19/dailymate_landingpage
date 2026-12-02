@@ -3,7 +3,7 @@
   "tagline": "Warm home meals · Mindful daily nutrition for every body",
   "facebookPageUrl": "https://www.facebook.com/profile.php?id=61597077290276",
   "messengerUrl": "https://m.me/61597077290276",
-  "siteUrl": "https://dailymate-landingpage.vercel.app",
+  "siteUrl": "https://dailymate.blog",
   "companionAppName": "Daily Mate",
   "mascotQuotes": [
     "What cozy, gentle meal should we cook at home today? 🍲",
@@ -14,10 +14,22 @@
     "Tap any health card below so Cat can filter matching home recipes for your family! ✨"
   ],
   "stats": [
-    { "value": "12+", "label": "Curated home recipes" },
-    { "value": "7", "label": "In-depth health guides" },
-    { "value": "3 Regions", "label": "North · Central · South" },
-    { "value": "100%", "label": "Everyday market ingredients" }
+    {
+      "value": "12+",
+      "label": "Curated home recipes"
+    },
+    {
+      "value": "7",
+      "label": "In-depth health guides"
+    },
+    {
+      "value": "3 Regions",
+      "label": "North · Central · South"
+    },
+    {
+      "value": "100%",
+      "label": "Everyday market ingredients"
+    }
   ],
   "familyPersonas": [
     {
@@ -54,11 +66,47 @@
     }
   ],
   "allergyGroups": [
-    { "key": "seafood", "emoji": "🦐", "name": "Shellfish", "examples": "Shrimp, crab, clams, oysters, squid", "note": "Swap with freshwater fish, chicken breast, or tofu if sensitive." },
-    { "key": "dairy", "emoji": "🥛", "name": "Dairy & Eggs", "examples": "Cow's milk, cheese, butter, eggs", "note": "Use unsweetened soy or oat milk in soups and warm porridges." },
-    { "key": "nut", "emoji": "🥜", "name": "Peanuts & Tree Nuts", "examples": "Peanuts, cashews, walnuts, sesame", "note": "Watch out for hidden peanuts in spring roll dipping sauces and satay." },
-    { "key": "gluten", "emoji": "🍞", "name": "Gluten (Wheat)", "examples": "Wheat bread, egg noodles, regular soy sauce", "note": "Choose rice, rice vermicelli, glass noodles, and gluten-free tamari." },
-    { "key": "soy", "emoji": "🫛", "name": "Soybeans", "examples": "Tofu, soy milk, fermented soy paste", "note": "Get plant protein from mung beans, lentils, and mushrooms instead." },
-    { "key": "spice", "emoji": "🌶️", "name": "Hot Spices", "examples": "Chili, heavy black pepper, satay, wasabi", "note": "Keep mild for gastritis, acid reflux, and young children." }
+    {
+      "key": "seafood",
+      "emoji": "🦐",
+      "name": "Shellfish",
+      "examples": "Shrimp, crab, clams, oysters, squid",
+      "note": "Swap with freshwater fish, chicken breast, or tofu if sensitive."
+    },
+    {
+      "key": "dairy",
+      "emoji": "🥛",
+      "name": "Dairy & Eggs",
+      "examples": "Cow's milk, cheese, butter, eggs",
+      "note": "Use unsweetened soy or oat milk in soups and warm porridges."
+    },
+    {
+      "key": "nut",
+      "emoji": "🥜",
+      "name": "Peanuts & Tree Nuts",
+      "examples": "Peanuts, cashews, walnuts, sesame",
+      "note": "Watch out for hidden peanuts in spring roll dipping sauces and satay."
+    },
+    {
+      "key": "gluten",
+      "emoji": "🍞",
+      "name": "Gluten (Wheat)",
+      "examples": "Wheat bread, egg noodles, regular soy sauce",
+      "note": "Choose rice, rice vermicelli, glass noodles, and gluten-free tamari."
+    },
+    {
+      "key": "soy",
+      "emoji": "🫛",
+      "name": "Soybeans",
+      "examples": "Tofu, soy milk, fermented soy paste",
+      "note": "Get plant protein from mung beans, lentils, and mushrooms instead."
+    },
+    {
+      "key": "spice",
+      "emoji": "🌶️",
+      "name": "Hot Spices",
+      "examples": "Chili, heavy black pepper, satay, wasabi",
+      "note": "Keep mild for gastritis, acid reflux, and young children."
+    }
   ]
 }

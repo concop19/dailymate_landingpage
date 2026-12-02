@@ -3,7 +3,7 @@
   "tagline": "Cơm nhà ấm bụng · Dinh dưỡng lành mạnh cho mọi thể trạng",
   "facebookPageUrl": "https://www.facebook.com/profile.php?id=61597077290276",
   "messengerUrl": "https://m.me/61597077290276",
-  "siteUrl": "https://dailymate-landingpage.vercel.app",
+  "siteUrl": "https://dailymate.blog",
   "companionAppName": "Daily Mate",
   "mascotQuotes": [
     "Hôm nay nhà mình ăn gì cho vừa ngon vừa nhẹ bụng nha? 🍲",
@@ -14,10 +14,22 @@
     "Bấm vào từng nhóm bệnh bên dưới để Mèo lọc sẵn món phù hợp cho cả nhà nè! ✨"
   ],
   "stats": [
-    { "value": "12+", "label": "Công thức cơm nhà chọn lọc" },
-    { "value": "6", "label": "Nhóm bệnh lý & dinh dưỡng" },
-    { "value": "3 miền", "label": "Khẩu vị Bắc · Trung · Nam" },
-    { "value": "100%", "label": "Nguyên liệu dễ mua ở chợ Việt" }
+    {
+      "value": "12+",
+      "label": "Công thức cơm nhà chọn lọc"
+    },
+    {
+      "value": "6",
+      "label": "Nhóm bệnh lý & dinh dưỡng"
+    },
+    {
+      "value": "3 miền",
+      "label": "Khẩu vị Bắc · Trung · Nam"
+    },
+    {
+      "value": "100%",
+      "label": "Nguyên liệu dễ mua ở chợ Việt"
+    }
   ],
   "familyPersonas": [
     {
@@ -54,11 +66,47 @@
     }
   ],
   "allergyGroups": [
-    { "key": "seafood", "emoji": "🦐", "name": "Hải sản có vỏ", "examples": "Tôm, cua, ghẹ, sò, ốc, mực", "note": "Thay bằng cá đồng, thịt gà hoặc đậu phụ nếu có cơ địa dị ứng." },
-    { "key": "dairy", "emoji": "🥛", "name": "Sữa & Trứng", "examples": "Sữa bò, phô mai, bơ, trứng gà/vịt", "note": "Có thể dùng sữa hạt (đậu nành, yến mạch) khi nấu súp hoặc cháo." },
-    { "key": "nut", "emoji": "🥜", "name": "Đậu phộng & Hạt", "examples": "Lạc rang, điều, óc chó, mè", "note": "Chú ý nước chấm gỏi cuốn, nộm hoặc sa tế thường có lạc xay." },
-    { "key": "gluten", "emoji": "🍞", "name": "Gluten (Lúa mì)", "examples": "Bánh mì, mì sợi lúa mì, nước tương thường", "note": "Ưu tiên gạo, bún gạo, miến dong và nước tương không gluten." },
-    { "key": "soy", "emoji": "🫛", "name": "Đậu nành", "examples": "Đậu phụ, sữa đậu nành, tương bần", "note": "Bổ sung đạm thực vật thay thế từ đậu xanh, đậu lăng, nấm." },
-    { "key": "spice", "emoji": "🌶️", "name": "Gia vị cay nóng", "examples": "Ớt, tiêu đậm, sa tế, mù tạt", "note": "Cần hạn chế với người đau dạ dày, trào ngược và trẻ nhỏ." }
+    {
+      "key": "seafood",
+      "emoji": "🦐",
+      "name": "Hải sản có vỏ",
+      "examples": "Tôm, cua, ghẹ, sò, ốc, mực",
+      "note": "Thay bằng cá đồng, thịt gà hoặc đậu phụ nếu có cơ địa dị ứng."
+    },
+    {
+      "key": "dairy",
+      "emoji": "🥛",
+      "name": "Sữa & Trứng",
+      "examples": "Sữa bò, phô mai, bơ, trứng gà/vịt",
+      "note": "Có thể dùng sữa hạt (đậu nành, yến mạch) khi nấu súp hoặc cháo."
+    },
+    {
+      "key": "nut",
+      "emoji": "🥜",
+      "name": "Đậu phộng & Hạt",
+      "examples": "Lạc rang, điều, óc chó, mè",
+      "note": "Chú ý nước chấm gỏi cuốn, nộm hoặc sa tế thường có lạc xay."
+    },
+    {
+      "key": "gluten",
+      "emoji": "🍞",
+      "name": "Gluten (Lúa mì)",
+      "examples": "Bánh mì, mì sợi lúa mì, nước tương thường",
+      "note": "Ưu tiên gạo, bún gạo, miến dong và nước tương không gluten."
+    },
+    {
+      "key": "soy",
+      "emoji": "🫛",
+      "name": "Đậu nành",
+      "examples": "Đậu phụ, sữa đậu nành, tương bần",
+      "note": "Bổ sung đạm thực vật thay thế từ đậu xanh, đậu lăng, nấm."
+    },
+    {
+      "key": "spice",
+      "emoji": "🌶️",
+      "name": "Gia vị cay nóng",
+      "examples": "Ớt, tiêu đậm, sa tế, mù tạt",
+      "note": "Cần hạn chế với người đau dạ dày, trào ngược và trẻ nhỏ."
+    }
   ]
 }
