@@ -4,10 +4,13 @@
 # Dependencies
 node_modules/
 
-# Environment variables
+# Environment variables & Google Service Account keys
 .env
 .env.local
 .env.*.local
+gsc-key.json
+numelyra-*.json
+*service-account*.json
 
 # OS & Editor files
 .DS_Store

@@ -71,12 +71,19 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Sync opportunities from Google Search Console (optional)
+        env:
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL || secrets.GSC_SITE_URL || 'sc-domain:dailymate.blog' }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: node scripts/sync-gsc-keywords.mjs --optional
+
       - name: Generate daily SEO article with DeepSeek
         id: seo
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEAK_API_KEY }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
           DEEPSEEK_BASE_URL: ${{ vars.DEEPSEEK_BASE_URL || 'https://api.deepseek.com' }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           INPUT_KEYWORD: ${{ github.event.inputs.keyword || '' }}
           INPUT_CATEGORY: ${{ github.event.inputs.category || 'auto' }}
           INPUT_CONDITION: ${{ github.event.inputs.condition || '' }}

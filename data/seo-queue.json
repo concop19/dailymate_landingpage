@@ -1,5 +1,39 @@
 [
   {
+    "id": "gsc-bang-thuc-don-hang-ngay",
+    "keyword": "bảng thực đơn hàng ngày",
+    "category": "what_to_eat",
+    "condition": null,
+    "source": "gsc",
+    "priority": 21,
+    "angle": "Từ khóa thực tế từ Google Search Console (hạng TB 79.0, 1 lượt hiển thị, 0 click) — giải đáp trực diện & chèn CTA tải app",
+    "gscStats": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 79,
+      "syncedAt": "2026-12-09"
+    },
+    "status": "published",
+    "slug": "bang-thuc-don-hang-ngay",
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "gsc-goi-y-bua-an-hang-ngay",
+    "keyword": "gợi ý bữa ăn hàng ngày",
+    "category": "what_to_eat",
+    "condition": null,
+    "source": "gsc",
+    "priority": 21,
+    "angle": "Từ khóa thực tế từ Google Search Console (hạng TB 76.0, 1 lượt hiển thị, 0 click) — giải đáp trực diện & chèn CTA tải app",
+    "gscStats": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 76,
+      "syncedAt": "2026-12-09"
+    },
+    "status": "pending"
+  },
+  {
     "id": "wte-01",
     "keyword": "trời mưa lạnh ăn món gì ấm bụng dễ nấu tại nhà",
     "category": "what_to_eat",

@@ -13,6 +13,7 @@ import {
   resolvePostMeta,
 } from './lib/categories.mjs';
 import { buildGroundingContext } from './lib/knowledge.mjs';
+import { fetchSerpInsights } from './lib/serp.mjs';
 import { callDeepSeekJson } from './lib/deepseek.mjs';
 import { validateArticle } from './lib/validator.mjs';
 import { renderBlogPostHtml } from './lib/template.mjs';
@@ -132,7 +133,7 @@ function pickNextKeyword(queue, args, posts) {
   return { item: pending[0].item, fromQueueIndex: pending[0].idx };
 }
 
-function buildPrompts(item, meta, grounding) {
+function buildPrompts(item, meta, grounding, serpInsights = null) {
   const { category, condition, isYmyl, sourceCitation } = meta;
 
   const toneRules = isYmyl
@@ -192,6 +193,14 @@ QUY TẮC CHẤT LƯỢNG BẮT BUỘC:
   "ctaBody": "Mô tả CTA 1-2 câu ngắn gọn"
 }`;
 
+  const serpBlock = serpInsights
+    ? `\nDỮ LIỆU TÌM KIẾM GOOGLE VIỆT NAM THỰC TẾ (từ ${serpInsights.source} — hãy phủ đủ các ý/câu hỏi người dùng hay tìm, nhưng viết hay hơn và gắn món thật của Daily Mate):\n${JSON.stringify(
+        serpInsights,
+        null,
+        2
+      )}\n`
+    : '';
+
   const userPrompt = `Hãy viết bài SEO chuẩn cho từ khóa sau:
 - Từ khóa chính: "${item.keyword}"
 - Góc tiếp cận / Ý định tìm kiếm: "${item.angle || item.intent || 'Giải đáp trực tiếp kèm gợi ý món ăn dễ nấu tại nhà'}"
@@ -199,7 +208,7 @@ QUY TẮC CHẤT LƯỢNG BẮT BUỘC:
 
 DỮ LIỆU NỀN THẬT TỪ KHO BẾP MÈO (hãy tận dụng tự nhiên khi phù hợp):
 ${JSON.stringify(grounding, null, 2)}
-
+${serpBlock}
 Trả về JSON đúng schema đã quy định.`;
 
   return { systemPrompt, userPrompt };
@@ -239,7 +248,14 @@ async function main() {
     `[Daily SEO] Nhóm: ${meta.category.label}${meta.condition ? ` (${meta.condition.label})` : ''} | YMYL=${meta.isYmyl}`
   );
 
-  const { systemPrompt, userPrompt } = buildPrompts(item, meta, grounding);
+  const serpInsights = await fetchSerpInsights(item.keyword);
+  if (serpInsights) {
+    console.log(
+      `[Daily SEO] Đã nạp dữ liệu Google (${serpInsights.source}): ${serpInsights.topResults.length} top kết quả, ${serpInsights.peopleAlsoAsk.length} câu hỏi PAA, ${serpInsights.relatedSearches.length} gợi ý liên quan.`
+    );
+  }
+
+  const { systemPrompt, userPrompt } = buildPrompts(item, meta, grounding, serpInsights);
 
   let result = await callDeepSeekJson({
     systemPrompt,

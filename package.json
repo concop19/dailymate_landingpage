@@ -9,6 +9,7 @@
     "deploy": "npx --yes vercel --prod",
     "seo:generate": "node scripts/generate-daily-post.mjs",
     "seo:dry-run": "node scripts/generate-daily-post.mjs --dry-run",
+    "seo:sync-gsc": "node scripts/sync-gsc-keywords.mjs",
     "seo:rebuild": "node scripts/rebuild-blog-links.mjs"
   }
 }
