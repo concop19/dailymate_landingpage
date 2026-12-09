@@ -1,0 +1,144 @@
+name: Daily SEO Article Generator (DeepSeek -> Vercel)
+
+on:
+  schedule:
+    # 00:00 UTC = 07:00 sáng giờ Việt Nam (UTC+7) mỗi ngày
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      keyword:
+        description: 'Từ khóa tùy chọn (để trống = tự động xoay vòng từ data/seo-queue.json)'
+        required: false
+        default: ''
+      category:
+        description: 'Nhóm chủ đề'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - what_to_eat
+          - appetite_mood
+          - health_condition
+          - nutrition_fit
+      condition:
+        description: 'Chuyên đề bệnh lý (chỉ chọn khi cần ép đúng bệnh)'
+        required: false
+        default: ''
+        type: choice
+        options:
+          - ''
+          - gout
+          - diabetes
+          - hypertension
+          - kidney
+          - stomach
+          - fatty_liver
+          - heart
+      publish_mode:
+        description: 'Chế độ xuất bản (pr = tạo Pull Request duyệt nhanh, direct = push thẳng deploy ngay)'
+        required: false
+        default: 'pr'
+        type: choice
+        options:
+          - pr
+          - direct
+      force:
+        description: 'Cho phép sinh thêm bài kể cả khi hôm nay đã đăng 1 bài'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily-seo-generator
+  cancel-in-progress: false
+
+jobs:
+  generate-seo-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate daily SEO article with DeepSeek
+        id: seo
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEAK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
+          DEEPSEEK_BASE_URL: ${{ vars.DEEPSEEK_BASE_URL || 'https://api.deepseek.com' }}
+          INPUT_KEYWORD: ${{ github.event.inputs.keyword || '' }}
+          INPUT_CATEGORY: ${{ github.event.inputs.category || 'auto' }}
+          INPUT_CONDITION: ${{ github.event.inputs.condition || '' }}
+          INPUT_FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          ARGS=()
+          if [ -n "$INPUT_KEYWORD" ]; then
+            ARGS+=(--keyword "$INPUT_KEYWORD")
+          fi
+          if [ -n "$INPUT_CATEGORY" ] && [ "$INPUT_CATEGORY" != "auto" ]; then
+            ARGS+=(--category "$INPUT_CATEGORY")
+          fi
+          if [ -n "$INPUT_CONDITION" ]; then
+            ARGS+=(--condition "$INPUT_CONDITION")
+          fi
+          if [ "$INPUT_FORCE" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          node scripts/generate-daily-post.mjs "${ARGS[@]}"
+
+      - name: Publish via Pull Request or Direct Push
+        if: steps.seo.outputs.generated == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_BRANCH: ${{ github.ref_name }}
+          POST_SLUG: ${{ steps.seo.outputs.slug }}
+          POST_TITLE: ${{ steps.seo.outputs.title }}
+          POST_CATEGORY: ${{ steps.seo.outputs.category }}
+          POST_URL: ${{ steps.seo.outputs.url }}
+          PUBLISH_MODE: ${{ github.event.inputs.publish_mode || vars.SEO_PUBLISH_MODE || 'pr' }}
+        run: |
+          git config user.name "DailyMate SEO Bot"
+          git config user.email "seo-bot@dailymate.blog"
+
+          git add blog/ blog.html data/blog-posts.json data/seo-queue.json sitemap.xml *.html
+          if git diff --cached --quiet; then
+            echo "Không có thay đổi mới để commit."
+            exit 0
+          fi
+
+          COMMIT_MSG="seo(blog): ${POST_TITLE}"
+
+          if [ "$PUBLISH_MODE" = "direct" ]; then
+            git commit -m "$COMMIT_MSG"
+            git push origin "HEAD:${BASE_BRANCH}"
+            echo "Đã push trực tiếp lên nhánh ${BASE_BRANCH}. Vercel sẽ tự động deploy!"
+          else
+            BRANCH_NAME="seo/${POST_SLUG}"
+            git checkout -B "$BRANCH_NAME"
+            git commit -m "$COMMIT_MSG"
+            git push --force origin "$BRANCH_NAME"
+
+            PR_BODY=$(printf '### Bài SEO mới tự động từ DeepSeek\n- **Tiêu đề:** %s\n- **Chủ đề:** %s\n- **URL sau khi Merge:** %s\n- **File bài viết:** `blog/%s.html`\n\n### Đã tự động cập nhật\n- [x] Sinh bài HTML tĩnh chuẩn Storybook + Schema `Article` / `BreadcrumbList` / `FAQPage`\n- [x] Gắn CTA tải App Daily Mate kèm UTM tracking\n- [x] Cập nhật `blog.html`, internal links tĩnh trên các trang trụ cột và `sitemap.xml`\n\n> Kiểm tra nhanh 30 giây rồi bấm **Merge pull request** để Vercel tự deploy lên `dailymate.blog`!' \
+              "$POST_TITLE" "$POST_CATEGORY" "$POST_URL" "$POST_SLUG")
+
+            if gh pr view "$BRANCH_NAME" >/dev/null 2>&1; then
+              gh pr edit "$BRANCH_NAME" --title "📝 SEO: ${POST_TITLE}" --body "$PR_BODY"
+            else
+              gh pr create \
+                --base "$BASE_BRANCH" \
+                --head "$BRANCH_NAME" \
+                --title "📝 SEO: ${POST_TITLE}" \
+                --body "$PR_BODY"
+            fi
+          fi

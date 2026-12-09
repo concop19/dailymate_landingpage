@@ -1,0 +1,544 @@
+[
+  {
+    "id": "wte-01",
+    "keyword": "trời mưa lạnh ăn món gì ấm bụng dễ nấu tại nhà",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 10,
+    "angle": "Gợi ý mâm cơm nhà nóng hổi, canh gừng/tiêu thơm ấm, nấu gọn trong 20-30 phút",
+    "status": "pending"
+  },
+  {
+    "id": "wte-02",
+    "keyword": "tối nay ăn gì nấu nhanh 15 phút cho người đi làm về muộn",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 10,
+    "angle": "Thực đơn 1 mặn 1 canh siêu nhanh, nguyên liệu dễ trữ sẵn trong tủ lạnh",
+    "status": "pending"
+  },
+  {
+    "id": "wte-03",
+    "keyword": "thực đơn cơm nhà 3 món dưới 100k cho 2 đến 3 người ăn ngon",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 9,
+    "angle": "Chia nhỏ chi phí đi chợ từng món, cân bằng rau đạm mà vẫn đưa cơm",
+    "status": "pending"
+  },
+  {
+    "id": "wte-04",
+    "keyword": "tủ lạnh còn trứng gà và cà chua nấu món gì ngon lạ miệng",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 9,
+    "angle": "Biến tấu 4 món từ trứng + cà chua + hành lá đỡ ngán hơn trứng chiên thông thường",
+    "status": "pending"
+  },
+  {
+    "id": "wte-05",
+    "keyword": "hôm nay ăn gì miền Nam cơm nhà thanh mát dễ nấu",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 8,
+    "angle": "Gợi ý canh chua nhẹ, cá kho/hấp và rau luộc đúng gu cơm nhà miền Nam",
+    "status": "pending"
+  },
+  {
+    "id": "wte-06",
+    "keyword": "hôm nay ăn gì miền Bắc mâm cơm đơn giản mà đưa cơm",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 8,
+    "angle": "Kết hợp canh cua/canh rau ngót, đậu phụ sốt và thịt rang vừa miệng",
+    "status": "pending"
+  },
+  {
+    "id": "wte-07",
+    "keyword": "tủ lạnh còn đậu phụ và nấm rơm nấu món gì ngon cho bữa tối",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 8,
+    "angle": "Các món thanh đạm, ít dầu mỡ, cả người ăn mặn lẫn ăn chay nhẹ đều hợp",
+    "status": "pending"
+  },
+  {
+    "id": "wte-08",
+    "keyword": "sáng nay ăn gì nấu tại nhà trong 10 phút đủ chất",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 9,
+    "angle": "Gợi ý bữa sáng nhanh gọn từ yến mạch, miến, trứng, bánh mì nguyên cám rẻ mà no lâu",
+    "status": "pending"
+  },
+  {
+    "id": "wte-09",
+    "keyword": "mang cơm trưa văn phòng nên nấu món gì không bị tanh hay ôi",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 9,
+    "angle": "Nguyên tắc chọn món hâm nóng vẫn ngon, giữ độ giòn xanh cho rau củ",
+    "status": "pending"
+  },
+  {
+    "id": "wte-10",
+    "keyword": "cuối tuần nấu món gì cho gia đình quây quần không quá cầu kỳ",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 7,
+    "angle": "Gợi ý món cuốn, lẩu thanh ngọt hoặc cá hấp bầu cả nhà lớn nhỏ đều ăn được",
+    "status": "pending"
+  },
+  {
+    "id": "wte-11",
+    "keyword": "thực đơn 5 ngày đi làm không cần nghĩ hôm nay ăn gì",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 9,
+    "angle": "Lịch bữa tối Thứ 2 đến Thứ 6 kèm mẹo sơ chế trước 15 phút cuối tuần",
+    "status": "pending"
+  },
+  {
+    "id": "wte-12",
+    "keyword": "thịt băm nấu món gì ngon cho bữa cơm hàng ngày đỡ ngán",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 8,
+    "angle": "Biến tấu từ thịt nạc băm thành canh ngọt, đậu nhồi, trứng hấp cực nhanh",
+    "status": "pending"
+  },
+  {
+    "id": "wte-13",
+    "keyword": "ức gà làm món gì ngon không bị khô bã cho cơm nhà",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 8,
+    "angle": "Mẹo ướp và cách áp chảo/hấp/nấu súp giúp ức gà mềm mọng ai cũng thích",
+    "status": "pending"
+  },
+  {
+    "id": "wte-14",
+    "keyword": "thực đơn cơm nhà 1 người ăn tiết kiệm mà vẫn đủ rau thịt",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 8,
+    "angle": "Cách mua đồ không dư thừa, nấu một nồi gọn nhẹ cho người sống một mình",
+    "status": "pending"
+  },
+  {
+    "id": "wte-15",
+    "keyword": "trời nắng nóng oi bức ăn món gì mát người dễ nuốt",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 9,
+    "angle": "Mâm cơm ưu tiên canh bí đao, canh chua thanh, món hấp luộc hạn chế chiên xào",
+    "status": "pending"
+  },
+  {
+    "id": "wte-16",
+    "keyword": "nhà có người lớn tuổi và trẻ nhỏ nên nấu mâm cơm gì hợp cả nhà",
+    "category": "what_to_eat",
+    "condition": null,
+    "priority": 8,
+    "angle": "Cách nấu 1 mâm cơm mềm, ít mặn, giữ nguyên vị ngọt tự nhiên hợp mọi lứa tuổi",
+    "status": "pending"
+  },
+  {
+    "id": "app-01",
+    "keyword": "ăn không ngon miệng chán cơm nên ăn món gì cho dễ nuốt",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 10,
+    "angle": "Giải thích lý do tụt cảm giác thèm ăn và gợi ý 4 món thanh vị, có chút chua gừng đánh thức vị giác",
+    "status": "published",
+    "slug": "an-khong-ngon-mieng-chan-com-nen-an-mon-gi-cho-de-nuot",
+    "publishedAt": "2026-12-09"
+  },
+  {
+    "id": "app-02",
+    "keyword": "chán ăn mệt mỏi nên nấu canh gì thanh mát dễ tiêu",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 10,
+    "angle": "Ưu tiên các món canh ngọt tự nhiên từ rau củ, nấm, gừng nhẹ bụng không ngấy dầu",
+    "status": "pending"
+  },
+  {
+    "id": "app-03",
+    "keyword": "mới ốm dậy đắng miệng nên ăn món gì nhanh lại sức",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 9,
+    "angle": "Gợi ý cháo ấm, súp mềm, miến nước giàu đạm dễ hấp thu và cách nêm nhẹ để bớt đắng miệng",
+    "status": "pending"
+  },
+  {
+    "id": "app-04",
+    "keyword": "ngán cơm trắng muốn đổi vị tối nay ăn gì cho nhẹ bụng",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 9,
+    "angle": "Gợi ý bún nước thanh, miến trộn, gỏi cuốn hoặc cháo yến mạch mặn dễ làm tại nhà",
+    "status": "pending"
+  },
+  {
+    "id": "app-05",
+    "keyword": "ăn gì giải ngán sau những ngày ăn nhiều đồ dầu mỡ tiệc tùng",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 9,
+    "angle": "Thực đơn 1 ngày thanh lọc nhẹ nhàng với canh rau, món hấp và trái cây tươi",
+    "status": "pending"
+  },
+  {
+    "id": "app-06",
+    "keyword": "căng thẳng áp lực công việc ăn gì cho nhẹ đầu và ngủ ngon hơn",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 8,
+    "angle": "Gợi ý bữa tối ấm nhẹ giàu chất xơ, tránh quá no hay nhiều đường caffeine",
+    "status": "pending"
+  },
+  {
+    "id": "app-07",
+    "keyword": "cảm cúm nghẹt mũi nên ăn món gì nóng ấm dễ chịu cổ họng",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 9,
+    "angle": "Cháo hành tía tô, canh gừng ấm và thức uống ấm giúp cơ thể dễ chịu hơn",
+    "status": "pending"
+  },
+  {
+    "id": "app-08",
+    "keyword": "đầy bụng khó tiêu sau bữa ăn nên chọn món gì cho bữa tiếp theo",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 9,
+    "angle": "Thực đơn mềm ấm, ít chất béo bão hòa, kết hợp gừng và rau nấu chín mềm",
+    "status": "pending"
+  },
+  {
+    "id": "app-09",
+    "keyword": "sáng ngủ dậy không muốn ăn cơm nên ăn gì nhẹ bụng mà vẫn đủ sức",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 8,
+    "angle": "4 lựa chọn bữa sáng dễ nuốt cho người sáng hay chán ăn: cháo yến mạch, súp bí đỏ, miến dong",
+    "status": "pending"
+  },
+  {
+    "id": "app-10",
+    "keyword": "trời giao mùa nồm ẩm ăn món gì đỡ uể oải ngon miệng hơn",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 7,
+    "angle": "Gợi ý món có hương thơm tự nhiên từ sả, gừng, thì là giúp bữa cơm thêm dậy mùi",
+    "status": "pending"
+  },
+  {
+    "id": "app-11",
+    "keyword": "nên làm món gì chua thanh ăn kèm cho mâm cơm gia đình hết ngán",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 8,
+    "angle": "Canh chua nhẹ, nộm rau củ tươi ít đường và cách phối hợp 1 mâm cơm cân bằng vị",
+    "status": "pending"
+  },
+  {
+    "id": "app-12",
+    "keyword": "người lớn tuổi ăn không ngon miệng nên nấu món gì mềm ngọt dễ ăn",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 8,
+    "angle": "Món hấp, súp, canh rau ngọt tự nhiên ít muối giúp ông bà ăn ngon hơn",
+    "status": "pending"
+  },
+  {
+    "id": "app-13",
+    "keyword": "đêm muộn đói bụng nên ăn gì nhẹ nhàng không lo nặng bụng khó ngủ",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 8,
+    "angle": "Gợi ý các lựa chọn nhỏ gọn, ấm bụng, dễ tiêu thay vì mì gói hay đồ chiên",
+    "status": "pending"
+  },
+  {
+    "id": "app-14",
+    "keyword": "mất vị giác nhẹ nên nêm nếm và chọn món gì để ăn thấy ngon hơn",
+    "category": "appetite_mood",
+    "condition": null,
+    "priority": 7,
+    "angle": "Tận dụng hương thơm thảo mộc Việt (gừng, chanh, hành, rau thơm) thay vì nêm quá mặn",
+    "status": "pending"
+  },
+  {
+    "id": "hc-gout-01",
+    "keyword": "người bị gout có ăn được đậu phụ không cách ăn an toàn",
+    "category": "health_condition",
+    "condition": "gout",
+    "priority": 10,
+    "angle": "Giải đáp rõ hiểu lầm về purin thực vật trong đậu phụ kèm liều lượng & món cơm nhà phù hợp",
+    "status": "pending"
+  },
+  {
+    "id": "hc-gout-02",
+    "keyword": "bệnh gout nên ăn rau gì và tránh rau gì để hạ acid uric",
+    "category": "health_condition",
+    "condition": "gout",
+    "priority": 9,
+    "angle": "Dựa trên bảng Vitamin C & Purin từ tài liệu TR-VDD-0013 (rau ngót, bí đao, bưởi...)",
+    "status": "pending"
+  },
+  {
+    "id": "hc-gout-03",
+    "keyword": "người bị gout ăn sáng món gì ngon mà không lo tăng acid uric",
+    "category": "health_condition",
+    "condition": "gout",
+    "priority": 9,
+    "angle": "Gợi ý 4 bữa sáng Việt ít purin, tránh nước hầm xương đậm đặc",
+    "status": "pending"
+  },
+  {
+    "id": "hc-gout-04",
+    "keyword": "bị gout có ăn được thịt gà và trứng gà không",
+    "category": "health_condition",
+    "condition": "gout",
+    "priority": 9,
+    "angle": "So sánh hàm lượng purin, mẹo chần sơ bỏ nước luộc đầu và khẩu phần hợp lý",
+    "status": "pending"
+  },
+  {
+    "id": "hc-diab-01",
+    "keyword": "người tiểu đường ăn sáng món gì để đường huyết không tăng vọt",
+    "category": "health_condition",
+    "condition": "diabetes",
+    "priority": 10,
+    "angle": "Áp dụng nguyên tắc GI thấp + ăn rau trước tinh bột cho 4 bữa sáng Việt dễ làm",
+    "status": "pending"
+  },
+  {
+    "id": "hc-diab-02",
+    "keyword": "người bị tiểu đường có ăn được khoai lang thay cơm không",
+    "category": "health_condition",
+    "condition": "diabetes",
+    "priority": 9,
+    "angle": "So sánh cách luộc/hấp với nướng, khẩu phần hợp lý và cách ghép cùng rau đạm",
+    "status": "pending"
+  },
+  {
+    "id": "hc-diab-03",
+    "keyword": "người đường huyết cao nên ăn trái cây gì vào bữa phụ",
+    "category": "health_condition",
+    "condition": "diabetes",
+    "priority": 9,
+    "angle": "Danh sách trái cây GI thấp, lý do nên ăn nguyên múi thay vì ép nước",
+    "status": "pending"
+  },
+  {
+    "id": "hc-diab-04",
+    "keyword": "thực đơn bữa tối cho người tiểu đường tuýp 2 dễ nấu tại nhà",
+    "category": "health_condition",
+    "condition": "diabetes",
+    "priority": 8,
+    "angle": "Áp dụng đĩa ăn 1/2 rau xanh + 1/4 đạm lành + 1/4 tinh bột chậm",
+    "status": "pending"
+  },
+  {
+    "id": "hc-hyp-01",
+    "keyword": "người cao huyết áp ăn sáng món gì nhạt muối mà vẫn ngon miệng",
+    "category": "health_condition",
+    "condition": "hypertension",
+    "priority": 10,
+    "angle": "Gợi ý bữa sáng chuẩn DASH Việt Nam, tránh bún phở nhiều nước dùng mặn",
+    "status": "pending"
+  },
+  {
+    "id": "hc-hyp-02",
+    "keyword": "cách nêm nếm giảm muối cho người cao huyết áp mà cơm vẫn đậm đà",
+    "category": "health_condition",
+    "condition": "hypertension",
+    "priority": 9,
+    "angle": "Mẹo dùng gừng, tỏi, chanh, rau thơm và nấm tạo vị ngọt tự nhiên thay nước mắm mặn",
+    "status": "pending"
+  },
+  {
+    "id": "hc-hyp-03",
+    "keyword": "người tăng huyết áp nên ăn rau quả gì giàu kali hỗ trợ ổn định áp",
+    "category": "health_condition",
+    "condition": "hypertension",
+    "priority": 8,
+    "angle": "Danh sách rau củ quen thuộc ở chợ Việt và lưu ý khi có kèm bệnh thận",
+    "status": "pending"
+  },
+  {
+    "id": "hc-kid-01",
+    "keyword": "người bệnh thận mạn ăn sáng món gì nhẹ thận ít muối",
+    "category": "health_condition",
+    "condition": "kidney",
+    "priority": 9,
+    "angle": "Tận dụng miến dong, bột sắn dây, bí đao và mẹo định lượng đạm hợp lý",
+    "status": "pending"
+  },
+  {
+    "id": "hc-kid-02",
+    "keyword": "cách sơ chế rau củ giảm kali cho người bệnh thận tại nhà",
+    "category": "health_condition",
+    "condition": "kidney",
+    "priority": 9,
+    "angle": "Hướng dẫn gọt vỏ, ngâm nước ấm, luộc bỏ nước đầu và chọn rau củ ít kali",
+    "status": "pending"
+  },
+  {
+    "id": "hc-kid-03",
+    "keyword": "bệnh thận nên tránh những thực phẩm ẩn nhiều muối và phốt pho nào",
+    "category": "health_condition",
+    "condition": "kidney",
+    "priority": 8,
+    "angle": "Điểm mặt nước ngọt có gas, đồ hộp, chả giò công nghiệp và gợi ý đồ thay thế cơm nhà",
+    "status": "pending"
+  },
+  {
+    "id": "hc-sto-01",
+    "keyword": "đau dạ dày trào ngược ăn sáng món gì cho êm bụng cả ngày",
+    "category": "health_condition",
+    "condition": "stomach",
+    "priority": 10,
+    "angle": "Gợi ý cháo ấm, súp bí đỏ, bánh mì mềm ít chua cay, tránh cà phê lúc đói",
+    "status": "pending"
+  },
+  {
+    "id": "hc-sto-02",
+    "keyword": "người bị trào ngược dạ dày buổi tối nên ăn gì và ăn lúc mấy giờ",
+    "category": "health_condition",
+    "condition": "stomach",
+    "priority": 9,
+    "angle": "Thời điểm ăn trước ngủ 2-3 tiếng, ưu tiên món hấp luộc mềm ít dầu mỡ",
+    "status": "pending"
+  },
+  {
+    "id": "hc-sto-03",
+    "keyword": "đau dạ dày có ăn được sữa chua và chuối không ăn lúc nào tốt",
+    "category": "health_condition",
+    "condition": "stomach",
+    "priority": 9,
+    "angle": "Phân biệt ăn lúc đói vs sau ăn, chọn chuối chín kỹ và sữa chua ít đường",
+    "status": "pending"
+  },
+  {
+    "id": "hc-liv-01",
+    "keyword": "người bị gan nhiễm mỡ có ăn được trứng gà không tuần ăn mấy quả",
+    "category": "health_condition",
+    "condition": "fatty_liver",
+    "priority": 10,
+    "angle": "Giải đáp liều lượng trứng hợp lý, ưu tiên luộc/hấp thay vì chiên nhiều dầu",
+    "status": "pending"
+  },
+  {
+    "id": "hc-liv-02",
+    "keyword": "thực đơn 7 ngày cho người gan nhiễm mỡ bằng món cơm nhà dễ kiếm",
+    "category": "health_condition",
+    "condition": "fatty_liver",
+    "priority": 9,
+    "angle": "Giảm đường ẩn và dầu chiên, tăng rau xanh đậm, cá hấp và đậu phụ",
+    "status": "pending"
+  },
+  {
+    "id": "hc-liv-03",
+    "keyword": "gan nhiễm mỡ nên uống gì và kiêng đồ uống nào mỗi ngày",
+    "category": "health_condition",
+    "condition": "fatty_liver",
+    "priority": 8,
+    "angle": "Nước lọc, trà xanh nhạt, tránh nước ngọt fructose, trà sữa và rượu bia",
+    "status": "pending"
+  },
+  {
+    "id": "hc-hrt-01",
+    "keyword": "người mỡ máu cao tim mạch nên ăn cá gì và chế biến thế nào",
+    "category": "health_condition",
+    "condition": "heart",
+    "priority": 9,
+    "angle": "Ưu tiên cá giàu Omega-3 hấp gừng/nướng giấy bạc, hạn chế chiên ngập dầu",
+    "status": "pending"
+  },
+  {
+    "id": "hc-hrt-02",
+    "keyword": "vừa cao huyết áp vừa mỡ máu cao nên ăn gì trong bữa cơm hàng ngày",
+    "category": "health_condition",
+    "condition": "heart",
+    "priority": 9,
+    "angle": "Kết hợp nguyên tắc ăn nhạt + chất xơ hòa tan + chất béo tốt cho 1 mâm cơm chung",
+    "status": "pending"
+  },
+  {
+    "id": "hc-combo-01",
+    "keyword": "vừa bị gout vừa bị tiểu đường nên ăn gì cho an toàn cả hai",
+    "category": "health_condition",
+    "condition": "gout",
+    "priority": 9,
+    "angle": "Bài ngách giao thoa: chọn thực phẩm vừa GI thấp vừa ít Purin (rau xanh, đậu phụ, trứng, cá ít purin)",
+    "status": "pending"
+  },
+  {
+    "id": "hc-combo-02",
+    "keyword": "người bị mỡ máu và đau dạ dày nên nấu món gì thanh đạm dễ tiêu",
+    "category": "health_condition",
+    "condition": "stomach",
+    "priority": 8,
+    "angle": "Tránh đồ chiên xào và gia vị cay chua, ưu tiên canh rau mềm và cá hấp",
+    "status": "pending"
+  },
+  {
+    "id": "fit-01",
+    "keyword": "thực đơn cơm nhà 1500 kcal giảm cân mà vẫn ăn cùng gia đình",
+    "category": "nutrition_fit",
+    "condition": null,
+    "priority": 10,
+    "angle": "Không cần nấu riêng ức gà luộc: cách căn khẩu phần trên mâm cơm Việt quen thuộc",
+    "status": "pending"
+  },
+  {
+    "id": "fit-02",
+    "keyword": "ăn tối mấy giờ và ăn món gì để không tích mỡ bụng",
+    "category": "nutrition_fit",
+    "condition": null,
+    "priority": 9,
+    "angle": "Nguyên tắc giảm tinh bột tinh chế buổi tối, ưu tiên canh rau + đạm nạc + ăn trước ngủ 3 giờ",
+    "status": "pending"
+  },
+  {
+    "id": "fit-03",
+    "keyword": "cách tính lượng cơm và thức ăn mỗi bữa không cần cân tiểu ly",
+    "category": "nutrition_fit",
+    "condition": null,
+    "priority": 9,
+    "angle": "Mẹo ước lượng bằng bàn tay (1 nắm cơm, 1 lòng bàn tay đạm, 2 vốc rau) kết hợp công cụ BMI/TDEE",
+    "status": "pending"
+  },
+  {
+    "id": "fit-04",
+    "keyword": "những món ăn vặt buổi chiều ít calo cho dân văn phòng đỡ buồn miệng",
+    "category": "nutrition_fit",
+    "condition": null,
+    "priority": 8,
+    "angle": "Thay trà sữa bánh ngọt bằng trái cây ít ngọt, sữa chua không đường, hạt rang mộc",
+    "status": "pending"
+  },
+  {
+    "id": "fit-05",
+    "keyword": "uống bao nhiêu nước mỗi ngày là đủ và cách nhớ uống khi bận rộn",
+    "category": "nutrition_fit",
+    "condition": null,
+    "priority": 8,
+    "angle": "Công thức theo cân nặng kết nối với công cụ tính BMI & Calo trên dailymate.blog",
+    "status": "pending"
+  },
+  {
+    "id": "fit-06",
+    "keyword": "so sánh cơm trắng gạo lứt và bún phở nên chọn loại nào để giữ dáng",
+    "category": "nutrition_fit",
+    "condition": null,
+    "priority": 8,
+    "angle": "Phân tích calo, chất xơ và độ no lâu để người Việt không cần sợ tinh bột",
+    "status": "pending"
+  }
+]

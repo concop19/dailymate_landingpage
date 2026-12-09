@@ -11,6 +11,7 @@
     "meals": "Daily Balanced Meal Trays & Grocery Checklists — Cooking With Cat",
     "bmi": "BMI, Calorie (TDEE) & Daily Water Calculator — Cooking With Cat",
     "app": "Daily Mate App — Smart Meal Companion by Cooking With Cat",
+    "blog": "Kitchen Journal — Daily Meal Ideas & Nutrition Guides — Cooking With Cat",
     "privacy": "Privacy Policy & Medical Disclaimer — DailyEat (Daily Mate)"
   },
   "nav": {
@@ -26,10 +27,12 @@
     "brandSubMeals": "Daily Meal Trays",
     "brandSubBmi": "BMI & Calorie Calculator",
     "brandSubApp": "Daily Mate Companion App",
+    "brandSubBlog": "Daily Kitchen Journal",
     "brandSubPrivacy": "Privacy & Medical Disclaimer",
     "home": "Home",
     "guides": "Health Guides",
     "meals": "Daily Meals",
+    "blog": "Journal",
     "bmi": "BMI & Calories",
     "app": "Daily Mate App",
     "privacy": "Privacy",
@@ -38,6 +41,7 @@
     "language": "Language",
     "drawerGuides": "7 Health Nutrition Guides",
     "drawerMeals": "Daily Balanced Meal Trays",
+    "drawerBlog": "Kitchen Journal (Blog)",
     "drawerBmi": "BMI & Calorie Calculator",
     "drawerApp": "Download Daily Mate App",
     "drawerPrivacy": "Privacy Policy",
