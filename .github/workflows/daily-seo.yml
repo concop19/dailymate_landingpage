@@ -38,13 +38,13 @@ on:
           - fatty_liver
           - heart
       publish_mode:
-        description: 'Chế độ xuất bản (pr = tạo Pull Request duyệt nhanh, direct = push thẳng deploy ngay)'
+        description: 'Chế độ xuất bản (direct = push thẳng lên master tự deploy Vercel, pr = tạo Pull Request duyệt tay)'
         required: false
-        default: 'pr'
+        default: 'direct'
         type: choice
         options:
-          - pr
           - direct
+          - pr
       force:
         description: 'Cho phép sinh thêm bài kể cả khi hôm nay đã đủ định mức (mặc định 2 bài/ngày)'
         required: false
@@ -116,7 +116,7 @@ jobs:
           POST_TITLE: ${{ steps.seo.outputs.title }}
           POST_CATEGORY: ${{ steps.seo.outputs.category }}
           POST_URL: ${{ steps.seo.outputs.url }}
-          PUBLISH_MODE: ${{ github.event.inputs.publish_mode || vars.SEO_PUBLISH_MODE || 'pr' }}
+          PUBLISH_MODE: ${{ github.event.inputs.publish_mode || vars.SEO_PUBLISH_MODE || 'direct' }}
         run: |
           git config user.name "DailyMate SEO Bot"
           git config user.email "seo-bot@dailymate.blog"
