@@ -24,12 +24,14 @@ const POSTS_PATH = path.join(ROOT_DIR, 'data', 'blog-posts.json');
 const BLOG_DIR = path.join(ROOT_DIR, 'blog');
 
 function parseArgs(argv) {
+  const envMax = Number(process.env.SEO_MAX_POSTS_PER_DAY);
   const args = {
     dryRun: false,
     force: false,
     keyword: '',
     category: '',
     condition: '',
+    maxPerDay: Number.isFinite(envMax) && envMax > 0 ? Math.floor(envMax) : 2,
   };
   for (let i = 0; i < argv.length; i++) {
     const token = argv[i];
@@ -38,6 +40,10 @@ function parseArgs(argv) {
     else if (token === '--keyword' && argv[i + 1]) args.keyword = argv[++i];
     else if (token === '--category' && argv[i + 1]) args.category = argv[++i];
     else if (token === '--condition' && argv[i + 1]) args.condition = argv[++i];
+    else if (token === '--max-per-day' && argv[i + 1]) {
+      const parsed = Number(argv[++i]);
+      if (Number.isFinite(parsed) && parsed > 0) args.maxPerDay = Math.floor(parsed);
+    }
   }
   return args;
 }
@@ -56,7 +62,7 @@ function savePosts(posts) {
   fs.writeFileSync(POSTS_PATH, JSON.stringify(posts, null, 2) + '\n', 'utf8');
 }
 
-function pickNextKeyword(queue, args, posts) {
+function pickNextKeyword(queue, args, posts, postsTodayCount = 0) {
   if (args.keyword) {
     const category =
       args.category && CATEGORIES[args.category]
@@ -103,14 +109,16 @@ function pickNextKeyword(queue, args, posts) {
     return { item: gscPriority[0].item, fromQueueIndex: gscPriority[0].idx };
   }
 
-  // Xoay vòng tự động theo thứ trong tuần giờ Việt Nam
+  // Xoay vòng tự động theo thứ trong tuần giờ Việt Nam (dịch thứ tự nếu cùng ngày đã đăng bài trước đó)
   const weekday = getVietnamWeekday();
-  const preferredOrder = WEEKDAY_CATEGORY_ROTATION[weekday] || [
+  const baseOrder = WEEKDAY_CATEGORY_ROTATION[weekday] || [
     'what_to_eat',
     'health_condition',
     'appetite_mood',
     'nutrition_fit',
   ];
+  const shift = postsTodayCount % baseOrder.length;
+  const preferredOrder = [...baseOrder.slice(shift), ...baseOrder.slice(0, shift)];
 
   // Tránh lặp cùng 1 bệnh lý 2 ngày liên tiếp
   const lastCondition = posts[0]?.condition || null;
@@ -226,19 +234,21 @@ async function main() {
   const today = getVietnamDateISO();
   const posts = loadBlogPosts();
 
+  const postsToday = posts.filter((p) => p.publishedAt === today);
+
   if (!args.dryRun && !args.force && !args.keyword) {
-    const alreadyToday = posts.find((p) => p.publishedAt === today);
-    if (alreadyToday) {
+    if (postsToday.length >= args.maxPerDay) {
+      const slugs = postsToday.map((p) => p.slug).join(', ');
       console.log(
-        `[Daily SEO] Hôm nay (${today}) đã có bài "${alreadyToday.slug}". Dùng --force nếu muốn sinh thêm.`
+        `[Daily SEO] Hôm nay (${today}) đã đủ ${postsToday.length}/${args.maxPerDay} bài (${slugs}). Dùng --force nếu muốn sinh thêm.`
       );
-      writeGitHubOutput({ generated: 'false', reason: 'already_published_today' });
+      writeGitHubOutput({ generated: 'false', reason: 'daily_limit_reached' });
       return;
     }
   }
 
   const queue = loadQueue();
-  const { item, fromQueueIndex } = pickNextKeyword(queue, args, posts);
+  const { item, fromQueueIndex } = pickNextKeyword(queue, args, posts, postsToday.length);
   const meta = resolvePostMeta(item);
   const grounding = buildGroundingContext(item, posts);
   const existingSlugs = new Set(posts.map((p) => p.slug));
