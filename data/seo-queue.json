@@ -199,7 +199,9 @@
     "condition": null,
     "priority": 10,
     "angle": "Ưu tiên các món canh ngọt tự nhiên từ rau củ, nấm, gừng nhẹ bụng không ngấy dầu",
-    "status": "pending"
+    "status": "published",
+    "slug": "chan-an-met-moi-nen-nau-canh-gi-thanh-mat-de-tieu",
+    "publishedAt": "2026-12-11"
   },
   {
     "id": "app-03",
