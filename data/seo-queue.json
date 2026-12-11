@@ -42,7 +42,9 @@
     "condition": null,
     "priority": 10,
     "angle": "Gợi ý mâm cơm nhà nóng hổi, canh gừng/tiêu thơm ấm, nấu gọn trong 20-30 phút",
-    "status": "pending"
+    "status": "published",
+    "slug": "troi-mua-lanh-an-mon-gi-am-bung-de-nau-tai-nha",
+    "publishedAt": "2026-12-11"
   },
   {
     "id": "wte-02",
