@@ -534,7 +534,9 @@
     "condition": null,
     "priority": 10,
     "angle": "Không cần nấu riêng ức gà luộc: cách căn khẩu phần trên mâm cơm Việt quen thuộc",
-    "status": "pending"
+    "status": "published",
+    "slug": "thuc-don-com-nha-1500-kcal-giam-can-an-cung-gia-dinh",
+    "publishedAt": "2026-12-12"
   },
   {
     "id": "fit-02",
