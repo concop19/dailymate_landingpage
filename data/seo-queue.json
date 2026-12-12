@@ -53,7 +53,9 @@
     "condition": null,
     "priority": 10,
     "angle": "Thực đơn 1 mặn 1 canh siêu nhanh, nguyên liệu dễ trữ sẵn trong tủ lạnh",
-    "status": "pending"
+    "status": "published",
+    "slug": "toi-nay-an-gi-nau-nhanh-15-phut-cho-nguoi-di-lam-ve-muon",
+    "publishedAt": "2026-12-12"
   },
   {
     "id": "wte-03",
