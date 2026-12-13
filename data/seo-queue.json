@@ -320,7 +320,9 @@
     "condition": "gout",
     "priority": 10,
     "angle": "Giải đáp rõ hiểu lầm về purin thực vật trong đậu phụ kèm liều lượng & món cơm nhà phù hợp",
-    "status": "pending"
+    "status": "published",
+    "slug": "nguoi-bi-gout-co-an-duoc-dau-phu-khong-cach-an-an-toan",
+    "publishedAt": "2026-12-13"
   },
   {
     "id": "hc-gout-02",
