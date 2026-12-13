@@ -64,7 +64,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Chia nhỏ chi phí đi chợ từng món, cân bằng rau đạm mà vẫn đưa cơm",
-    "status": "pending"
+    "status": "published",
+    "slug": "thuc-don-com-nha-3-mon-duoi-100k-cho-2-den-3-nguoi",
+    "publishedAt": "2026-12-13"
   },
   {
     "id": "wte-04",
