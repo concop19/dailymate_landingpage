@@ -75,7 +75,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Biến tấu 4 món từ trứng + cà chua + hành lá đỡ ngán hơn trứng chiên thông thường",
-    "status": "pending"
+    "status": "published",
+    "slug": "tu-lanh-con-trung-ga-va-ca-chua-nau-mon-gi-ngon-la-mieng",
+    "publishedAt": "2026-12-14"
   },
   {
     "id": "wte-05",
