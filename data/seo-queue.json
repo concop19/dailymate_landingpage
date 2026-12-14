@@ -216,7 +216,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Gợi ý cháo ấm, súp mềm, miến nước giàu đạm dễ hấp thu và cách nêm nhẹ để bớt đắng miệng",
-    "status": "pending"
+    "status": "published",
+    "slug": "moi-om-day-dang-mieng-nen-an-mon-gi-nhanh-lai-suc",
+    "publishedAt": "2026-12-14"
   },
   {
     "id": "app-04",
