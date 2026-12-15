@@ -227,7 +227,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Gợi ý bún nước thanh, miến trộn, gỏi cuốn hoặc cháo yến mạch mặn dễ làm tại nhà",
-    "status": "pending"
+    "status": "published",
+    "slug": "ngan-com-trang-muon-doi-vi-toi-nay-an-gi-cho-nhe-bung",
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "app-05",
