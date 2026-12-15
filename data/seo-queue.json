@@ -364,7 +364,9 @@
     "condition": "diabetes",
     "priority": 10,
     "angle": "Áp dụng nguyên tắc GI thấp + ăn rau trước tinh bột cho 4 bữa sáng Việt dễ làm",
-    "status": "pending"
+    "status": "published",
+    "slug": "nguoi-tieu-duong-an-sang-mon-gi-de-duong-huyet-khong-tang-vot",
+    "publishedAt": "2026-12-15"
   },
   {
     "id": "hc-diab-02",
