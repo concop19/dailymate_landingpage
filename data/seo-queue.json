@@ -113,7 +113,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Gợi ý bữa sáng nhanh gọn từ yến mạch, miến, trứng, bánh mì nguyên cám rẻ mà no lâu",
-    "status": "pending"
+    "status": "published",
+    "slug": "sang-nay-an-gi-nau-tai-nha-trong-10-phut-du-chat",
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "wte-09",
