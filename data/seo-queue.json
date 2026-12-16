@@ -406,7 +406,9 @@
     "condition": "hypertension",
     "priority": 10,
     "angle": "Gợi ý bữa sáng chuẩn DASH Việt Nam, tránh bún phở nhiều nước dùng mặn",
-    "status": "pending"
+    "status": "published",
+    "slug": "nguoi-cao-huyet-ap-an-sang-mon-gi-nhat-muoi-ma-van-ngon-mieng",
+    "publishedAt": "2026-12-17"
   },
   {
     "id": "hc-hyp-02",
