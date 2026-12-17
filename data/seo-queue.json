@@ -240,7 +240,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Thực đơn 1 ngày thanh lọc nhẹ nhàng với canh rau, món hấp và trái cây tươi",
-    "status": "pending"
+    "status": "published",
+    "slug": "an-gi-giai-ngan-sau-nhung-ngay-an-nhieu-do-dau-mo-tiec-tung",
+    "publishedAt": "2026-12-17"
   },
   {
     "id": "app-06",
