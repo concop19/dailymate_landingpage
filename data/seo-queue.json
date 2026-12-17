@@ -124,7 +124,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Nguyên tắc chọn món hâm nóng vẫn ngon, giữ độ giòn xanh cho rau củ",
-    "status": "pending"
+    "status": "published",
+    "slug": "mang-com-trua-van-phong-nen-nau-mon-gi-khong-bi-tanh-hay-oi",
+    "publishedAt": "2026-12-18"
   },
   {
     "id": "wte-10",
