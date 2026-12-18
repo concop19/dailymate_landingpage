@@ -569,7 +569,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Nguyên tắc giảm tinh bột tinh chế buổi tối, ưu tiên canh rau + đạm nạc + ăn trước ngủ 3 giờ",
-    "status": "pending"
+    "status": "published",
+    "slug": "an-toi-may-gio-va-an-mon-gi-de-khong-tich-mo-bung",
+    "publishedAt": "2026-12-19"
   },
   {
     "id": "fit-03",
