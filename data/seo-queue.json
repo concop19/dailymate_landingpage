@@ -262,7 +262,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Cháo hành tía tô, canh gừng ấm và thức uống ấm giúp cơ thể dễ chịu hơn",
-    "status": "pending"
+    "status": "published",
+    "slug": "cam-cum-nghet-mui-nen-an-mon-gi-nong-am-de-chiu-co-hong",
+    "publishedAt": "2026-12-18"
   },
   {
     "id": "app-08",
