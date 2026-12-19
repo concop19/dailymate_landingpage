@@ -144,7 +144,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Lịch bữa tối Thứ 2 đến Thứ 6 kèm mẹo sơ chế trước 15 phút cuối tuần",
-    "status": "pending"
+    "status": "published",
+    "slug": "thuc-don-5-ngay-di-lam-khong-can-nghi-hom-nay-an-gi",
+    "publishedAt": "2026-12-19"
   },
   {
     "id": "wte-12",
