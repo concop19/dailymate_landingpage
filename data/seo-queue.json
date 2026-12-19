@@ -470,7 +470,9 @@
     "condition": "stomach",
     "priority": 10,
     "angle": "Gợi ý cháo ấm, súp bí đỏ, bánh mì mềm ít chua cay, tránh cà phê lúc đói",
-    "status": "pending"
+    "status": "published",
+    "slug": "dau-da-day-trao-nguoc-an-sang-mon-gi-cho-em-bung-ca-ngay",
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "hc-sto-02",
