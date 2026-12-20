@@ -182,7 +182,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Mâm cơm ưu tiên canh bí đao, canh chua thanh, món hấp luộc hạn chế chiên xào",
-    "status": "pending"
+    "status": "published",
+    "slug": "troi-nang-nong-oi-buc-an-mon-gi-mat-nguoi-de-nuot",
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "wte-16",
