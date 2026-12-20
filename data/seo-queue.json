@@ -86,7 +86,9 @@
     "condition": null,
     "priority": 8,
     "angle": "Gợi ý canh chua nhẹ, cá kho/hấp và rau luộc đúng gu cơm nhà miền Nam",
-    "status": "pending"
+    "status": "published",
+    "slug": "hom-nay-an-gi-mien-nam-com-nha-thanh-mat-de-nau",
+    "publishedAt": "2026-12-21"
   },
   {
     "id": "wte-06",
