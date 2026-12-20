@@ -152,3 +152,15 @@ jobs:
                 --body "$PR_BODY"
             fi
           fi
+
+      - name: Notify IndexNow (Bing / Yandex)
+        if: steps.seo.outputs.generated == 'true' && (github.event.inputs.publish_mode || vars.SEO_PUBLISH_MODE || 'direct') == 'direct'
+        env:
+          POST_URL: ${{ steps.seo.outputs.url }}
+        run: |
+          node scripts/submit-indexnow.mjs \
+            --wait-seconds 45 \
+            --url "$POST_URL" \
+            --url "https://dailymate.blog/" \
+            --url "https://dailymate.blog/blog" \
+            --optional
