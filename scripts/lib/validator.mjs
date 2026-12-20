@@ -71,8 +71,8 @@ export function validateArticle(article, { isYmyl = false, existingSlugs = new S
   if (title.length < 25 || title.length > 90) {
     errors.push(`title phải từ 25–90 ký tự (hiện tại: ${title.length}).`);
   }
-  if (metaDescription.length < 80 || metaDescription.length > 220) {
-    errors.push(`metaDescription phải từ 80–220 ký tự (hiện tại: ${metaDescription.length}).`);
+  if (metaDescription.length < 120 || metaDescription.length > 160) {
+    errors.push(`metaDescription phải từ 120–160 ký tự (hiện tại: ${metaDescription.length}).`);
   }
   if (h1.length < 15) {
     errors.push('Thiếu tiêu đề h1 rõ ràng.');
