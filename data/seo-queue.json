@@ -505,7 +505,9 @@
     "condition": "fatty_liver",
     "priority": 10,
     "angle": "Giải đáp liều lượng trứng hợp lý, ưu tiên luộc/hấp thay vì chiên nhiều dầu",
-    "status": "pending"
+    "status": "published",
+    "slug": "nguoi-bi-gan-nhiem-mo-co-an-duoc-trung-ga-khong-tuan-an-may-qua",
+    "publishedAt": "2026-12-22"
   },
   {
     "id": "hc-liv-02",
