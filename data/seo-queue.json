@@ -261,7 +261,9 @@
     "condition": null,
     "priority": 8,
     "angle": "Gợi ý bữa tối ấm nhẹ giàu chất xơ, tránh quá no hay nhiều đường caffeine",
-    "status": "pending"
+    "status": "published",
+    "slug": "cang-thang-ap-luc-cong-viec-an-gi-cho-nhe-dau-va-ngu-ngon-hon",
+    "publishedAt": "2026-12-23"
   },
   {
     "id": "app-07",
