@@ -97,7 +97,9 @@
     "condition": null,
     "priority": 8,
     "angle": "Kết hợp canh cua/canh rau ngót, đậu phụ sốt và thịt rang vừa miệng",
-    "status": "pending"
+    "status": "published",
+    "slug": "hom-nay-an-gi-mien-bac-mam-com-don-gian-ma-dua-com",
+    "publishedAt": "2026-12-22"
   },
   {
     "id": "wte-07",
