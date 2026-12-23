@@ -108,7 +108,9 @@
     "condition": null,
     "priority": 8,
     "angle": "Các món thanh đạm, ít dầu mỡ, cả người ăn mặn lẫn ăn chay nhẹ đều hợp",
-    "status": "pending"
+    "status": "published",
+    "slug": "tu-lanh-con-dau-phu-va-nam-rom-nau-mon-gi-ngon-cho-bua-toi",
+    "publishedAt": "2026-12-23"
   },
   {
     "id": "wte-08",
