@@ -361,7 +361,9 @@
     "condition": "gout",
     "priority": 9,
     "angle": "Dựa trên bảng Vitamin C & Purin từ tài liệu TR-VDD-0013 (rau ngót, bí đao, bưởi...)",
-    "status": "pending"
+    "status": "published",
+    "slug": "benh-gout-nen-an-rau-gi-va-tranh-rau-gi-de-ha-acid-uric",
+    "publishedAt": "2026-12-24"
   },
   {
     "id": "hc-gout-03",
