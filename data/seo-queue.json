@@ -600,7 +600,9 @@
     "condition": null,
     "priority": 9,
     "angle": "Mẹo ước lượng bằng bàn tay (1 nắm cơm, 1 lòng bàn tay đạm, 2 vốc rau) kết hợp công cụ BMI/TDEE",
-    "status": "pending"
+    "status": "published",
+    "slug": "cach-tinh-luong-com-va-thuc-an-moi-bua-khong-can-can-tieu-ly",
+    "publishedAt": "2026-12-26"
   },
   {
     "id": "fit-04",
