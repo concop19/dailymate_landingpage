@@ -161,7 +161,9 @@
     "condition": null,
     "priority": 8,
     "angle": "Biến tấu từ thịt nạc băm thành canh ngọt, đậu nhồi, trứng hấp cực nhanh",
-    "status": "pending"
+    "status": "published",
+    "slug": "thit-bam-nau-mon-gi-ngon-cho-bua-com-hang-ngay-do-ngan",
+    "publishedAt": "2026-12-26"
   },
   {
     "id": "wte-13",
