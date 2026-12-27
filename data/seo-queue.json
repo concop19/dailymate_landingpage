@@ -172,7 +172,9 @@
     "condition": null,
     "priority": 8,
     "angle": "Mẹo ướp và cách áp chảo/hấp/nấu súp giúp ức gà mềm mọng ai cũng thích",
-    "status": "pending"
+    "status": "published",
+    "slug": "uc-ga-lam-mon-gi-ngon-khong-bi-kho-ba-cho-com-nha",
+    "publishedAt": "2026-12-28"
   },
   {
     "id": "wte-14",
