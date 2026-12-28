@@ -300,7 +300,9 @@
     "condition": null,
     "priority": 8,
     "angle": "4 lựa chọn bữa sáng dễ nuốt cho người sáng hay chán ăn: cháo yến mạch, súp bí đỏ, miến dong",
-    "status": "pending"
+    "status": "published",
+    "slug": "sang-ngu-day-khong-muon-an-com-nen-an-gi-nhe-bung-du-suc",
+    "publishedAt": "2026-12-28"
   },
   {
     "id": "app-10",
